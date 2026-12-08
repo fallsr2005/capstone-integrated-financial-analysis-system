@@ -1,0 +1,2315 @@
+{
+  "executed_at_utc": "2026-12-07T23:17:38.304043-05:00",
+  "description": "Actual developer execution, not a student AI-off prediction/run.",
+  "cases": {
+    "frozen_reference": {
+      "schema": "capstone-v1",
+      "case_kind": "frozen educational replay; not a current trade recommendation",
+      "corporate_as_of": "2026-10-19T16:00:00-04:00",
+      "portfolio_price_period": [
+        "2021-10-01",
+        "2026-09-01"
+      ],
+      "portfolio_returns_used": 59,
+      "verified_reuse_files": 12,
+      "controls": {
+        "price": 153.29,
+        "operating_margin_shift_pp": 0.0,
+        "annual_cost": 0.0,
+        "last_36": false,
+        "minimum_sgov": 0.1
+      },
+      "corporate": {
+        "contract": {
+          "issuer": "TGT",
+          "currency": "USD",
+          "value_unit": "USD per share",
+          "as_of": "2026-10-19T16:00:00-04:00",
+          "price_basis": "unadjusted provider daily close or labeled hypothetical price",
+          "version": "valuation-position-v1",
+          "low_value": 86.04079493968558,
+          "base_value": 120.79298719273514,
+          "high_value": 153.11931747042377,
+          "reference_price": 153.29,
+          "operating_margin_shift_pp": 0.0
+        },
+        "wacc": 0.0809412755445513,
+        "terminal_growth": 0.02,
+        "terminal_roic": 0.12,
+        "terminal_share": 0.7511944188772639,
+        "bridge": {
+          "enterprise_value": 66353.96279779151,
+          "bridge_items": [
+            {
+              "name": "eligible excess cash",
+              "signed_amount": 4421.205970943524,
+              "unit": "USD millions",
+              "as_of": "2026-10-19 estimated",
+              "definition": "estimated cutoff cash less the provisional operating cash reserve, limited to available cash",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 August cash; Step 6 elapsed-period roll-forward",
+              "uncertainty": "estimated October cash and $1,000m reserve are unverified; no forecast ending cash added"
+            },
+            {
+              "name": "debt including finance leases",
+              "signed_amount": -15327.564383561643,
+              "unit": "USD millions",
+              "as_of": "2026-10-19 estimated",
+              "definition": "total interest-bearing debt including finance leases once",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 August current and noncurrent debt; Step 6 elapsed-period roll-forward",
+              "uncertainty": "carrying value, not market debt; August lease and cutoff changes uncertain"
+            },
+            {
+              "name": "other claims and non-operating assets",
+              "signed_amount": -306,
+              "unit": "USD millions",
+              "as_of": "2026-10-19",
+              "definition": "net nonoperating asset additions less non-common claims, not otherwise counted",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "notes and balance sheet, classifications incomplete",
+              "uncertainty": "unknown; omitted from partial result rather than asserted zero"
+            },
+            {
+              "name": "operating lease liability",
+              "signed_amount": null,
+              "unit": "USD millions",
+              "as_of": "2026-10-19",
+              "definition": "not separately deducted under rent-in-EBIT/FCFF convention",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 and p.21",
+              "uncertainty": "consistency with WACC and future peers must be reviewed"
+            }
+          ],
+          "cash_reported_august_1": 5411.0,
+          "debt_reported_august_1": 15357.0,
+          "cash_estimated_at_cutoff": 5421.205970943524,
+          "estimated_operating_cash_retained": 1000,
+          "estimated_eligible_excess_cash": 4421.205970943524,
+          "debt_estimated_at_cutoff": 15327.564383561643,
+          "debt_adjustment": -15327.564383561643,
+          "other_claims_and_nonoperating_assets_adjustment": -306,
+          "other_claims_status": "provided net adjustment",
+          "operating_lease_adjustment": null,
+          "operating_lease_policy": "rent remains in operating cash flows; no separate liability deduction under chosen policy",
+          "finance_lease_policy": "finance lease debt included once in total debt",
+          "equity_value_partial": 55141.60438517339,
+          "shares_outstanding_august_millions": 454.296736,
+          "incremental_dilution_proxy_millions": 2.2,
+          "estimated_diluted_shares_millions": 456.496736,
+          "shares_source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm cover and p.1; August 21 common shares plus Q2 diluted-less-basic weighted average as a proxy",
+          "shares_date": "August 21, 2026 cover count; October 19 estimate",
+          "shares_uncertainty": "award-based and subsequent share changes unverified",
+          "value_per_share_partial": 120.79298719273514,
+          "value_per_share": 120.79298719273514,
+          "equity_value": 55141.60438517339,
+          "bridge_status": "conditional itemized carrying-value estimate",
+          "other_claim_details": [
+            {
+              "name": "Company-owned life insurance",
+              "signed_amount": 600,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 13",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January carrying value used as cutoff estimate; operating forecast excludes its investment returns"
+            },
+            {
+              "name": "Prepaid forward asset",
+              "signed_amount": 25,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "Q2 FY2026 10-Q Note 5",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "August fair-value asset; financing-linked deferred-compensation hedge"
+            },
+            {
+              "name": "Deferred compensation",
+              "signed_amount": -650,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Notes 21 and 24",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January claim estimate; cash settlement of opening earned compensation not separately forecast"
+            },
+            {
+              "name": "Unfunded nonqualified/international pensions",
+              "signed_amount": -37,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 25",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January shortfall, pretax carrying proxy; full deduction conservative to assumed tax shield"
+            },
+            {
+              "name": "Net interest-rate swap liability",
+              "signed_amount": -106,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "Q2 FY2026 10-Q Notes 5 and 8",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "August derivative liability separate from carrying debt; no duplicate derivative cash flow in FCFF"
+            },
+            {
+              "name": "Accrued interest",
+              "signed_amount": -138,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 15",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January estimate for opening accrued financing interest; future interest excluded from FCFF"
+            }
+          ],
+          "classification_notes": [
+            "Goodwill, PP&E and residual operating assets remain in operating enterprise value; not added again.",
+            "Operating leases remain in EBIT and FCFF; operating lease assets/liabilities are not separately bridged. Finance leases are included in debt once.",
+            "Qualified pension surplus of 231 is not treated as freely distributable excess cash; no separate addition under restricted-surplus convention.",
+            "Operating payables, employee/insurance reserves, deferred occupancy and operating deferred taxes remain embedded in continuing operating economics; not an extra financing deduction.",
+            "Dividends payable are distributions to the same common owners; not an additional non-common claim in this cum-distribution equity value.",
+            "No preferred equity or noncontrolling interest is shown in Target consolidated statements; zero separate claim is an evidenced classification, not an unexplained missing value.",
+            "The bridge is specified under explicit carrying-value/classification assumptions; unreported cutoff balances, award dilution and fair-value differences remain estimation risks.",
+            "Current/noncurrent income-tax accruals are treated as continuing operating tax float under the constant-balance/cash-operating-tax convention. Do not deduct them again as financing debt. A separate 780 immediate-settlement stress can test cessation of that float; it is not the base convention."
+          ]
+        },
+        "failures": [],
+        "sensitivity": [
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 137.57550084352883
+          },
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 149.85749552584042
+          },
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 167.80456275123626
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 113.76969320566394
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 120.79298719273514
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 130.31756350119284
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 95.88799712063798
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 99.93984157237028
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 105.11751755556301
+          }
+        ]
+      },
+      "investment": {
+        "candidate_weight": 0.0,
+        "price": 153.29,
+        "reference_price": 153.29,
+        "price_is_hypothetical": false,
+        "review_price": 96.63438975418812,
+        "margin_of_safety": 0.2,
+        "issuer_cap": 0.05,
+        "scenario_loss_fraction": 0.43870575419345303,
+        "scenario_loss_contribution": 0.0,
+        "scenario_loss_budget": 0.005,
+        "annual_cost": 0.0,
+        "minimum_sgov": 0.1,
+        "checks": {
+          "Price at or below base valuation less margin of safety": false,
+          "Issuer weight within concentration cap": true,
+          "Issuer scenario loss within NAV budget": true,
+          "Positive grid position available": false
+        },
+        "candidate_action": "DEFER_TARGET",
+        "zero_value_loss_contribution": 0.0,
+        "loss_boundary": "This budgets only the TGT sleeve loss to the low DCF case; other assets can also lose. It is neither total portfolio loss nor a maximum loss guarantee."
+      },
+      "core": {
+        "weights": {
+          "SGOV": 0.7000000000000001,
+          "SCHR": 0.0,
+          "USIG": 0.0,
+          "ACWI": 0.30000000000000004
+        },
+        "gross_return": 0.06019889431572602,
+        "annual_cost": 0.0,
+        "net_return": 0.06019889431572602,
+        "volatility": 0.04555753602380293,
+        "sgov_weight": 0.7000000000000001,
+        "checks": {
+          "Weights sum to 100%": true,
+          "Long-only": true,
+          "SGOV reserve >= 10%": true,
+          "Estimated net return >= 6.0%": true
+        },
+        "passes": true
+      },
+      "baselines": {
+        "Equal weight": {
+          "weights": {
+            "SGOV": 0.25,
+            "SCHR": 0.25,
+            "USIG": 0.25,
+            "ACWI": 0.25
+          },
+          "gross_return": 0.037292080188955704,
+          "annual_cost": 0.0,
+          "net_return": 0.037292080188955704,
+          "volatility": 0.06542235503922648,
+          "sgov_weight": 0.25,
+          "checks": {
+            "Weights sum to 100%": true,
+            "Long-only": true,
+            "SGOV reserve >= 10%": true,
+            "Estimated net return >= 6.0%": false
+          },
+          "passes": false
+        },
+        "60/40 ACWI/USIG benchmark": {
+          "weights": {
+            "SGOV": 0.0,
+            "SCHR": 0.0,
+            "USIG": 0.4,
+            "ACWI": 0.6
+          },
+          "gross_return": 0.06765242231979074,
+          "annual_cost": 0.0,
+          "net_return": 0.06765242231979074,
+          "volatility": 0.11588757920945292,
+          "sgov_weight": 0.0,
+          "checks": {
+            "Weights sum to 100%": true,
+            "Long-only": true,
+            "SGOV reserve >= 10%": false,
+            "Estimated net return >= 6.0%": true
+          },
+          "passes": false
+        }
+      },
+      "combined_weights": {
+        "TGT": 0.0,
+        "SGOV": 0.7000000000000001,
+        "SCHR": 0.0,
+        "USIG": 0.0,
+        "ACWI": 0.30000000000000004
+      },
+      "financial_action": "DEFER_TARGET",
+      "system_recommendation": "DEFER",
+      "system_reasons": [
+        "Frozen sources and estimated corporate inputs do not establish a current investment recommendation.",
+        "A real generative-AI review, its challenge, and student disposition must be preserved.",
+        "The capstone AI-off record, independent cold review, and student judgment must be completed."
+      ],
+      "limitations": [
+        "No combined expected return or volatility is estimated: TGT returns/covariances are not supplied.",
+        "The Project 2 6% hurdle applies only to its reference ETF core, not to the expanded portfolio.",
+        "DCF low case is not a statistical quantile or worst-case floor; total TGT loss would cost its full weight.",
+        "Prices and corporate statements use different dated sources; this is not a historical strategy backtest.",
+        "Original price-download timing and third-party redistribution rights remain unverified.",
+        "Debt cost, debt market-value proxy, terminal ROIC, cutoff balances and dilution are assumptions.",
+        "No taxes, trading spreads, turnover, drawdowns, or investor-specific suitability are modeled."
+      ],
+      "snapshot_id": "524f0aeb4c2155b850343deaaa83978864307cf464114f28474113bdc964b027"
+    },
+    "hypothetical_price_95": {
+      "schema": "capstone-v1",
+      "case_kind": "frozen educational replay; not a current trade recommendation",
+      "corporate_as_of": "2026-10-19T16:00:00-04:00",
+      "portfolio_price_period": [
+        "2021-10-01",
+        "2026-09-01"
+      ],
+      "portfolio_returns_used": 59,
+      "verified_reuse_files": 12,
+      "controls": {
+        "price": 95.0,
+        "operating_margin_shift_pp": 0.0,
+        "annual_cost": 0.0,
+        "last_36": false,
+        "minimum_sgov": 0.1
+      },
+      "corporate": {
+        "contract": {
+          "issuer": "TGT",
+          "currency": "USD",
+          "value_unit": "USD per share",
+          "as_of": "2026-10-19T16:00:00-04:00",
+          "price_basis": "unadjusted provider daily close or labeled hypothetical price",
+          "version": "valuation-position-v1",
+          "low_value": 86.04079493968558,
+          "base_value": 120.79298719273514,
+          "high_value": 153.11931747042377,
+          "reference_price": 153.29,
+          "operating_margin_shift_pp": 0.0
+        },
+        "wacc": 0.0809412755445513,
+        "terminal_growth": 0.02,
+        "terminal_roic": 0.12,
+        "terminal_share": 0.7511944188772639,
+        "bridge": {
+          "enterprise_value": 66353.96279779151,
+          "bridge_items": [
+            {
+              "name": "eligible excess cash",
+              "signed_amount": 4421.205970943524,
+              "unit": "USD millions",
+              "as_of": "2026-10-19 estimated",
+              "definition": "estimated cutoff cash less the provisional operating cash reserve, limited to available cash",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 August cash; Step 6 elapsed-period roll-forward",
+              "uncertainty": "estimated October cash and $1,000m reserve are unverified; no forecast ending cash added"
+            },
+            {
+              "name": "debt including finance leases",
+              "signed_amount": -15327.564383561643,
+              "unit": "USD millions",
+              "as_of": "2026-10-19 estimated",
+              "definition": "total interest-bearing debt including finance leases once",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 August current and noncurrent debt; Step 6 elapsed-period roll-forward",
+              "uncertainty": "carrying value, not market debt; August lease and cutoff changes uncertain"
+            },
+            {
+              "name": "other claims and non-operating assets",
+              "signed_amount": -306,
+              "unit": "USD millions",
+              "as_of": "2026-10-19",
+              "definition": "net nonoperating asset additions less non-common claims, not otherwise counted",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "notes and balance sheet, classifications incomplete",
+              "uncertainty": "unknown; omitted from partial result rather than asserted zero"
+            },
+            {
+              "name": "operating lease liability",
+              "signed_amount": null,
+              "unit": "USD millions",
+              "as_of": "2026-10-19",
+              "definition": "not separately deducted under rent-in-EBIT/FCFF convention",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 and p.21",
+              "uncertainty": "consistency with WACC and future peers must be reviewed"
+            }
+          ],
+          "cash_reported_august_1": 5411.0,
+          "debt_reported_august_1": 15357.0,
+          "cash_estimated_at_cutoff": 5421.205970943524,
+          "estimated_operating_cash_retained": 1000,
+          "estimated_eligible_excess_cash": 4421.205970943524,
+          "debt_estimated_at_cutoff": 15327.564383561643,
+          "debt_adjustment": -15327.564383561643,
+          "other_claims_and_nonoperating_assets_adjustment": -306,
+          "other_claims_status": "provided net adjustment",
+          "operating_lease_adjustment": null,
+          "operating_lease_policy": "rent remains in operating cash flows; no separate liability deduction under chosen policy",
+          "finance_lease_policy": "finance lease debt included once in total debt",
+          "equity_value_partial": 55141.60438517339,
+          "shares_outstanding_august_millions": 454.296736,
+          "incremental_dilution_proxy_millions": 2.2,
+          "estimated_diluted_shares_millions": 456.496736,
+          "shares_source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm cover and p.1; August 21 common shares plus Q2 diluted-less-basic weighted average as a proxy",
+          "shares_date": "August 21, 2026 cover count; October 19 estimate",
+          "shares_uncertainty": "award-based and subsequent share changes unverified",
+          "value_per_share_partial": 120.79298719273514,
+          "value_per_share": 120.79298719273514,
+          "equity_value": 55141.60438517339,
+          "bridge_status": "conditional itemized carrying-value estimate",
+          "other_claim_details": [
+            {
+              "name": "Company-owned life insurance",
+              "signed_amount": 600,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 13",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January carrying value used as cutoff estimate; operating forecast excludes its investment returns"
+            },
+            {
+              "name": "Prepaid forward asset",
+              "signed_amount": 25,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "Q2 FY2026 10-Q Note 5",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "August fair-value asset; financing-linked deferred-compensation hedge"
+            },
+            {
+              "name": "Deferred compensation",
+              "signed_amount": -650,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Notes 21 and 24",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January claim estimate; cash settlement of opening earned compensation not separately forecast"
+            },
+            {
+              "name": "Unfunded nonqualified/international pensions",
+              "signed_amount": -37,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 25",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January shortfall, pretax carrying proxy; full deduction conservative to assumed tax shield"
+            },
+            {
+              "name": "Net interest-rate swap liability",
+              "signed_amount": -106,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "Q2 FY2026 10-Q Notes 5 and 8",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "August derivative liability separate from carrying debt; no duplicate derivative cash flow in FCFF"
+            },
+            {
+              "name": "Accrued interest",
+              "signed_amount": -138,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 15",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January estimate for opening accrued financing interest; future interest excluded from FCFF"
+            }
+          ],
+          "classification_notes": [
+            "Goodwill, PP&E and residual operating assets remain in operating enterprise value; not added again.",
+            "Operating leases remain in EBIT and FCFF; operating lease assets/liabilities are not separately bridged. Finance leases are included in debt once.",
+            "Qualified pension surplus of 231 is not treated as freely distributable excess cash; no separate addition under restricted-surplus convention.",
+            "Operating payables, employee/insurance reserves, deferred occupancy and operating deferred taxes remain embedded in continuing operating economics; not an extra financing deduction.",
+            "Dividends payable are distributions to the same common owners; not an additional non-common claim in this cum-distribution equity value.",
+            "No preferred equity or noncontrolling interest is shown in Target consolidated statements; zero separate claim is an evidenced classification, not an unexplained missing value.",
+            "The bridge is specified under explicit carrying-value/classification assumptions; unreported cutoff balances, award dilution and fair-value differences remain estimation risks.",
+            "Current/noncurrent income-tax accruals are treated as continuing operating tax float under the constant-balance/cash-operating-tax convention. Do not deduct them again as financing debt. A separate 780 immediate-settlement stress can test cessation of that float; it is not the base convention."
+          ]
+        },
+        "failures": [],
+        "sensitivity": [
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 137.57550084352883
+          },
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 149.85749552584042
+          },
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 167.80456275123626
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 113.76969320566394
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 120.79298719273514
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 130.31756350119284
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 95.88799712063798
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 99.93984157237028
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 105.11751755556301
+          }
+        ]
+      },
+      "investment": {
+        "candidate_weight": 0.05,
+        "price": 95.0,
+        "reference_price": 153.29,
+        "price_is_hypothetical": true,
+        "review_price": 96.63438975418812,
+        "margin_of_safety": 0.2,
+        "issuer_cap": 0.05,
+        "scenario_loss_fraction": 0.09430742168752015,
+        "scenario_loss_contribution": 0.004715371084376008,
+        "scenario_loss_budget": 0.005,
+        "annual_cost": 0.0,
+        "minimum_sgov": 0.1,
+        "checks": {
+          "Price at or below base valuation less margin of safety": true,
+          "Issuer weight within concentration cap": true,
+          "Issuer scenario loss within NAV budget": true,
+          "Positive grid position available": true
+        },
+        "candidate_action": "CONSIDER_CONDITIONAL_SLEEVE",
+        "zero_value_loss_contribution": 0.05,
+        "loss_boundary": "This budgets only the TGT sleeve loss to the low DCF case; other assets can also lose. It is neither total portfolio loss nor a maximum loss guarantee."
+      },
+      "core": {
+        "weights": {
+          "SGOV": 0.7000000000000001,
+          "SCHR": 0.0,
+          "USIG": 0.0,
+          "ACWI": 0.30000000000000004
+        },
+        "gross_return": 0.06019889431572602,
+        "annual_cost": 0.0,
+        "net_return": 0.06019889431572602,
+        "volatility": 0.04555753602380293,
+        "sgov_weight": 0.7000000000000001,
+        "checks": {
+          "Weights sum to 100%": true,
+          "Long-only": true,
+          "SGOV reserve >= 10%": true,
+          "Estimated net return >= 6.0%": true
+        },
+        "passes": true
+      },
+      "baselines": {
+        "Equal weight": {
+          "weights": {
+            "SGOV": 0.25,
+            "SCHR": 0.25,
+            "USIG": 0.25,
+            "ACWI": 0.25
+          },
+          "gross_return": 0.037292080188955704,
+          "annual_cost": 0.0,
+          "net_return": 0.037292080188955704,
+          "volatility": 0.06542235503922648,
+          "sgov_weight": 0.25,
+          "checks": {
+            "Weights sum to 100%": true,
+            "Long-only": true,
+            "SGOV reserve >= 10%": true,
+            "Estimated net return >= 6.0%": false
+          },
+          "passes": false
+        },
+        "60/40 ACWI/USIG benchmark": {
+          "weights": {
+            "SGOV": 0.0,
+            "SCHR": 0.0,
+            "USIG": 0.4,
+            "ACWI": 0.6
+          },
+          "gross_return": 0.06765242231979074,
+          "annual_cost": 0.0,
+          "net_return": 0.06765242231979074,
+          "volatility": 0.11588757920945292,
+          "sgov_weight": 0.0,
+          "checks": {
+            "Weights sum to 100%": true,
+            "Long-only": true,
+            "SGOV reserve >= 10%": false,
+            "Estimated net return >= 6.0%": true
+          },
+          "passes": false
+        }
+      },
+      "combined_weights": {
+        "TGT": 0.05,
+        "SGOV": 0.665,
+        "SCHR": 0.0,
+        "USIG": 0.0,
+        "ACWI": 0.28500000000000003
+      },
+      "financial_action": "CONSIDER_CONDITIONAL_SLEEVE",
+      "system_recommendation": "DEFER",
+      "system_reasons": [
+        "Frozen sources and estimated corporate inputs do not establish a current investment recommendation.",
+        "A real generative-AI review, its challenge, and student disposition must be preserved.",
+        "The capstone AI-off record, independent cold review, and student judgment must be completed."
+      ],
+      "limitations": [
+        "No combined expected return or volatility is estimated: TGT returns/covariances are not supplied.",
+        "The Project 2 6% hurdle applies only to its reference ETF core, not to the expanded portfolio.",
+        "DCF low case is not a statistical quantile or worst-case floor; total TGT loss would cost its full weight.",
+        "Prices and corporate statements use different dated sources; this is not a historical strategy backtest.",
+        "Original price-download timing and third-party redistribution rights remain unverified.",
+        "Debt cost, debt market-value proxy, terminal ROIC, cutoff balances and dilution are assumptions.",
+        "No taxes, trading spreads, turnover, drawdowns, or investor-specific suitability are modeled."
+      ],
+      "snapshot_id": "c4240b2786787b09ea63fd8ccb6f2a5b6b4742d3685c99a31afe5eebfc31c92c"
+    },
+    "margin_down_1pp_at_95": {
+      "schema": "capstone-v1",
+      "case_kind": "frozen educational replay; not a current trade recommendation",
+      "corporate_as_of": "2026-10-19T16:00:00-04:00",
+      "portfolio_price_period": [
+        "2021-10-01",
+        "2026-09-01"
+      ],
+      "portfolio_returns_used": 59,
+      "verified_reuse_files": 12,
+      "controls": {
+        "price": 95.0,
+        "operating_margin_shift_pp": -1.0,
+        "annual_cost": 0.0,
+        "last_36": false,
+        "minimum_sgov": 0.1
+      },
+      "corporate": {
+        "contract": {
+          "issuer": "TGT",
+          "currency": "USD",
+          "value_unit": "USD per share",
+          "as_of": "2026-10-19T16:00:00-04:00",
+          "price_basis": "unadjusted provider daily close or labeled hypothetical price",
+          "version": "valuation-position-v1",
+          "low_value": 60.33867421780976,
+          "base_value": 93.96313518346969,
+          "high_value": 125.11999213348619,
+          "reference_price": 153.29,
+          "operating_margin_shift_pp": -1.0
+        },
+        "wacc": 0.0809412755445513,
+        "terminal_growth": 0.02,
+        "terminal_roic": 0.12,
+        "terminal_share": 0.7596175714345565,
+        "bridge": {
+          "enterprise_value": 54106.22292819879,
+          "bridge_items": [
+            {
+              "name": "eligible excess cash",
+              "signed_amount": 4421.205970943524,
+              "unit": "USD millions",
+              "as_of": "2026-10-19 estimated",
+              "definition": "estimated cutoff cash less the provisional operating cash reserve, limited to available cash",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 August cash; Step 6 elapsed-period roll-forward",
+              "uncertainty": "estimated October cash and $1,000m reserve are unverified; no forecast ending cash added"
+            },
+            {
+              "name": "debt including finance leases",
+              "signed_amount": -15327.564383561643,
+              "unit": "USD millions",
+              "as_of": "2026-10-19 estimated",
+              "definition": "total interest-bearing debt including finance leases once",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 August current and noncurrent debt; Step 6 elapsed-period roll-forward",
+              "uncertainty": "carrying value, not market debt; August lease and cutoff changes uncertain"
+            },
+            {
+              "name": "other claims and non-operating assets",
+              "signed_amount": -306,
+              "unit": "USD millions",
+              "as_of": "2026-10-19",
+              "definition": "net nonoperating asset additions less non-common claims, not otherwise counted",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "notes and balance sheet, classifications incomplete",
+              "uncertainty": "unknown; omitted from partial result rather than asserted zero"
+            },
+            {
+              "name": "operating lease liability",
+              "signed_amount": null,
+              "unit": "USD millions",
+              "as_of": "2026-10-19",
+              "definition": "not separately deducted under rent-in-EBIT/FCFF convention",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 and p.21",
+              "uncertainty": "consistency with WACC and future peers must be reviewed"
+            }
+          ],
+          "cash_reported_august_1": 5411.0,
+          "debt_reported_august_1": 15357.0,
+          "cash_estimated_at_cutoff": 5421.205970943524,
+          "estimated_operating_cash_retained": 1000,
+          "estimated_eligible_excess_cash": 4421.205970943524,
+          "debt_estimated_at_cutoff": 15327.564383561643,
+          "debt_adjustment": -15327.564383561643,
+          "other_claims_and_nonoperating_assets_adjustment": -306,
+          "other_claims_status": "provided net adjustment",
+          "operating_lease_adjustment": null,
+          "operating_lease_policy": "rent remains in operating cash flows; no separate liability deduction under chosen policy",
+          "finance_lease_policy": "finance lease debt included once in total debt",
+          "equity_value_partial": 42893.86451558067,
+          "shares_outstanding_august_millions": 454.296736,
+          "incremental_dilution_proxy_millions": 2.2,
+          "estimated_diluted_shares_millions": 456.496736,
+          "shares_source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm cover and p.1; August 21 common shares plus Q2 diluted-less-basic weighted average as a proxy",
+          "shares_date": "August 21, 2026 cover count; October 19 estimate",
+          "shares_uncertainty": "award-based and subsequent share changes unverified",
+          "value_per_share_partial": 93.96313518346969,
+          "value_per_share": 93.96313518346969,
+          "equity_value": 42893.86451558067,
+          "bridge_status": "conditional itemized carrying-value estimate",
+          "other_claim_details": [
+            {
+              "name": "Company-owned life insurance",
+              "signed_amount": 600,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 13",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January carrying value used as cutoff estimate; operating forecast excludes its investment returns"
+            },
+            {
+              "name": "Prepaid forward asset",
+              "signed_amount": 25,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "Q2 FY2026 10-Q Note 5",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "August fair-value asset; financing-linked deferred-compensation hedge"
+            },
+            {
+              "name": "Deferred compensation",
+              "signed_amount": -650,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Notes 21 and 24",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January claim estimate; cash settlement of opening earned compensation not separately forecast"
+            },
+            {
+              "name": "Unfunded nonqualified/international pensions",
+              "signed_amount": -37,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 25",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January shortfall, pretax carrying proxy; full deduction conservative to assumed tax shield"
+            },
+            {
+              "name": "Net interest-rate swap liability",
+              "signed_amount": -106,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "Q2 FY2026 10-Q Notes 5 and 8",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "August derivative liability separate from carrying debt; no duplicate derivative cash flow in FCFF"
+            },
+            {
+              "name": "Accrued interest",
+              "signed_amount": -138,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 15",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January estimate for opening accrued financing interest; future interest excluded from FCFF"
+            }
+          ],
+          "classification_notes": [
+            "Goodwill, PP&E and residual operating assets remain in operating enterprise value; not added again.",
+            "Operating leases remain in EBIT and FCFF; operating lease assets/liabilities are not separately bridged. Finance leases are included in debt once.",
+            "Qualified pension surplus of 231 is not treated as freely distributable excess cash; no separate addition under restricted-surplus convention.",
+            "Operating payables, employee/insurance reserves, deferred occupancy and operating deferred taxes remain embedded in continuing operating economics; not an extra financing deduction.",
+            "Dividends payable are distributions to the same common owners; not an additional non-common claim in this cum-distribution equity value.",
+            "No preferred equity or noncontrolling interest is shown in Target consolidated statements; zero separate claim is an evidenced classification, not an unexplained missing value.",
+            "The bridge is specified under explicit carrying-value/classification assumptions; unreported cutoff balances, award dilution and fair-value differences remain estimation risks.",
+            "Current/noncurrent income-tax accruals are treated as continuing operating tax float under the constant-balance/cash-operating-tax convention. Do not deduct them again as financing debt. A separate 780 immediate-settlement stress can test cessation of that float; it is not the base convention."
+          ]
+        },
+        "failures": [
+          {
+            "name": "low scenario feasibility",
+            "difference": 1,
+            "status": "fail"
+          },
+          {
+            "name": "FY2031 funding capacity and minimum cash",
+            "status": "fail",
+            "difference": -2505.2882993085345,
+            "tolerance": 1e-06,
+            "scenario": "low"
+          }
+        ],
+        "sensitivity": [
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 107.75452291444606
+          },
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 117.88178168758017
+          },
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 132.6802406278189
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 88.17199803623554
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 93.96313518346969
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 101.81673319219797
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 73.47236512809165
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 76.81335967601127
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 81.08267145162637
+          }
+        ]
+      },
+      "investment": {
+        "candidate_weight": 0.0,
+        "price": 95.0,
+        "reference_price": 153.29,
+        "price_is_hypothetical": true,
+        "review_price": 75.17050814677576,
+        "margin_of_safety": 0.2,
+        "issuer_cap": 0.05,
+        "scenario_loss_fraction": 0.3648560608651604,
+        "scenario_loss_contribution": 0.0,
+        "scenario_loss_budget": 0.005,
+        "annual_cost": 0.0,
+        "minimum_sgov": 0.1,
+        "checks": {
+          "Price at or below base valuation less margin of safety": false,
+          "Issuer weight within concentration cap": true,
+          "Issuer scenario loss within NAV budget": true,
+          "Positive grid position available": false
+        },
+        "candidate_action": "DEFER_TARGET",
+        "zero_value_loss_contribution": 0.0,
+        "loss_boundary": "This budgets only the TGT sleeve loss to the low DCF case; other assets can also lose. It is neither total portfolio loss nor a maximum loss guarantee."
+      },
+      "core": {
+        "weights": {
+          "SGOV": 0.7000000000000001,
+          "SCHR": 0.0,
+          "USIG": 0.0,
+          "ACWI": 0.30000000000000004
+        },
+        "gross_return": 0.06019889431572602,
+        "annual_cost": 0.0,
+        "net_return": 0.06019889431572602,
+        "volatility": 0.04555753602380293,
+        "sgov_weight": 0.7000000000000001,
+        "checks": {
+          "Weights sum to 100%": true,
+          "Long-only": true,
+          "SGOV reserve >= 10%": true,
+          "Estimated net return >= 6.0%": true
+        },
+        "passes": true
+      },
+      "baselines": {
+        "Equal weight": {
+          "weights": {
+            "SGOV": 0.25,
+            "SCHR": 0.25,
+            "USIG": 0.25,
+            "ACWI": 0.25
+          },
+          "gross_return": 0.037292080188955704,
+          "annual_cost": 0.0,
+          "net_return": 0.037292080188955704,
+          "volatility": 0.06542235503922648,
+          "sgov_weight": 0.25,
+          "checks": {
+            "Weights sum to 100%": true,
+            "Long-only": true,
+            "SGOV reserve >= 10%": true,
+            "Estimated net return >= 6.0%": false
+          },
+          "passes": false
+        },
+        "60/40 ACWI/USIG benchmark": {
+          "weights": {
+            "SGOV": 0.0,
+            "SCHR": 0.0,
+            "USIG": 0.4,
+            "ACWI": 0.6
+          },
+          "gross_return": 0.06765242231979074,
+          "annual_cost": 0.0,
+          "net_return": 0.06765242231979074,
+          "volatility": 0.11588757920945292,
+          "sgov_weight": 0.0,
+          "checks": {
+            "Weights sum to 100%": true,
+            "Long-only": true,
+            "SGOV reserve >= 10%": false,
+            "Estimated net return >= 6.0%": true
+          },
+          "passes": false
+        }
+      },
+      "combined_weights": {
+        "TGT": 0.0,
+        "SGOV": 0.7000000000000001,
+        "SCHR": 0.0,
+        "USIG": 0.0,
+        "ACWI": 0.30000000000000004
+      },
+      "financial_action": "STOP",
+      "system_recommendation": "DEFER",
+      "system_reasons": [
+        "Frozen sources and estimated corporate inputs do not establish a current investment recommendation.",
+        "A real generative-AI review, its challenge, and student disposition must be preserved.",
+        "The capstone AI-off record, independent cold review, and student judgment must be completed."
+      ],
+      "limitations": [
+        "No combined expected return or volatility is estimated: TGT returns/covariances are not supplied.",
+        "The Project 2 6% hurdle applies only to its reference ETF core, not to the expanded portfolio.",
+        "DCF low case is not a statistical quantile or worst-case floor; total TGT loss would cost its full weight.",
+        "Prices and corporate statements use different dated sources; this is not a historical strategy backtest.",
+        "Original price-download timing and third-party redistribution rights remain unverified.",
+        "Debt cost, debt market-value proxy, terminal ROIC, cutoff balances and dilution are assumptions.",
+        "No taxes, trading spreads, turnover, drawdowns, or investor-specific suitability are modeled."
+      ],
+      "snapshot_id": "1c5b753e18a1898e169c3b265ceef57baf75be9efb6ecc2bb75471622ff9f562"
+    },
+    "margin_up_1pp_at_95": {
+      "schema": "capstone-v1",
+      "case_kind": "frozen educational replay; not a current trade recommendation",
+      "corporate_as_of": "2026-10-19T16:00:00-04:00",
+      "portfolio_price_period": [
+        "2021-10-01",
+        "2026-09-01"
+      ],
+      "portfolio_returns_used": 59,
+      "verified_reuse_files": 12,
+      "controls": {
+        "price": 95.0,
+        "operating_margin_shift_pp": 1.0,
+        "annual_cost": 0.0,
+        "last_36": false,
+        "minimum_sgov": 0.1
+      },
+      "corporate": {
+        "contract": {
+          "issuer": "TGT",
+          "currency": "USD",
+          "value_unit": "USD per share",
+          "as_of": "2026-10-19T16:00:00-04:00",
+          "price_basis": "unadjusted provider daily close or labeled hypothetical price",
+          "version": "valuation-position-v1",
+          "low_value": 111.74291566156195,
+          "base_value": 147.62283920200068,
+          "high_value": 181.1186428073611,
+          "reference_price": 153.29,
+          "operating_margin_shift_pp": 1.0
+        },
+        "wacc": 0.0809412755445513,
+        "terminal_growth": 0.02,
+        "terminal_roic": 0.12,
+        "terminal_share": 0.7453962624180879,
+        "bridge": {
+          "enterprise_value": 78601.70266738426,
+          "bridge_items": [
+            {
+              "name": "eligible excess cash",
+              "signed_amount": 4421.205970943524,
+              "unit": "USD millions",
+              "as_of": "2026-10-19 estimated",
+              "definition": "estimated cutoff cash less the provisional operating cash reserve, limited to available cash",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 August cash; Step 6 elapsed-period roll-forward",
+              "uncertainty": "estimated October cash and $1,000m reserve are unverified; no forecast ending cash added"
+            },
+            {
+              "name": "debt including finance leases",
+              "signed_amount": -15327.564383561643,
+              "unit": "USD millions",
+              "as_of": "2026-10-19 estimated",
+              "definition": "total interest-bearing debt including finance leases once",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 August current and noncurrent debt; Step 6 elapsed-period roll-forward",
+              "uncertainty": "carrying value, not market debt; August lease and cutoff changes uncertain"
+            },
+            {
+              "name": "other claims and non-operating assets",
+              "signed_amount": -306,
+              "unit": "USD millions",
+              "as_of": "2026-10-19",
+              "definition": "net nonoperating asset additions less non-common claims, not otherwise counted",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "notes and balance sheet, classifications incomplete",
+              "uncertainty": "unknown; omitted from partial result rather than asserted zero"
+            },
+            {
+              "name": "operating lease liability",
+              "signed_amount": null,
+              "unit": "USD millions",
+              "as_of": "2026-10-19",
+              "definition": "not separately deducted under rent-in-EBIT/FCFF convention",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 and p.21",
+              "uncertainty": "consistency with WACC and future peers must be reviewed"
+            }
+          ],
+          "cash_reported_august_1": 5411.0,
+          "debt_reported_august_1": 15357.0,
+          "cash_estimated_at_cutoff": 5421.205970943524,
+          "estimated_operating_cash_retained": 1000,
+          "estimated_eligible_excess_cash": 4421.205970943524,
+          "debt_estimated_at_cutoff": 15327.564383561643,
+          "debt_adjustment": -15327.564383561643,
+          "other_claims_and_nonoperating_assets_adjustment": -306,
+          "other_claims_status": "provided net adjustment",
+          "operating_lease_adjustment": null,
+          "operating_lease_policy": "rent remains in operating cash flows; no separate liability deduction under chosen policy",
+          "finance_lease_policy": "finance lease debt included once in total debt",
+          "equity_value_partial": 67389.34425476615,
+          "shares_outstanding_august_millions": 454.296736,
+          "incremental_dilution_proxy_millions": 2.2,
+          "estimated_diluted_shares_millions": 456.496736,
+          "shares_source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm cover and p.1; August 21 common shares plus Q2 diluted-less-basic weighted average as a proxy",
+          "shares_date": "August 21, 2026 cover count; October 19 estimate",
+          "shares_uncertainty": "award-based and subsequent share changes unverified",
+          "value_per_share_partial": 147.62283920200068,
+          "value_per_share": 147.62283920200068,
+          "equity_value": 67389.34425476615,
+          "bridge_status": "conditional itemized carrying-value estimate",
+          "other_claim_details": [
+            {
+              "name": "Company-owned life insurance",
+              "signed_amount": 600,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 13",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January carrying value used as cutoff estimate; operating forecast excludes its investment returns"
+            },
+            {
+              "name": "Prepaid forward asset",
+              "signed_amount": 25,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "Q2 FY2026 10-Q Note 5",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "August fair-value asset; financing-linked deferred-compensation hedge"
+            },
+            {
+              "name": "Deferred compensation",
+              "signed_amount": -650,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Notes 21 and 24",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January claim estimate; cash settlement of opening earned compensation not separately forecast"
+            },
+            {
+              "name": "Unfunded nonqualified/international pensions",
+              "signed_amount": -37,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 25",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January shortfall, pretax carrying proxy; full deduction conservative to assumed tax shield"
+            },
+            {
+              "name": "Net interest-rate swap liability",
+              "signed_amount": -106,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "Q2 FY2026 10-Q Notes 5 and 8",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "August derivative liability separate from carrying debt; no duplicate derivative cash flow in FCFF"
+            },
+            {
+              "name": "Accrued interest",
+              "signed_amount": -138,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 15",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January estimate for opening accrued financing interest; future interest excluded from FCFF"
+            }
+          ],
+          "classification_notes": [
+            "Goodwill, PP&E and residual operating assets remain in operating enterprise value; not added again.",
+            "Operating leases remain in EBIT and FCFF; operating lease assets/liabilities are not separately bridged. Finance leases are included in debt once.",
+            "Qualified pension surplus of 231 is not treated as freely distributable excess cash; no separate addition under restricted-surplus convention.",
+            "Operating payables, employee/insurance reserves, deferred occupancy and operating deferred taxes remain embedded in continuing operating economics; not an extra financing deduction.",
+            "Dividends payable are distributions to the same common owners; not an additional non-common claim in this cum-distribution equity value.",
+            "No preferred equity or noncontrolling interest is shown in Target consolidated statements; zero separate claim is an evidenced classification, not an unexplained missing value.",
+            "The bridge is specified under explicit carrying-value/classification assumptions; unreported cutoff balances, award dilution and fair-value differences remain estimation risks.",
+            "Current/noncurrent income-tax accruals are treated as continuing operating tax float under the constant-balance/cash-operating-tax convention. Do not deduct them again as financing debt. A separate 780 immediate-settlement stress can test cessation of that float; it is not the base convention."
+          ]
+        },
+        "failures": [],
+        "sensitivity": [
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 167.39647877261163
+          },
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 181.83320936410064
+          },
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 202.9288848746537
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 139.36738837509245
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 147.62283920200068
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 158.81839381018776
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 118.30362911318433
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 123.06632346872935
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 129.15236365949974
+          }
+        ]
+      },
+      "investment": {
+        "candidate_weight": 0.05,
+        "price": 95.0,
+        "reference_price": 153.29,
+        "price_is_hypothetical": true,
+        "review_price": 118.09827136160055,
+        "margin_of_safety": 0.2,
+        "issuer_cap": 0.05,
+        "scenario_loss_fraction": 0.0,
+        "scenario_loss_contribution": 0.0,
+        "scenario_loss_budget": 0.005,
+        "annual_cost": 0.0,
+        "minimum_sgov": 0.1,
+        "checks": {
+          "Price at or below base valuation less margin of safety": true,
+          "Issuer weight within concentration cap": true,
+          "Issuer scenario loss within NAV budget": true,
+          "Positive grid position available": true
+        },
+        "candidate_action": "CONSIDER_CONDITIONAL_SLEEVE",
+        "zero_value_loss_contribution": 0.05,
+        "loss_boundary": "This budgets only the TGT sleeve loss to the low DCF case; other assets can also lose. It is neither total portfolio loss nor a maximum loss guarantee."
+      },
+      "core": {
+        "weights": {
+          "SGOV": 0.7000000000000001,
+          "SCHR": 0.0,
+          "USIG": 0.0,
+          "ACWI": 0.30000000000000004
+        },
+        "gross_return": 0.06019889431572602,
+        "annual_cost": 0.0,
+        "net_return": 0.06019889431572602,
+        "volatility": 0.04555753602380293,
+        "sgov_weight": 0.7000000000000001,
+        "checks": {
+          "Weights sum to 100%": true,
+          "Long-only": true,
+          "SGOV reserve >= 10%": true,
+          "Estimated net return >= 6.0%": true
+        },
+        "passes": true
+      },
+      "baselines": {
+        "Equal weight": {
+          "weights": {
+            "SGOV": 0.25,
+            "SCHR": 0.25,
+            "USIG": 0.25,
+            "ACWI": 0.25
+          },
+          "gross_return": 0.037292080188955704,
+          "annual_cost": 0.0,
+          "net_return": 0.037292080188955704,
+          "volatility": 0.06542235503922648,
+          "sgov_weight": 0.25,
+          "checks": {
+            "Weights sum to 100%": true,
+            "Long-only": true,
+            "SGOV reserve >= 10%": true,
+            "Estimated net return >= 6.0%": false
+          },
+          "passes": false
+        },
+        "60/40 ACWI/USIG benchmark": {
+          "weights": {
+            "SGOV": 0.0,
+            "SCHR": 0.0,
+            "USIG": 0.4,
+            "ACWI": 0.6
+          },
+          "gross_return": 0.06765242231979074,
+          "annual_cost": 0.0,
+          "net_return": 0.06765242231979074,
+          "volatility": 0.11588757920945292,
+          "sgov_weight": 0.0,
+          "checks": {
+            "Weights sum to 100%": true,
+            "Long-only": true,
+            "SGOV reserve >= 10%": false,
+            "Estimated net return >= 6.0%": true
+          },
+          "passes": false
+        }
+      },
+      "combined_weights": {
+        "TGT": 0.05,
+        "SGOV": 0.665,
+        "SCHR": 0.0,
+        "USIG": 0.0,
+        "ACWI": 0.28500000000000003
+      },
+      "financial_action": "CONSIDER_CONDITIONAL_SLEEVE",
+      "system_recommendation": "DEFER",
+      "system_reasons": [
+        "Frozen sources and estimated corporate inputs do not establish a current investment recommendation.",
+        "A real generative-AI review, its challenge, and student disposition must be preserved.",
+        "The capstone AI-off record, independent cold review, and student judgment must be completed."
+      ],
+      "limitations": [
+        "No combined expected return or volatility is estimated: TGT returns/covariances are not supplied.",
+        "The Project 2 6% hurdle applies only to its reference ETF core, not to the expanded portfolio.",
+        "DCF low case is not a statistical quantile or worst-case floor; total TGT loss would cost its full weight.",
+        "Prices and corporate statements use different dated sources; this is not a historical strategy backtest.",
+        "Original price-download timing and third-party redistribution rights remain unverified.",
+        "Debt cost, debt market-value proxy, terminal ROIC, cutoff balances and dilution are assumptions.",
+        "No taxes, trading spreads, turnover, drawdowns, or investor-specific suitability are modeled."
+      ],
+      "snapshot_id": "cbbaf75b971aba052d6591890b654e488ef70f82b3ccd0f35468e8ba0355bf0c"
+    },
+    "cost_45bp": {
+      "schema": "capstone-v1",
+      "case_kind": "frozen educational replay; not a current trade recommendation",
+      "corporate_as_of": "2026-10-19T16:00:00-04:00",
+      "portfolio_price_period": [
+        "2021-10-01",
+        "2026-09-01"
+      ],
+      "portfolio_returns_used": 59,
+      "verified_reuse_files": 12,
+      "controls": {
+        "price": 153.29,
+        "operating_margin_shift_pp": 0.0,
+        "annual_cost": 0.0045,
+        "last_36": false,
+        "minimum_sgov": 0.1
+      },
+      "corporate": {
+        "contract": {
+          "issuer": "TGT",
+          "currency": "USD",
+          "value_unit": "USD per share",
+          "as_of": "2026-10-19T16:00:00-04:00",
+          "price_basis": "unadjusted provider daily close or labeled hypothetical price",
+          "version": "valuation-position-v1",
+          "low_value": 86.04079493968558,
+          "base_value": 120.79298719273514,
+          "high_value": 153.11931747042377,
+          "reference_price": 153.29,
+          "operating_margin_shift_pp": 0.0
+        },
+        "wacc": 0.0809412755445513,
+        "terminal_growth": 0.02,
+        "terminal_roic": 0.12,
+        "terminal_share": 0.7511944188772639,
+        "bridge": {
+          "enterprise_value": 66353.96279779151,
+          "bridge_items": [
+            {
+              "name": "eligible excess cash",
+              "signed_amount": 4421.205970943524,
+              "unit": "USD millions",
+              "as_of": "2026-10-19 estimated",
+              "definition": "estimated cutoff cash less the provisional operating cash reserve, limited to available cash",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 August cash; Step 6 elapsed-period roll-forward",
+              "uncertainty": "estimated October cash and $1,000m reserve are unverified; no forecast ending cash added"
+            },
+            {
+              "name": "debt including finance leases",
+              "signed_amount": -15327.564383561643,
+              "unit": "USD millions",
+              "as_of": "2026-10-19 estimated",
+              "definition": "total interest-bearing debt including finance leases once",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 August current and noncurrent debt; Step 6 elapsed-period roll-forward",
+              "uncertainty": "carrying value, not market debt; August lease and cutoff changes uncertain"
+            },
+            {
+              "name": "other claims and non-operating assets",
+              "signed_amount": -306,
+              "unit": "USD millions",
+              "as_of": "2026-10-19",
+              "definition": "net nonoperating asset additions less non-common claims, not otherwise counted",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "notes and balance sheet, classifications incomplete",
+              "uncertainty": "unknown; omitted from partial result rather than asserted zero"
+            },
+            {
+              "name": "operating lease liability",
+              "signed_amount": null,
+              "unit": "USD millions",
+              "as_of": "2026-10-19",
+              "definition": "not separately deducted under rent-in-EBIT/FCFF convention",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 and p.21",
+              "uncertainty": "consistency with WACC and future peers must be reviewed"
+            }
+          ],
+          "cash_reported_august_1": 5411.0,
+          "debt_reported_august_1": 15357.0,
+          "cash_estimated_at_cutoff": 5421.205970943524,
+          "estimated_operating_cash_retained": 1000,
+          "estimated_eligible_excess_cash": 4421.205970943524,
+          "debt_estimated_at_cutoff": 15327.564383561643,
+          "debt_adjustment": -15327.564383561643,
+          "other_claims_and_nonoperating_assets_adjustment": -306,
+          "other_claims_status": "provided net adjustment",
+          "operating_lease_adjustment": null,
+          "operating_lease_policy": "rent remains in operating cash flows; no separate liability deduction under chosen policy",
+          "finance_lease_policy": "finance lease debt included once in total debt",
+          "equity_value_partial": 55141.60438517339,
+          "shares_outstanding_august_millions": 454.296736,
+          "incremental_dilution_proxy_millions": 2.2,
+          "estimated_diluted_shares_millions": 456.496736,
+          "shares_source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm cover and p.1; August 21 common shares plus Q2 diluted-less-basic weighted average as a proxy",
+          "shares_date": "August 21, 2026 cover count; October 19 estimate",
+          "shares_uncertainty": "award-based and subsequent share changes unverified",
+          "value_per_share_partial": 120.79298719273514,
+          "value_per_share": 120.79298719273514,
+          "equity_value": 55141.60438517339,
+          "bridge_status": "conditional itemized carrying-value estimate",
+          "other_claim_details": [
+            {
+              "name": "Company-owned life insurance",
+              "signed_amount": 600,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 13",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January carrying value used as cutoff estimate; operating forecast excludes its investment returns"
+            },
+            {
+              "name": "Prepaid forward asset",
+              "signed_amount": 25,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "Q2 FY2026 10-Q Note 5",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "August fair-value asset; financing-linked deferred-compensation hedge"
+            },
+            {
+              "name": "Deferred compensation",
+              "signed_amount": -650,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Notes 21 and 24",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January claim estimate; cash settlement of opening earned compensation not separately forecast"
+            },
+            {
+              "name": "Unfunded nonqualified/international pensions",
+              "signed_amount": -37,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 25",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January shortfall, pretax carrying proxy; full deduction conservative to assumed tax shield"
+            },
+            {
+              "name": "Net interest-rate swap liability",
+              "signed_amount": -106,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "Q2 FY2026 10-Q Notes 5 and 8",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "August derivative liability separate from carrying debt; no duplicate derivative cash flow in FCFF"
+            },
+            {
+              "name": "Accrued interest",
+              "signed_amount": -138,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 15",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January estimate for opening accrued financing interest; future interest excluded from FCFF"
+            }
+          ],
+          "classification_notes": [
+            "Goodwill, PP&E and residual operating assets remain in operating enterprise value; not added again.",
+            "Operating leases remain in EBIT and FCFF; operating lease assets/liabilities are not separately bridged. Finance leases are included in debt once.",
+            "Qualified pension surplus of 231 is not treated as freely distributable excess cash; no separate addition under restricted-surplus convention.",
+            "Operating payables, employee/insurance reserves, deferred occupancy and operating deferred taxes remain embedded in continuing operating economics; not an extra financing deduction.",
+            "Dividends payable are distributions to the same common owners; not an additional non-common claim in this cum-distribution equity value.",
+            "No preferred equity or noncontrolling interest is shown in Target consolidated statements; zero separate claim is an evidenced classification, not an unexplained missing value.",
+            "The bridge is specified under explicit carrying-value/classification assumptions; unreported cutoff balances, award dilution and fair-value differences remain estimation risks.",
+            "Current/noncurrent income-tax accruals are treated as continuing operating tax float under the constant-balance/cash-operating-tax convention. Do not deduct them again as financing debt. A separate 780 immediate-settlement stress can test cessation of that float; it is not the base convention."
+          ]
+        },
+        "failures": [],
+        "sensitivity": [
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 137.57550084352883
+          },
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 149.85749552584042
+          },
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 167.80456275123626
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 113.76969320566394
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 120.79298719273514
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 130.31756350119284
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 95.88799712063798
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 99.93984157237028
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 105.11751755556301
+          }
+        ]
+      },
+      "investment": {
+        "candidate_weight": 0.0,
+        "price": 153.29,
+        "reference_price": 153.29,
+        "price_is_hypothetical": false,
+        "review_price": 96.63438975418812,
+        "margin_of_safety": 0.2,
+        "issuer_cap": 0.05,
+        "scenario_loss_fraction": 0.43870575419345303,
+        "scenario_loss_contribution": 0.0,
+        "scenario_loss_budget": 0.005,
+        "annual_cost": 0.0045,
+        "minimum_sgov": 0.1,
+        "checks": {
+          "Price at or below base valuation less margin of safety": false,
+          "Issuer weight within concentration cap": true,
+          "Issuer scenario loss within NAV budget": true,
+          "Positive grid position available": false
+        },
+        "candidate_action": "DEFER_TARGET",
+        "zero_value_loss_contribution": 0.0,
+        "loss_boundary": "This budgets only the TGT sleeve loss to the low DCF case; other assets can also lose. It is neither total portfolio loss nor a maximum loss guarantee."
+      },
+      "core": {
+        "weights": {
+          "SGOV": 0.6000000000000001,
+          "SCHR": 0.0,
+          "USIG": 0.0,
+          "ACWI": 0.4
+        },
+        "gross_return": 0.06767041008246134,
+        "annual_cost": 0.0045,
+        "net_return": 0.06317041008246134,
+        "volatility": 0.06026820926450661,
+        "sgov_weight": 0.6000000000000001,
+        "checks": {
+          "Weights sum to 100%": true,
+          "Long-only": true,
+          "SGOV reserve >= 10%": true,
+          "Estimated net return >= 6.0%": true
+        },
+        "passes": true
+      },
+      "baselines": {
+        "Equal weight": {
+          "weights": {
+            "SGOV": 0.25,
+            "SCHR": 0.25,
+            "USIG": 0.25,
+            "ACWI": 0.25
+          },
+          "gross_return": 0.037292080188955704,
+          "annual_cost": 0.0045,
+          "net_return": 0.032792080188955706,
+          "volatility": 0.06542235503922648,
+          "sgov_weight": 0.25,
+          "checks": {
+            "Weights sum to 100%": true,
+            "Long-only": true,
+            "SGOV reserve >= 10%": true,
+            "Estimated net return >= 6.0%": false
+          },
+          "passes": false
+        },
+        "60/40 ACWI/USIG benchmark": {
+          "weights": {
+            "SGOV": 0.0,
+            "SCHR": 0.0,
+            "USIG": 0.4,
+            "ACWI": 0.6
+          },
+          "gross_return": 0.06765242231979074,
+          "annual_cost": 0.0045,
+          "net_return": 0.06315242231979074,
+          "volatility": 0.11588757920945292,
+          "sgov_weight": 0.0,
+          "checks": {
+            "Weights sum to 100%": true,
+            "Long-only": true,
+            "SGOV reserve >= 10%": false,
+            "Estimated net return >= 6.0%": true
+          },
+          "passes": false
+        }
+      },
+      "combined_weights": {
+        "TGT": 0.0,
+        "SGOV": 0.6000000000000001,
+        "SCHR": 0.0,
+        "USIG": 0.0,
+        "ACWI": 0.4
+      },
+      "financial_action": "DEFER_TARGET",
+      "system_recommendation": "DEFER",
+      "system_reasons": [
+        "Frozen sources and estimated corporate inputs do not establish a current investment recommendation.",
+        "A real generative-AI review, its challenge, and student disposition must be preserved.",
+        "The capstone AI-off record, independent cold review, and student judgment must be completed."
+      ],
+      "limitations": [
+        "No combined expected return or volatility is estimated: TGT returns/covariances are not supplied.",
+        "The Project 2 6% hurdle applies only to its reference ETF core, not to the expanded portfolio.",
+        "DCF low case is not a statistical quantile or worst-case floor; total TGT loss would cost its full weight.",
+        "Prices and corporate statements use different dated sources; this is not a historical strategy backtest.",
+        "Original price-download timing and third-party redistribution rights remain unverified.",
+        "Debt cost, debt market-value proxy, terminal ROIC, cutoff balances and dilution are assumptions.",
+        "No taxes, trading spreads, turnover, drawdowns, or investor-specific suitability are modeled."
+      ],
+      "snapshot_id": "ac22679f05c0f56b9d6a687647991ca29bdbebf83ceac0396690280c89e2631a"
+    },
+    "last_36_returns": {
+      "schema": "capstone-v1",
+      "case_kind": "frozen educational replay; not a current trade recommendation",
+      "corporate_as_of": "2026-10-19T16:00:00-04:00",
+      "portfolio_price_period": [
+        "2023-09-01",
+        "2026-09-01"
+      ],
+      "portfolio_returns_used": 36,
+      "verified_reuse_files": 12,
+      "controls": {
+        "price": 153.29,
+        "operating_margin_shift_pp": 0.0,
+        "annual_cost": 0.0,
+        "last_36": true,
+        "minimum_sgov": 0.1
+      },
+      "corporate": {
+        "contract": {
+          "issuer": "TGT",
+          "currency": "USD",
+          "value_unit": "USD per share",
+          "as_of": "2026-10-19T16:00:00-04:00",
+          "price_basis": "unadjusted provider daily close or labeled hypothetical price",
+          "version": "valuation-position-v1",
+          "low_value": 86.04079493968558,
+          "base_value": 120.79298719273514,
+          "high_value": 153.11931747042377,
+          "reference_price": 153.29,
+          "operating_margin_shift_pp": 0.0
+        },
+        "wacc": 0.0809412755445513,
+        "terminal_growth": 0.02,
+        "terminal_roic": 0.12,
+        "terminal_share": 0.7511944188772639,
+        "bridge": {
+          "enterprise_value": 66353.96279779151,
+          "bridge_items": [
+            {
+              "name": "eligible excess cash",
+              "signed_amount": 4421.205970943524,
+              "unit": "USD millions",
+              "as_of": "2026-10-19 estimated",
+              "definition": "estimated cutoff cash less the provisional operating cash reserve, limited to available cash",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 August cash; Step 6 elapsed-period roll-forward",
+              "uncertainty": "estimated October cash and $1,000m reserve are unverified; no forecast ending cash added"
+            },
+            {
+              "name": "debt including finance leases",
+              "signed_amount": -15327.564383561643,
+              "unit": "USD millions",
+              "as_of": "2026-10-19 estimated",
+              "definition": "total interest-bearing debt including finance leases once",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 August current and noncurrent debt; Step 6 elapsed-period roll-forward",
+              "uncertainty": "carrying value, not market debt; August lease and cutoff changes uncertain"
+            },
+            {
+              "name": "other claims and non-operating assets",
+              "signed_amount": -306,
+              "unit": "USD millions",
+              "as_of": "2026-10-19",
+              "definition": "net nonoperating asset additions less non-common claims, not otherwise counted",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "notes and balance sheet, classifications incomplete",
+              "uncertainty": "unknown; omitted from partial result rather than asserted zero"
+            },
+            {
+              "name": "operating lease liability",
+              "signed_amount": null,
+              "unit": "USD millions",
+              "as_of": "2026-10-19",
+              "definition": "not separately deducted under rent-in-EBIT/FCFF convention",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 and p.21",
+              "uncertainty": "consistency with WACC and future peers must be reviewed"
+            }
+          ],
+          "cash_reported_august_1": 5411.0,
+          "debt_reported_august_1": 15357.0,
+          "cash_estimated_at_cutoff": 5421.205970943524,
+          "estimated_operating_cash_retained": 1000,
+          "estimated_eligible_excess_cash": 4421.205970943524,
+          "debt_estimated_at_cutoff": 15327.564383561643,
+          "debt_adjustment": -15327.564383561643,
+          "other_claims_and_nonoperating_assets_adjustment": -306,
+          "other_claims_status": "provided net adjustment",
+          "operating_lease_adjustment": null,
+          "operating_lease_policy": "rent remains in operating cash flows; no separate liability deduction under chosen policy",
+          "finance_lease_policy": "finance lease debt included once in total debt",
+          "equity_value_partial": 55141.60438517339,
+          "shares_outstanding_august_millions": 454.296736,
+          "incremental_dilution_proxy_millions": 2.2,
+          "estimated_diluted_shares_millions": 456.496736,
+          "shares_source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm cover and p.1; August 21 common shares plus Q2 diluted-less-basic weighted average as a proxy",
+          "shares_date": "August 21, 2026 cover count; October 19 estimate",
+          "shares_uncertainty": "award-based and subsequent share changes unverified",
+          "value_per_share_partial": 120.79298719273514,
+          "value_per_share": 120.79298719273514,
+          "equity_value": 55141.60438517339,
+          "bridge_status": "conditional itemized carrying-value estimate",
+          "other_claim_details": [
+            {
+              "name": "Company-owned life insurance",
+              "signed_amount": 600,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 13",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January carrying value used as cutoff estimate; operating forecast excludes its investment returns"
+            },
+            {
+              "name": "Prepaid forward asset",
+              "signed_amount": 25,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "Q2 FY2026 10-Q Note 5",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "August fair-value asset; financing-linked deferred-compensation hedge"
+            },
+            {
+              "name": "Deferred compensation",
+              "signed_amount": -650,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Notes 21 and 24",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January claim estimate; cash settlement of opening earned compensation not separately forecast"
+            },
+            {
+              "name": "Unfunded nonqualified/international pensions",
+              "signed_amount": -37,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 25",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January shortfall, pretax carrying proxy; full deduction conservative to assumed tax shield"
+            },
+            {
+              "name": "Net interest-rate swap liability",
+              "signed_amount": -106,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "Q2 FY2026 10-Q Notes 5 and 8",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "August derivative liability separate from carrying debt; no duplicate derivative cash flow in FCFF"
+            },
+            {
+              "name": "Accrued interest",
+              "signed_amount": -138,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 15",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January estimate for opening accrued financing interest; future interest excluded from FCFF"
+            }
+          ],
+          "classification_notes": [
+            "Goodwill, PP&E and residual operating assets remain in operating enterprise value; not added again.",
+            "Operating leases remain in EBIT and FCFF; operating lease assets/liabilities are not separately bridged. Finance leases are included in debt once.",
+            "Qualified pension surplus of 231 is not treated as freely distributable excess cash; no separate addition under restricted-surplus convention.",
+            "Operating payables, employee/insurance reserves, deferred occupancy and operating deferred taxes remain embedded in continuing operating economics; not an extra financing deduction.",
+            "Dividends payable are distributions to the same common owners; not an additional non-common claim in this cum-distribution equity value.",
+            "No preferred equity or noncontrolling interest is shown in Target consolidated statements; zero separate claim is an evidenced classification, not an unexplained missing value.",
+            "The bridge is specified under explicit carrying-value/classification assumptions; unreported cutoff balances, award dilution and fair-value differences remain estimation risks.",
+            "Current/noncurrent income-tax accruals are treated as continuing operating tax float under the constant-balance/cash-operating-tax convention. Do not deduct them again as financing debt. A separate 780 immediate-settlement stress can test cessation of that float; it is not the base convention."
+          ]
+        },
+        "failures": [],
+        "sensitivity": [
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 137.57550084352883
+          },
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 149.85749552584042
+          },
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 167.80456275123626
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 113.76969320566394
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 120.79298719273514
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 130.31756350119284
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 95.88799712063798
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 99.93984157237028
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 105.11751755556301
+          }
+        ]
+      },
+      "investment": {
+        "candidate_weight": 0.0,
+        "price": 153.29,
+        "reference_price": 153.29,
+        "price_is_hypothetical": false,
+        "review_price": 96.63438975418812,
+        "margin_of_safety": 0.2,
+        "issuer_cap": 0.05,
+        "scenario_loss_fraction": 0.43870575419345303,
+        "scenario_loss_contribution": 0.0,
+        "scenario_loss_budget": 0.005,
+        "annual_cost": 0.0,
+        "minimum_sgov": 0.1,
+        "checks": {
+          "Price at or below base valuation less margin of safety": false,
+          "Issuer weight within concentration cap": true,
+          "Issuer scenario loss within NAV budget": true,
+          "Positive grid position available": false
+        },
+        "candidate_action": "DEFER_TARGET",
+        "zero_value_loss_contribution": 0.0,
+        "loss_boundary": "This budgets only the TGT sleeve loss to the low DCF case; other assets can also lose. It is neither total portfolio loss nor a maximum loss guarantee."
+      },
+      "core": {
+        "weights": {
+          "SGOV": 0.9,
+          "SCHR": 0.0,
+          "USIG": 0.0,
+          "ACWI": 0.1
+        },
+        "gross_return": 0.06046363662996688,
+        "annual_cost": 0.0,
+        "net_return": 0.06046363662996688,
+        "volatility": 0.011928844221901753,
+        "sgov_weight": 0.9,
+        "checks": {
+          "Weights sum to 100%": true,
+          "Long-only": true,
+          "SGOV reserve >= 10%": true,
+          "Estimated net return >= 6.0%": true
+        },
+        "passes": true
+      },
+      "baselines": {
+        "Equal weight": {
+          "weights": {
+            "SGOV": 0.25,
+            "SCHR": 0.25,
+            "USIG": 0.25,
+            "ACWI": 0.25
+          },
+          "gross_return": 0.08421015934307609,
+          "annual_cost": 0.0,
+          "net_return": 0.08421015934307609,
+          "volatility": 0.04968706155384772,
+          "sgov_weight": 0.25,
+          "checks": {
+            "Weights sum to 100%": true,
+            "Long-only": true,
+            "SGOV reserve >= 10%": true,
+            "Estimated net return >= 6.0%": true
+          },
+          "passes": true
+        },
+        "60/40 ACWI/USIG benchmark": {
+          "weights": {
+            "SGOV": 0.0,
+            "SCHR": 0.0,
+            "USIG": 0.4,
+            "ACWI": 0.6
+          },
+          "gross_return": 0.14386130947878895,
+          "annual_cost": 0.0,
+          "net_return": 0.14386130947878895,
+          "volatility": 0.08780181518216708,
+          "sgov_weight": 0.0,
+          "checks": {
+            "Weights sum to 100%": true,
+            "Long-only": true,
+            "SGOV reserve >= 10%": false,
+            "Estimated net return >= 6.0%": true
+          },
+          "passes": false
+        }
+      },
+      "combined_weights": {
+        "TGT": 0.0,
+        "SGOV": 0.9,
+        "SCHR": 0.0,
+        "USIG": 0.0,
+        "ACWI": 0.1
+      },
+      "financial_action": "DEFER_TARGET",
+      "system_recommendation": "DEFER",
+      "system_reasons": [
+        "Frozen sources and estimated corporate inputs do not establish a current investment recommendation.",
+        "A real generative-AI review, its challenge, and student disposition must be preserved.",
+        "The capstone AI-off record, independent cold review, and student judgment must be completed."
+      ],
+      "limitations": [
+        "No combined expected return or volatility is estimated: TGT returns/covariances are not supplied.",
+        "The Project 2 6% hurdle applies only to its reference ETF core, not to the expanded portfolio.",
+        "DCF low case is not a statistical quantile or worst-case floor; total TGT loss would cost its full weight.",
+        "Prices and corporate statements use different dated sources; this is not a historical strategy backtest.",
+        "Original price-download timing and third-party redistribution rights remain unverified.",
+        "Debt cost, debt market-value proxy, terminal ROIC, cutoff balances and dilution are assumptions.",
+        "No taxes, trading spreads, turnover, drawdowns, or investor-specific suitability are modeled."
+      ],
+      "snapshot_id": "9d9298a5e00321012460dad36e926db792c1ae54f12a260e3fc45835e7110c3e"
+    },
+    "reserve_20_percent": {
+      "schema": "capstone-v1",
+      "case_kind": "frozen educational replay; not a current trade recommendation",
+      "corporate_as_of": "2026-10-19T16:00:00-04:00",
+      "portfolio_price_period": [
+        "2021-10-01",
+        "2026-09-01"
+      ],
+      "portfolio_returns_used": 59,
+      "verified_reuse_files": 12,
+      "controls": {
+        "price": 153.29,
+        "operating_margin_shift_pp": 0.0,
+        "annual_cost": 0.0,
+        "last_36": false,
+        "minimum_sgov": 0.2
+      },
+      "corporate": {
+        "contract": {
+          "issuer": "TGT",
+          "currency": "USD",
+          "value_unit": "USD per share",
+          "as_of": "2026-10-19T16:00:00-04:00",
+          "price_basis": "unadjusted provider daily close or labeled hypothetical price",
+          "version": "valuation-position-v1",
+          "low_value": 86.04079493968558,
+          "base_value": 120.79298719273514,
+          "high_value": 153.11931747042377,
+          "reference_price": 153.29,
+          "operating_margin_shift_pp": 0.0
+        },
+        "wacc": 0.0809412755445513,
+        "terminal_growth": 0.02,
+        "terminal_roic": 0.12,
+        "terminal_share": 0.7511944188772639,
+        "bridge": {
+          "enterprise_value": 66353.96279779151,
+          "bridge_items": [
+            {
+              "name": "eligible excess cash",
+              "signed_amount": 4421.205970943524,
+              "unit": "USD millions",
+              "as_of": "2026-10-19 estimated",
+              "definition": "estimated cutoff cash less the provisional operating cash reserve, limited to available cash",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 August cash; Step 6 elapsed-period roll-forward",
+              "uncertainty": "estimated October cash and $1,000m reserve are unverified; no forecast ending cash added"
+            },
+            {
+              "name": "debt including finance leases",
+              "signed_amount": -15327.564383561643,
+              "unit": "USD millions",
+              "as_of": "2026-10-19 estimated",
+              "definition": "total interest-bearing debt including finance leases once",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 August current and noncurrent debt; Step 6 elapsed-period roll-forward",
+              "uncertainty": "carrying value, not market debt; August lease and cutoff changes uncertain"
+            },
+            {
+              "name": "other claims and non-operating assets",
+              "signed_amount": -306,
+              "unit": "USD millions",
+              "as_of": "2026-10-19",
+              "definition": "net nonoperating asset additions less non-common claims, not otherwise counted",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "notes and balance sheet, classifications incomplete",
+              "uncertainty": "unknown; omitted from partial result rather than asserted zero"
+            },
+            {
+              "name": "operating lease liability",
+              "signed_amount": null,
+              "unit": "USD millions",
+              "as_of": "2026-10-19",
+              "definition": "not separately deducted under rent-in-EBIT/FCFF convention",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "p.3 and p.21",
+              "uncertainty": "consistency with WACC and future peers must be reviewed"
+            }
+          ],
+          "cash_reported_august_1": 5411.0,
+          "debt_reported_august_1": 15357.0,
+          "cash_estimated_at_cutoff": 5421.205970943524,
+          "estimated_operating_cash_retained": 1000,
+          "estimated_eligible_excess_cash": 4421.205970943524,
+          "debt_estimated_at_cutoff": 15327.564383561643,
+          "debt_adjustment": -15327.564383561643,
+          "other_claims_and_nonoperating_assets_adjustment": -306,
+          "other_claims_status": "provided net adjustment",
+          "operating_lease_adjustment": null,
+          "operating_lease_policy": "rent remains in operating cash flows; no separate liability deduction under chosen policy",
+          "finance_lease_policy": "finance lease debt included once in total debt",
+          "equity_value_partial": 55141.60438517339,
+          "shares_outstanding_august_millions": 454.296736,
+          "incremental_dilution_proxy_millions": 2.2,
+          "estimated_diluted_shares_millions": 456.496736,
+          "shares_source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm cover and p.1; August 21 common shares plus Q2 diluted-less-basic weighted average as a proxy",
+          "shares_date": "August 21, 2026 cover count; October 19 estimate",
+          "shares_uncertainty": "award-based and subsequent share changes unverified",
+          "value_per_share_partial": 120.79298719273514,
+          "value_per_share": 120.79298719273514,
+          "equity_value": 55141.60438517339,
+          "bridge_status": "conditional itemized carrying-value estimate",
+          "other_claim_details": [
+            {
+              "name": "Company-owned life insurance",
+              "signed_amount": 600,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 13",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January carrying value used as cutoff estimate; operating forecast excludes its investment returns"
+            },
+            {
+              "name": "Prepaid forward asset",
+              "signed_amount": 25,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "Q2 FY2026 10-Q Note 5",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "August fair-value asset; financing-linked deferred-compensation hedge"
+            },
+            {
+              "name": "Deferred compensation",
+              "signed_amount": -650,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Notes 21 and 24",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January claim estimate; cash settlement of opening earned compensation not separately forecast"
+            },
+            {
+              "name": "Unfunded nonqualified/international pensions",
+              "signed_amount": -37,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 25",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January shortfall, pretax carrying proxy; full deduction conservative to assumed tax shield"
+            },
+            {
+              "name": "Net interest-rate swap liability",
+              "signed_amount": -106,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
+              "locator": "Q2 FY2026 10-Q Notes 5 and 8",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "August derivative liability separate from carrying debt; no duplicate derivative cash flow in FCFF"
+            },
+            {
+              "name": "Accrued interest",
+              "signed_amount": -138,
+              "unit": "USD millions",
+              "source": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+              "locator": "FY2025 10-K Note 15",
+              "classification": "reported historical amount; cutoff carrying estimate",
+              "judgment": "January estimate for opening accrued financing interest; future interest excluded from FCFF"
+            }
+          ],
+          "classification_notes": [
+            "Goodwill, PP&E and residual operating assets remain in operating enterprise value; not added again.",
+            "Operating leases remain in EBIT and FCFF; operating lease assets/liabilities are not separately bridged. Finance leases are included in debt once.",
+            "Qualified pension surplus of 231 is not treated as freely distributable excess cash; no separate addition under restricted-surplus convention.",
+            "Operating payables, employee/insurance reserves, deferred occupancy and operating deferred taxes remain embedded in continuing operating economics; not an extra financing deduction.",
+            "Dividends payable are distributions to the same common owners; not an additional non-common claim in this cum-distribution equity value.",
+            "No preferred equity or noncontrolling interest is shown in Target consolidated statements; zero separate claim is an evidenced classification, not an unexplained missing value.",
+            "The bridge is specified under explicit carrying-value/classification assumptions; unreported cutoff balances, award dilution and fair-value differences remain estimation risks.",
+            "Current/noncurrent income-tax accruals are treated as continuing operating tax float under the constant-balance/cash-operating-tax convention. Do not deduct them again as financing debt. A separate 780 immediate-settlement stress can test cessation of that float; it is not the base convention."
+          ]
+        },
+        "failures": [],
+        "sensitivity": [
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 137.57550084352883
+          },
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 149.85749552584042
+          },
+          {
+            "wacc": 0.0709412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 167.80456275123626
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 113.76969320566394
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 120.79298719273514
+          },
+          {
+            "wacc": 0.0809412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 130.31756350119284
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.01,
+            "partial_value_per_share": 95.88799712063798
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.02,
+            "partial_value_per_share": 99.93984157237028
+          },
+          {
+            "wacc": 0.0909412755445513,
+            "growth": 0.03,
+            "partial_value_per_share": 105.11751755556301
+          }
+        ]
+      },
+      "investment": {
+        "candidate_weight": 0.0,
+        "price": 153.29,
+        "reference_price": 153.29,
+        "price_is_hypothetical": false,
+        "review_price": 96.63438975418812,
+        "margin_of_safety": 0.2,
+        "issuer_cap": 0.05,
+        "scenario_loss_fraction": 0.43870575419345303,
+        "scenario_loss_contribution": 0.0,
+        "scenario_loss_budget": 0.005,
+        "annual_cost": 0.0,
+        "minimum_sgov": 0.2,
+        "checks": {
+          "Price at or below base valuation less margin of safety": false,
+          "Issuer weight within concentration cap": true,
+          "Issuer scenario loss within NAV budget": true,
+          "Positive grid position available": false
+        },
+        "candidate_action": "DEFER_TARGET",
+        "zero_value_loss_contribution": 0.0,
+        "loss_boundary": "This budgets only the TGT sleeve loss to the low DCF case; other assets can also lose. It is neither total portfolio loss nor a maximum loss guarantee."
+      },
+      "core": {
+        "weights": {
+          "SGOV": 0.7000000000000001,
+          "SCHR": 0.0,
+          "USIG": 0.0,
+          "ACWI": 0.30000000000000004
+        },
+        "gross_return": 0.06019889431572602,
+        "annual_cost": 0.0,
+        "net_return": 0.06019889431572602,
+        "volatility": 0.04555753602380293,
+        "sgov_weight": 0.7000000000000001,
+        "checks": {
+          "Weights sum to 100%": true,
+          "Long-only": true,
+          "SGOV reserve >= 20%": true,
+          "Estimated net return >= 6.0%": true
+        },
+        "passes": true
+      },
+      "baselines": {
+        "Equal weight": {
+          "weights": {
+            "SGOV": 0.25,
+            "SCHR": 0.25,
+            "USIG": 0.25,
+            "ACWI": 0.25
+          },
+          "gross_return": 0.037292080188955704,
+          "annual_cost": 0.0,
+          "net_return": 0.037292080188955704,
+          "volatility": 0.06542235503922648,
+          "sgov_weight": 0.25,
+          "checks": {
+            "Weights sum to 100%": true,
+            "Long-only": true,
+            "SGOV reserve >= 20%": true,
+            "Estimated net return >= 6.0%": false
+          },
+          "passes": false
+        },
+        "60/40 ACWI/USIG benchmark": {
+          "weights": {
+            "SGOV": 0.0,
+            "SCHR": 0.0,
+            "USIG": 0.4,
+            "ACWI": 0.6
+          },
+          "gross_return": 0.06765242231979074,
+          "annual_cost": 0.0,
+          "net_return": 0.06765242231979074,
+          "volatility": 0.11588757920945292,
+          "sgov_weight": 0.0,
+          "checks": {
+            "Weights sum to 100%": true,
+            "Long-only": true,
+            "SGOV reserve >= 20%": false,
+            "Estimated net return >= 6.0%": true
+          },
+          "passes": false
+        }
+      },
+      "combined_weights": {
+        "TGT": 0.0,
+        "SGOV": 0.7000000000000001,
+        "SCHR": 0.0,
+        "USIG": 0.0,
+        "ACWI": 0.30000000000000004
+      },
+      "financial_action": "DEFER_TARGET",
+      "system_recommendation": "DEFER",
+      "system_reasons": [
+        "Frozen sources and estimated corporate inputs do not establish a current investment recommendation.",
+        "A real generative-AI review, its challenge, and student disposition must be preserved.",
+        "The capstone AI-off record, independent cold review, and student judgment must be completed."
+      ],
+      "limitations": [
+        "No combined expected return or volatility is estimated: TGT returns/covariances are not supplied.",
+        "The Project 2 6% hurdle applies only to its reference ETF core, not to the expanded portfolio.",
+        "DCF low case is not a statistical quantile or worst-case floor; total TGT loss would cost its full weight.",
+        "Prices and corporate statements use different dated sources; this is not a historical strategy backtest.",
+        "Original price-download timing and third-party redistribution rights remain unverified.",
+        "Debt cost, debt market-value proxy, terminal ROIC, cutoff balances and dilution are assumptions.",
+        "No taxes, trading spreads, turnover, drawdowns, or investor-specific suitability are modeled."
+      ],
+      "snapshot_id": "27f009e0ddb46c74e619369d97a9ad9b2a1f23a2dcf1410253980719687333f2"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+AI used: ChatGPT/Codex assisted with implementation, source review, developer tests and documentation drafts. The exact underlying model/version was not exposed in this session. Any actual Purdue GenAI call and student disposition must be separately preserved. I am responsible for reviewing the analysis and owning the decision.
+
+Education only — not investment advice.
+
+# Capstone validation and AI-use record
+
+## Status and decision boundary
+
+Working record, not a complete submission. Numeric engines and the guarded AI route are implemented. Actual Purdue generation/challenge, student AI-off prediction/run/reconciliation, independent cold review, student approval of the proposed recommendation, three recordings/transcripts, instructor repository access and Brightspace receipt remain incomplete. The proposed two-part recommendation is defer Target at the frozen price and defer production decision use. Developer tests do not establish student ownership or sound economic assumptions.
+
+## Research/reuse boundary
+
+The capstone joins existing Project 1 Target engines and Project 2 investment code. `data/reuse-provenance.json` records byte hashes, available source commit and the package-relative import change. Neither original project is edited. Original input status strings and earlier student approvals do not certify the capstone. Editions A/B are not submitted under the current capstone instructions. The actual earlier Project 1 grade is not used as evidence of capstone correctness.
+
+## Evidence graph
+
+| Claim / decision use | Component and source/as-of | Convention / output | Test and result | Owner / reversal trigger |
+|---|---|---|---|---|
+| Target price screen fails at saved close | Corporate model; October 19 inputs; SEC filing HTML and historical ledger | USD/share, low/base/high about 86.04/120.79/153.12; saved close 153.29; 20% policy discount screen about 96.63 | Prior memo known-answer reproduction and signed bridge tests passed | Student committee analyst; update price/valuation or withdraw on source failure |
+| Hypothetical low-price sleeve must be bounded | Position rule consumes the corporate contract | Loss to conditional low DCF case times TGT weight ≤0.5% NAV; cap 5%, issuer grid 0.5 points | Budget-tightening, total-weight and total-reserve checks passed | Student policy review pending; breach budget/cap stops reliance |
+| Margin deterioration can invalidate allocation | Future merchandise-cost share → FCFF → DCF → contract → investment | −1pp margin at hypothetical 95 reduces base value and triggers financing/accounting failures | Actual developer end-to-end test produces STOP; Target funded weight zero | Student; do not finance a sleeve on failed corporate outputs |
+| Reference ETF core is reproducible, not an expanded-portfolio forecast | Project 2 saved September-ending price series; 59 returns | Annual arithmetic mean and sample covariance; constrained 70/30; estimated 6.02% net and 4.56% volatility | Prior output known answers, cost and window sensitivities passed | Student; infeasible mandate or failed source check stops allocation |
+| Component agreement is not independent confirmation | Shared assumptions and dates in the interface | Corporate model date differs from ETF history and November monitoring capture; no historical backtest claim | Entity/date/currency/unit/price-basis/version contradiction tests passed | Student; mismatches block use rather than silently convert |
+| AI review is attributable and cannot approve a trade | `ai_review.py`, exact per-snapshot prompt and actual response required | Copied metrics and exact quote guard; missing/unreviewed/invalid output withholds release | Synthetic adversarial fixtures passed; actual model run pending | Student independently challenges meaning; BLOCK finding requires resolution |
+
+## Interface audit
+
+| Interface | Expected contract | Failure consequence and response |
+|---|---|---|
+| Issuer | TGT | AJG/other ticker rejected |
+| Date | Exact October 19 corporate cutoff across corporate fields | Different date rejected; later evidence not substituted into this replay |
+| Currency/scale | USD financial millions and million shares upstream; USD/share downstream | EUR or USD-millions downstream rejected; no silent scale inference |
+| Price basis | Unadjusted provider close or explicitly hypothetical comparison price | Adjusted-return-price basis rejected |
+| Frequency | Annual DCF inputs; monthly ETF returns annualized consistently | No Treasury yield treated as ETF return; no TGT expected return inferred from price/value gap |
+| Scenario | Future margin shifts affect FY2027–FY2031 cost shares; cutoff/stub unchanged | Accounting/funding failures stop the sleeve even if another numeric screen passes |
+| Weight | Total NAV, issuer 0.5-point grid, ETF core five-point grid | Recheck total SGOV reserve after funding TGT; no rounding into a false pass |
+| Model version | `valuation-position-v1`; full snapshot hash for AI | Mismatched contract/review rejected |
+| Ownership | Student prediction, actual model output and independent review are separate | No AI-generated student attestation or synthetic actual-response claim |
+
+## Executed developer validation
+
+`outputs/reproduced-results.json` contains actual execution timestamps, inputs, contract, accounting failures, allocation and snapshot IDs for reference, hypothetical price, adverse/favorable margin, cost, shorter window and reserve cases. It is **not** a precommitted AI-off exercise. Unit tests reproduce prior published answers, check known FCFF and EV/equity calculations, invalid inputs, changed financial behavior, wrong interface data and missing/corrupt evidence. UI tests cover launch, scenario failure, restoration, missing manual attribution and stress-table rendering. Actual counts and environment are preserved in `outputs/developer-verification.json` after execution; do not treat this paragraph as proof of an unexecuted check.
+
+The adverse margin case demonstrates a meaningful failure condition rather than merely showing that code runs. WACC/growth sensitivity does not validate the assumed debt cost, market-value proxy or terminal economics. The reuse hash checks source preservation, not original vendor authenticity or permission.
+
+## AI output challenge
+
+The required generative component performs qualitative cross-component reasoning; arithmetic remains deterministic. A missing, malformed, stale-snapshot, altered-metric or blocking review cannot release the packet. A synthetic negative test deliberately shows false semantic prose passing a syntactic guard, so independent human review remains required. No synthetic fixture is described as actual generated content. See `docs/ai-component.md` for the actual Purdue route, evidence receipt and permitted manual fallback.
+
+Pending actual evidence: exact prompt, model actually exposed, date, raw response, guard outcome, one consequential independently checked finding, student disposition (accept/qualify/correct/reject), correction/retest if needed and decision effect. Code implementation and ChatGPT preparation alone do not satisfy the actual in-system call requirement.
+
+## Locked Changed-Input Record — incomplete
+
+No capstone student prediction is created by this assistant. The student must write it with AI off and commit/push before execution. Required record: original control/old/new values and units; expected direction/magnitude and financial reasoning; expected action/system effect; actual timestamp and immutable commit; actual before/after/restored output; student prediction-versus-actual reconciliation; diagnosis and decision effect. Follow `docs/independent-work-guide.md`. `student_experiment.py` is a mechanical recorder, not proof of independent authorship. Earlier Project 1/2 records and developer scenarios do not substitute.
+
+## Exactly three failure-budget priorities
+
+| Priority | Failure mode / uncertainty | Decision effect | Decisive check / response |
+|---:|---|---|---|
+| 1 | Stale/incorrect issuer data, unit/date mismatch, assumed debt cost or distorted terminal economics | Valuation and position can agree for the wrong reason | Contract/hash checks; source-to-claim trace; independent refreshed corporate evidence before real use; defer meanwhile |
+| 2 | Low DCF case mistaken for worst loss; absent TGT/core covariance | Oversized risk or fabricated combined performance | Budget/total-loss comparison, margin-to-STOP test, reserve check; withhold combined risk metrics and any loss guarantee |
+| 3 | AI generates plausible false reasoning, stale evidence or untraceable figures | Committee relies on unsupported narrative | Snapshot/metric/quote guard plus actual human challenge; withhold invalid/blocking/unreviewed response |
+
+## Cold-run and consistency evidence
+
+Developer isolated-environment setup and automated UI runs are recorded separately from an independent reviewer. First setup failure: sandboxed venv creation failed at `ensurepip`; repeating setup with approved execution permissions succeeded. No changed financial assumption was used to clear that environment failure. A README-only reviewer on another machine has not yet been claimed; record environment, command, elapsed time, first failure, response and visible-output location when actually performed.
+
+Memo, launch draft and recording guide use the same frozen values and defer/conditional-use boundary. Videos, corrected transcripts and final manifest timestamps cannot be reconciled until they exist. This repository is private; instructor access is not assumed. No Brightspace submission or receipt is claimed.
+
+## Material AI use and disposition log
+
+| Interaction | Work and disposition | Evidence / limitation |
+|---|---|---|
+| December 7, ChatGPT/Codex, underlying model/version not exposed | Inspected current assignment and earlier code; chose reuse and proposed an integrated Target position screen | User chose Target/Project 2 approach; final policy and recommendation approval still pending |
+| December 7, same tools | Proposed per-share interface and bounded sleeve; rejected attributing ETF-only performance to the TGT-inclusive portfolio | Independently checked reused universe and absent TGT returns/covariances; combined metrics withheld |
+| December 7, same tools | Implemented guarded Purdue route, synthetic adversarial checks, financial tests and document drafts | Actual run results recorded by verification tool; no Purdue output or student acceptance invented |
+| Pending, Purdue GenAI Studio model not yet supplied | Actual semantic evidence challenge and independent disposition | Required before final freeze; do not fill from a canned example |
+
+## Limitations that change the action
+
+The low scenario is not a guaranteed floor; historical ETF estimates are not forecasts; adjusted prices can be revised; no combined Target risk estimate exists. Data rights and original price timing remain unresolved. Debt cost, weights, cutoff cash/debt, dilution and terminal ROIC remain conditional. Production use is deferred rather than treating tests or disclosure as cures. Later real use requires refreshed admissible sources, approved assumptions, independently challenged AI evidence and a committee decision. This draft is not student approval or a grade guarantee.

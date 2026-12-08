@@ -1,0 +1,124 @@
+[
+  {
+    "original_project": "target-finance-ai-project",
+    "original_path": "financial_engine.py",
+    "destination": "reused/corporate/financial_engine.py",
+    "original_sha256": "47372937991b2606668ce565d786dc312b046d6a9dedb1e2968d295ab2a9f4c0",
+    "copied_sha256": "47372937991b2606668ce565d786dc312b046d6a9dedb1e2968d295ab2a9f4c0",
+    "source_commit": null,
+    "boundary": "Current local coursework copy; hash proves copying, not original source authenticity.",
+    "capstone_edits": []
+  },
+  {
+    "original_project": "target-finance-ai-project",
+    "original_path": "valuation_engine.py",
+    "destination": "reused/corporate/valuation_engine.py",
+    "original_sha256": "2e1ab28e09ffbbaf488458132124892036a91e0959bfd040d6831db827dd1e58",
+    "copied_sha256": "d14b5499499488ae46eb5c88bad422273fe8f7d7bd44ef083d3ab931b97b83f5",
+    "source_commit": null,
+    "boundary": "Current local coursework copy; hash proves copying, not original source authenticity.",
+    "capstone_edits": [
+      "Only import changed to package-relative financial_engine; formulas unchanged."
+    ]
+  },
+  {
+    "original_project": "target-finance-ai-project",
+    "original_path": "data/historical-reported.json",
+    "destination": "reused/corporate/data/historical-reported.json",
+    "original_sha256": "1f9055bf9bbec486cc5e19928c0438120c7f709c7bc0399c126f95847564984d",
+    "copied_sha256": "1f9055bf9bbec486cc5e19928c0438120c7f709c7bc0399c126f95847564984d",
+    "source_commit": null,
+    "boundary": "Current local coursework copy; hash proves copying, not original source authenticity.",
+    "capstone_edits": []
+  },
+  {
+    "original_project": "target-finance-ai-project",
+    "original_path": "data/historical-reconciliation.json",
+    "destination": "reused/corporate/data/historical-reconciliation.json",
+    "original_sha256": "6495eb708dec7b542b911be484632707298b2bda0363080a9f5df85ab1dafbf0",
+    "copied_sha256": "6495eb708dec7b542b911be484632707298b2bda0363080a9f5df85ab1dafbf0",
+    "source_commit": null,
+    "boundary": "Current local coursework copy; hash proves copying, not original source authenticity.",
+    "capstone_edits": []
+  },
+  {
+    "original_project": "target-finance-ai-project",
+    "original_path": "data/model-inputs-step6.json",
+    "destination": "reused/corporate/data/model-inputs-step6.json",
+    "original_sha256": "a7f36f89e04a4675666255ed249bfc2bd6607d3a438f4c668ebdd0f992ba2125",
+    "copied_sha256": "a7f36f89e04a4675666255ed249bfc2bd6607d3a438f4c668ebdd0f992ba2125",
+    "source_commit": null,
+    "boundary": "Current local coursework copy; hash proves copying, not original source authenticity.",
+    "capstone_edits": []
+  },
+  {
+    "original_project": "target-finance-ai-project",
+    "original_path": "data/model-inputs-step7.json",
+    "destination": "reused/corporate/data/model-inputs-step7.json",
+    "original_sha256": "3d3ebf275bb51c50e772096499669a0b5f9fe2a5ecc3b74f0d794176c36f5b0d",
+    "copied_sha256": "3d3ebf275bb51c50e772096499669a0b5f9fe2a5ecc3b74f0d794176c36f5b0d",
+    "source_commit": null,
+    "boundary": "Current local coursework copy; hash proves copying, not original source authenticity.",
+    "capstone_edits": []
+  },
+  {
+    "original_project": "target-finance-ai-project",
+    "original_path": "data/source-fy2024-10k.html",
+    "destination": "reused/corporate/data/source-fy2024-10k.html",
+    "original_sha256": "29637f8f6e1e71b9095d23407e933e6a3e732bbb041c95196804f1dab02e20eb",
+    "copied_sha256": "29637f8f6e1e71b9095d23407e933e6a3e732bbb041c95196804f1dab02e20eb",
+    "source_commit": null,
+    "boundary": "Current local coursework copy; hash proves copying, not original source authenticity.",
+    "capstone_edits": []
+  },
+  {
+    "original_project": "target-finance-ai-project",
+    "original_path": "data/source-fy2025-10k.html",
+    "destination": "reused/corporate/data/source-fy2025-10k.html",
+    "original_sha256": "d304c51f1c4619cf5b014017e3d1c7ae33b4883ecf0a168af9a624c0479e1ed8",
+    "copied_sha256": "d304c51f1c4619cf5b014017e3d1c7ae33b4883ecf0a168af9a624c0479e1ed8",
+    "source_commit": null,
+    "boundary": "Current local coursework copy; hash proves copying, not original source authenticity.",
+    "capstone_edits": []
+  },
+  {
+    "original_project": "target-finance-ai-project",
+    "original_path": "data/source-q2-2026-10q.html",
+    "destination": "reused/corporate/data/source-q2-2026-10q.html",
+    "original_sha256": "961188538fe4dda5b54b1ca38992b03300e1454160cf6072f5a01f16cc1115e9",
+    "copied_sha256": "961188538fe4dda5b54b1ca38992b03300e1454160cf6072f5a01f16cc1115e9",
+    "source_commit": null,
+    "boundary": "Current local coursework copy; hash proves copying, not original source authenticity.",
+    "capstone_edits": []
+  },
+  {
+    "original_project": "project-2-investment-management",
+    "original_path": "portfolio_engine.py",
+    "destination": "reused/investment/portfolio_engine.py",
+    "original_sha256": "b9e2c0b91ecb8a3a5e1c5bfd7856ae8edcc48b373ed26b23bf5d78a562a15eea",
+    "copied_sha256": "b9e2c0b91ecb8a3a5e1c5bfd7856ae8edcc48b373ed26b23bf5d78a562a15eea",
+    "source_commit": "49e9ae3cc0fd6967ada3b631c16ca7a0f723d57e",
+    "boundary": "Current local coursework copy; hash proves copying, not original source authenticity.",
+    "capstone_edits": []
+  },
+  {
+    "original_project": "project-2-investment-management",
+    "original_path": "data/prices.csv",
+    "destination": "data/prices.csv",
+    "original_sha256": "b8b78ad16aaef542fbcd266e65b2ff7502ff76a7a9fb1747869d31de9f8cc260",
+    "copied_sha256": "b8b78ad16aaef542fbcd266e65b2ff7502ff76a7a9fb1747869d31de9f8cc260",
+    "source_commit": "49e9ae3cc0fd6967ada3b631c16ca7a0f723d57e",
+    "boundary": "Current local coursework copy; hash proves copying, not original source authenticity.",
+    "capstone_edits": []
+  },
+  {
+    "original_project": "project-2-investment-management",
+    "original_path": "data/source-evidence/dgs10-20261120T060822Z.html",
+    "destination": "reused/investment/data/source-evidence/dgs10-20261120T060822Z.html",
+    "original_sha256": "9a2017ca4195f97c8246fa92112cdff6c3fac4a94d06c72177b5d73f31da80e1",
+    "copied_sha256": "9a2017ca4195f97c8246fa92112cdff6c3fac4a94d06c72177b5d73f31da80e1",
+    "source_commit": "49e9ae3cc0fd6967ada3b631c16ca7a0f723d57e",
+    "boundary": "Current local coursework copy; hash proves copying, not original source authenticity.",
+    "capstone_edits": []
+  }
+]

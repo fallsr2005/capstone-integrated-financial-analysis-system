@@ -1,0 +1,23 @@
+# Capstone completion status
+
+Working checklist derived from the [capstone assignment](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/capstone-integrated-financial-analysis-system.md), current student checklist and supplied 400-point rubric. Not an instructor-issued approval. Final due date must be read from the Brightspace assignment header.
+
+- [x] Separate private repository and connected local folder.
+- [x] Reuse and identify corporate-finance and investment components; originals preserved.
+- [x] Build Python web app and material valuation-to-allocation interface.
+- [x] Explicit two-part recommendation draft, action range, limitations and reversal triggers.
+- [x] Known-answer and cross-component/failure tests, actual developer output, evidence graph, interface audit and three-priority failure budget.
+- [x] Implement actual Purdue API route, output guard and decision gate; synthetic tests explicitly distinguished from real generation.
+- [ ] Execute a real Purdue generation or documented permitted manual protocol; independently challenge a consequential response, preserve disposition and decision effect.
+- [ ] Student reviews and owns the proposed 20% price discount, 5% issuer cap, 0.5%-NAV scenario budget, horizon and final recommendation.
+- [ ] Student independently writes and commits/pushes a new AI-off prediction before the run, performs the AI-closed experiment, supplies their reconciliation/actual decision effect and restoration evidence.
+- [ ] Independent reviewer performs a README-only cold run and records actual first failure/response; developer isolation/UI tests do not substitute for this claim.
+- [x] Prepare Markdown memo, validation record and approximately 800-word launch-post draft. Draft publishing optional.
+- [ ] Record Video 1 ≤6:00, Video 2 ≤10:00, Video 3 ≤8:00. Each opens with required disclosures; Video 3 opens live. Face on camera unless approved accommodation.
+- [ ] Correct captions against final audio; save actual `docs/transcript-video-1.txt`, `-2.txt`, `-3.txt`. Preparation scripts are not transcripts.
+- [ ] Populate all three video URLs, actual durations/timestamp indices, access confirmations and actual transcript locations in manifest.
+- [ ] Give instructional team access to the private repository; verify every submitted link without owner credentials as applicable.
+- [ ] Reconcile and freeze final files and commit after student evidence and videos exist; retain immutable original prediction.
+- [ ] Attach the same memo/validation/launch `.md` files and required manifest/transcripts or repository transcript links in Brightspace; include repository and YouTube links; save actual receipt.
+
+The code and drafts are not the complete assignment while student/AI/video evidence is missing. A complete bundle permits grading; an A+ cannot be promised.

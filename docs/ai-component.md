@@ -1,0 +1,21 @@
+# Actual generative-AI component and completion protocol
+
+The component is `ai_review.py:run_genai_review`; the guard is `validate_review`; the release gate is `committee_gate`. The task is qualitative challenge of the valuation/allocation reasoning, dependency and evidence boundaries. Numeric calculations remain in deterministic code. Missing review, altered metrics, incorrect snapshot, unsupported quotes, BLOCK findings or absent human challenge withhold release. No model is allowed to approve an investment.
+
+## API route
+
+Follow [Purdue RCAC's API guide](https://docs.rcac.purdue.edu/services/genai/api/). Sign in yourself and obtain/manage the credential through Purdue. Do not paste it into chat or commit it. Configure `GENAI_API_KEY` and `GENAI_MODEL` in the local process environment; `.env.example` names variables but is not automatically loaded. The model must be an ID actually available to your account, retrieved from `https://genai.rcac.purdue.edu/api/models`. The completion endpoint is `https://genai.rcac.purdue.edu/api/chat/completions`.
+
+In the app choose **Run actual Purdue GenAI review**, then download the actual prompt/output/guard receipt. Read the response. Independently inspect at least one consequential finding, record whether it was accepted, qualified, corrected or rejected and why, and preserve the effect on the decision. Save the redacted receipt under `outputs/ai-review/` only after checking that it contains no personal data or secrets. A checkbox alone is not an adequate disposition record.
+
+## Manual protocol if API access/request fails
+
+Preserve the real access/failure note; do not invent a failed call. Download the exact prompt for the selected input snapshot, use it in Purdue GenAI Studio, and paste the actual response into the app's manual protocol with the model name/ID actually shown. Download the receipt, validate it and document the independent challenge. The exact prompt, raw output and validation must remain available. A canned fixture or code-generated paragraph is not a substitute for a model response.
+
+## Challenge and failure tests
+
+Unit tests use explicitly synthetic fixtures to corrupt copied numbers, quote attribution, verdict, snapshot identity and JSON structure. A separate negative test intentionally supplies semantically false prose that passes the syntactic guard: this exposes the need for independent human challenge. Do not describe that fixture as a real AI mistake. The rubric also requires an actual challenged/corrected in-system generative output; that evidence is still pending.
+
+## Status
+
+No Purdue API key/model is configured in the current execution environment. No successful Purdue call, manual response, student acceptance or actual model-output challenge is claimed. This requirement remains incomplete until actual evidence is supplied and checked.

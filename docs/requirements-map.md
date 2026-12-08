@@ -1,0 +1,21 @@
+# Assignment and rubric evidence map
+
+The Brightspace rubric totals 400: problem/decision 60, data 60, financial judgment 80, technical 60, validation 100, communication 40. These are grading categories, not automatic scores for files. No A+ is guaranteed.
+
+| Requirement / rubric evidence | Implemented location | Remaining evidence |
+|---|---|---|
+| Runnable Python web app and understandable data flow | README, app.py, capstone_engine.py, requirements.txt; isolated setup and UI tests | Independent README-only reviewer and final instructor access |
+| Corporate and investment integration with material input | Reused operating/DCF model exports typed per-share scenarios to position sizing; financing/source/reserve failures stop allocation | Student confirms policy, scope and recommendation |
+| Reuse rather than a new unrelated third system | data/reuse-provenance.json and source/repair audit | Earlier local Project 1 distribution has no available source commit; hashes recorded honestly |
+| Load-bearing generative-AI component, guard and real challenge | ai_review.py:run_genai_review / validate_review / committee_gate; genuine issuer passage and decision challenge | Actual Purdue response, named model, independent checked finding and disposition |
+| New locked AI-off prediction, run and reconciliation | Mechanical recorder and independent-work guide | Student-authored pre-run commit, AI-closed run, actual diagnosis/effect/restoration |
+| Cross-component/shared-input failure test | Corporate-margin end-to-end STOP; wrong issuer/date/unit/currency/price-basis/version checks | Developer evidence implemented; student must understand and explain it |
+| Two-part recommendation and reversal triggers | Memo, app, validation | Final student judgment pending |
+| Traceable sources and finance conventions | Copied filing HTML/ledger, source audit, SHA checks, explicit WACC/terminal/bridge units | Original retrieval/rights, current freshness and economic assumptions remain limitations; no false resolution |
+| Evidence graph, interface audit, three-risk failure budget | Validation record | Independent cold-review log remains to complete |
+| Named AI disclosure and education statement in required surfaces | README, memo, launch draft and opening recording cues | Actual spoken openings must be checked after recording |
+| Three distinct videos and corrected transcripts | Short preparation guide | Actual six/ten/eight-minute-or-shorter recordings, URLs and actual transcripts |
+| Launch-post draft about 800 words | docs/launch-post.md | Student review; publishing optional |
+| Manifest and coherent frozen package | manifest.csv, submission checklist | Fill actual links/durations/indices/access, reconcile and freeze after student work |
+
+Source: [capstone assignment](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/capstone-integrated-financial-analysis-system.md), [student checklist](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/major-project-student-checklist.md), [Week 15 handout](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/lessons/week-15/student-handout.md). The current project-specific Markdown/no-editions instructions govern over generic earlier-project PDF/Edition examples.
