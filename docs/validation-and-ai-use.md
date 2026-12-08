@@ -43,6 +43,8 @@ The capstone joins existing Project 1 Target engines and Project 2 investment co
 
 The adverse margin case demonstrates a meaningful failure condition rather than merely showing that code runs. WACC/growth sensitivity does not validate the assumed debt cost, market-value proxy or terminal economics. The reuse hash checks source preservation, not original vendor authenticity or permission.
 
+Actual final developer checks: 32 tests passed with no skips in the isolated environment; 32 also passed from the Git-archived application without parent-project dependencies. `outputs/export-verification.json` identifies the specific tested commit and execution time. `pip check` found no broken requirements. The running local server returned `ok` from its health endpoint. UI tests use an in-process Streamlit runner, not a human visual review. No new source-data download or actual Purdue generation occurred in these checks.
+
 ## AI output challenge
 
 The required generative component performs qualitative cross-component reasoning; arithmetic remains deterministic. A missing, malformed, stale-snapshot, altered-metric or blocking review cannot release the packet. A synthetic negative test deliberately shows false semantic prose passing a syntactic guard, so independent human review remains required. No synthetic fixture is described as actual generated content. See `docs/ai-component.md` for the actual Purdue route, evidence receipt and permitted manual fallback.

@@ -2,5 +2,5 @@
 *.py text eol=lf
 *.md text eol=lf
 *.json text eol=lf
-reused/** -text
-data/prices.csv -text
+reused/** -text -whitespace
+data/prices.csv -text -whitespace

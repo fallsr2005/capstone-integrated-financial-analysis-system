@@ -27,6 +27,8 @@ Type the printed Local URL into Chrome. No market-data download or AI key is nee
 
 The second command writes a new timestamped developer run, not an AI-off student record. Original projects are not modified. Every imported source/code file is hash-checked against `data/reuse-provenance.json`; do not silently overwrite imports to clear a failure.
 
+Actual verification: **32 tests passed with no skips** in the new isolated environment and again in a Git-exported copy. `outputs/developer-verification.json` records the environment and local run; `outputs/export-verification.json` identifies the tested exported commit. UI checks use Streamlit's in-process runner; they are not an independent human visual/access review. The local server also returned a successful health response. Dependency checks reported no broken requirements.
+
 ## Actual AI component
 
 `ai_review.py:run_genai_review` calls Purdue GenAI Studio. It interprets qualitative evidence and challenges the link between valuation and investment claims; code does not substitute a canned paragraph for that work. `validate_review` checks metrics, snapshot identity and exact evidence quotations. `committee_gate` withholds missing, invalid, blocking or unreviewed output. A valid response is not necessarily true: an explicit adversarial test demonstrates that limit.
