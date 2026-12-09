@@ -4,7 +4,7 @@ Education only — not investment advice.
 
 # Capstone — Integrated Financial Analysis System
 
-For a classroom investment committee with no current Target holding, this system asks whether a Target sleeve is justified by a frozen valuation and how its downside scenario constrains position size. The proposed horizon is 12–24 months with quarterly operating review. Policy limits require student review; no investor-specific suitability is established.
+For a classroom investment committee with no current Target holding, this system asks whether a Target sleeve is justified by a frozen valuation and how its downside scenario constrains position size. The proposed horizon is 12–24 months with quarterly operating review. The student accepted the four policy limits for classroom testing; the horizon and monitoring schedule remain for review; no investor-specific suitability is established.
 
 **Two-part draft recommendation: defer Target at the saved price; defer the system for actual investment use.** Permit only a classroom evaluation after independent review. At the $153.29 saved provider close, the margin-of-safety screen fails. Low/base/high valuations reproduce approximately $86.04/$120.79/$153.12. The reference ETF core reproduces 70% SGOV / 30% ACWI, but its historical estimates do not describe an expanded portfolio containing Target.
 

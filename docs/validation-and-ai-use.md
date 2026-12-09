@@ -6,7 +6,15 @@ Education only — not investment advice.
 
 ## Status and decision boundary
 
-Working record, not a complete submission. Numeric engines and the guarded AI route are implemented. The actual Purdue generation and one student-checked rejection/decision effect are preserved; remaining AI findings, student AI-off prediction/run/reconciliation, independent cold review, allocation-policy/horizon review, three recordings/transcripts, instructor repository access and Brightspace receipt remain incomplete. The student supports continued deferral of Target and explicitly recommends deferring actual investment system use while continuing classroom testing. Developer tests do not establish student ownership or sound economic assumptions.
+Working record, not a complete submission. Numeric engines and the guarded AI route are implemented. The actual Purdue generation and one student-checked rejection/decision effect are preserved; remaining AI findings, student AI-off prediction/run/reconciliation, independent cold review, horizon/monitoring review, three recordings/transcripts, instructor repository access and Brightspace receipt remain incomplete. The student supports continued deferral of Target and explicitly recommends deferring actual investment system use while continuing classroom testing. Developer tests do not establish student ownership or sound economic assumptions.
+
+## Student policy review
+
+The student supplied and approved this wording after the AI-assisted explanation of each limit's purpose:
+
+> I agree with the proposed limits (20% valuation discount, 5% Target cap, 0.5% scenario-loss budget, and 10% minimum SGOV) because it covers the price cushion, company concentration, modeled downside, and reserve.
+
+Recorded approval is for classroom testing under the student's system-use deferral. The purposes are a valuation cushion, issuer concentration control, sizing against a conditional downside scenario, and a Treasury-bill ETF reserve. These exact percentages are policy choices, not empirically established optimal settings, a maximum-loss guarantee, or approval of an actual investment. Codex explained the concepts and suggested the purpose categories; the student then supplied the agreement above. This is AI-assisted policy review, not the protected AI-off exercise. The proposed 12–24-month horizon and monitoring schedule remain for review.
 
 ## Research/reuse boundary
 
@@ -17,7 +25,7 @@ The capstone joins existing Project 1 Target engines and Project 2 investment co
 | Claim / decision use | Component and source/as-of | Convention / output | Test and result | Owner / reversal trigger |
 |---|---|---|---|---|
 | Target price screen fails at saved close | Corporate model; October 19 inputs; SEC filing HTML and historical ledger | USD/share, low/base/high about 86.04/120.79/153.12; saved close 153.29; 20% policy discount screen about 96.63 | Prior memo known-answer reproduction and signed bridge tests passed | Student committee analyst; update price/valuation or withdraw on source failure |
-| Hypothetical low-price sleeve must be bounded | Position rule consumes the corporate contract | Loss to conditional low DCF case times TGT weight ≤0.5% NAV; cap 5%, issuer grid 0.5 points | Budget-tightening, total-weight and total-reserve checks passed | Student policy review pending; breach budget/cap stops reliance |
+| Hypothetical low-price sleeve must be bounded | Position rule consumes the corporate contract | Loss to conditional low DCF case times TGT weight ≤0.5% NAV; cap 5%, issuer grid 0.5 points | Budget-tightening, total-weight and total-reserve checks passed | Student accepted classroom limits; breach budget/cap stops reliance |
 | Margin deterioration can invalidate allocation | Future merchandise-cost share → FCFF → DCF → contract → investment | −1pp margin at hypothetical 95 reduces base value and triggers financing/accounting failures | Actual developer end-to-end test produces STOP; Target funded weight zero | Student; do not finance a sleeve on failed corporate outputs |
 | Reference ETF core is reproducible, not an expanded-portfolio forecast | Project 2 saved September-ending price series; 59 returns | Annual arithmetic mean and sample covariance; constrained 70/30; estimated 6.02% net and 4.56% volatility | Prior output known answers, cost and window sensitivities passed | Student; infeasible mandate or failed source check stops allocation |
 | Component agreement is not independent confirmation | Shared assumptions and dates in the interface | Corporate model date differs from ETF history and November monitoring capture; no historical backtest claim | Entity/date/currency/unit/price-basis/version contradiction tests passed | Student; mismatches block use rather than silently convert |
@@ -75,7 +83,7 @@ Memo, launch draft and recording guide use the same frozen values and defer/cond
 
 | Interaction | Work and disposition | Evidence / limitation |
 |---|---|---|
-| December 7, ChatGPT/Codex, underlying model/version not exposed | Inspected current assignment and earlier code; chose reuse and proposed an integrated Target position screen | User chose Target/Project 2 approach; financial/system deferral stated later by the student; policy/horizon review remains pending |
+| December 7, ChatGPT/Codex, underlying model/version not exposed | Inspected current assignment and earlier code; chose reuse and proposed an integrated Target position screen | User chose Target/Project 2 approach; financial/system deferral stated later by the student; four classroom limits accepted later; horizon/monitoring review remains pending |
 | December 7, same tools | Proposed per-share interface and bounded sleeve; rejected attributing ETF-only performance to the TGT-inclusive portfolio | Independently checked reused universe and absent TGT returns/covariances; combined metrics withheld |
 | December 7, same tools | Implemented guarded Purdue route, synthetic adversarial checks, financial tests and document drafts | Actual run results recorded by verification tool; no Purdue output or student acceptance invented |
 | December 8 Eastern / December 9 UTC, Purdue GenAI API `gpt-oss:120b` | Student executed actual semantic evidence challenge; guard passed, model returned REVIEW with a BLOCK finding | Original prompt/response and hashes preserved; student DCF rejection and unchanged-deferral evidence explanation recorded; other findings remain open |
