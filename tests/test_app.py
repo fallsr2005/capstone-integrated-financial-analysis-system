@@ -37,6 +37,31 @@ class AppTests(unittest.TestCase):
         self.assertTrue(any('actual failure' in item.value for item in app.error))
         self.assertEqual(len(app.exception),0)
 
+    def test_reset_restores_all_five_controls_and_remains_stable(self):
+        app=self.app()
+        app.number_input(key='price').set_value(95.)
+        app.slider(key='margin').set_value(-.3)
+        app.slider(key='cost').set_value(45)
+        app.checkbox(key='recent').set_value(True)
+        app.slider(key='reserve').set_value(20)
+        app.run()
+        self.assertEqual(app.number_input(key='price').value,95.)
+        self.assertEqual(app.slider(key='margin').value,-.3)
+        self.assertEqual(app.slider(key='cost').value,45)
+        self.assertTrue(app.checkbox(key='recent').value)
+        self.assertEqual(app.slider(key='reserve').value,20)
+        next(button for button in app.button if button.label=='Restore all base controls').click().run()
+        for _ in range(2):
+            self.assertEqual(app.number_input(key='price').value,153.29)
+            self.assertEqual(app.slider(key='margin').value,0.)
+            self.assertEqual(app.slider(key='cost').value,0)
+            self.assertFalse(app.checkbox(key='recent').value)
+            self.assertEqual(app.slider(key='reserve').value,10)
+            self.assertEqual(app.metric[0].value,'DEFER_TARGET')
+            self.assertEqual(len(app.exception),0)
+            self.assertFalse(any('Session State API' in warning.value for warning in app.warning))
+            app.run()
+
     def test_standard_stresses_render(self):
         app=self.app()
         next(button for button in app.button if button.label=='Run standard developer stress suite').click().run()

@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-09T03:58:21.345519+00:00",
+  "reported_issue": "Restore button did not reset all base controls in the student browser session.",
+  "repair": "Assign all five baseline values explicitly in the callback; initialize widget state without conflicting default values.",
+  "regression": "All five controls changed, reset, and checked again after another rerun.",
+  "test_command": "python -m unittest discover -s tests -v",
+  "tests_run": 35,
+  "result": "OK; no skips",
+  "base_controls": {
+    "price": 153.29,
+    "margin": 0.0,
+    "cost": 0,
+    "recent": false,
+    "reserve": 10
+  },
+  "boundary": "Automated Streamlit checks passed; student browser confirmation pending."
+}

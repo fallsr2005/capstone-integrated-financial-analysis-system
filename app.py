@@ -11,20 +11,27 @@ st.title('Capstone — Target and Portfolio Decision')
 st.caption('AI used: ChatGPT/Codex assisted with code, tests, evidence review and presentation drafts. Purdue GenAI review is separately attributed when actually run. I am responsible for reviewing the analysis and owning the decision.')
 st.info('Education only — not investment advice. Frozen coursework replay, not current market analysis.')
 
+BASE_CONTROLS = {'price':153.29, 'margin':0., 'cost':0, 'recent':False, 'reserve':10}
+
 def restore_controls():
-    for key in ('price','margin','cost','recent','reserve'):
-        if key in st.session_state:
-            del st.session_state[key]
+    # Assign values explicitly: deleting keys can allow the browser's existing
+    # widget values to repopulate them during the next Streamlit rerun.
+    for key, value in BASE_CONTROLS.items():
+        st.session_state[key] = value
+
+for key, value in BASE_CONTROLS.items():
+    if key not in st.session_state:
+        st.session_state[key] = value
 
 with st.sidebar:
     st.header('Frozen case and scenarios')
-    price = st.number_input('TGT comparison price (USD per share)', min_value=50., max_value=250., value=153.29, step=1., key='price')
+    price = st.number_input('TGT comparison price (USD per share)', min_value=50., max_value=250., value=None, step=1., key='price')
     st.caption('153.29 is the saved October 19 provider daily close. Other entries are hypothetical, not new market observations.')
-    margin = st.slider('Future operating-margin shift (percentage points)', -1.5, 1., 0., .1, key='margin')
+    margin = st.slider('Future operating-margin shift (percentage points)', -1.5, 1., value=None, step=.1, key='margin')
     st.caption('Changes merchandise-cost share in FY2027–FY2031. Cutoff balances and FY2026 stub remain fixed. Bounds are scenario probes, not validated forecast intervals.')
-    cost = st.slider('Annual ETF-core implementation cost (basis points)', 0, 100, 0, 5, key='cost')
+    cost = st.slider('Annual ETF-core implementation cost (basis points)', 0, 100, value=None, step=5, key='cost')
     recent = st.checkbox('Use last 36 monthly returns for the ETF core', value=False, key='recent')
-    reserve = st.slider('Total-portfolio minimum SGOV (%)', 10, 50, 10, 5, key='reserve')
+    reserve = st.slider('Total-portfolio minimum SGOV (%)', 10, 50, value=None, step=5, key='reserve')
     st.button('Restore all base controls', on_click=restore_controls)
 
 try:
