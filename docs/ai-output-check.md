@@ -9,12 +9,20 @@ Automated result: guard valid, no structural errors. Model verdict: REVIEW. Find
 1. The DCF finding says the valuation treats the low case as a hard loss limit. Compare this claim with the app's warning about the low scenario and its separate complete-loss statement, and with `position_from_valuation` in `capstone_engine.py`.
 2. The issuer finding says competition language is insufficient evidence of margin improvement and asserts the model attributes a margin lift to differentiation. Compare the actual filing quotation, the evidence supplied in the prompt, and the labeled future cost/margin assumptions. Distinguish a valid uncertainty warning from an inference the prompt does not establish.
 
-## Student record — pending
+## Student record — actual DCF finding checked
 
-After checking the actual evidence, supply in your own words:
+The student restored the base controls and inspected the displayed warning. They supplied this actual app text:
 
-- Which claim you checked and what the app/source/code actually shows.
-- Whether you accept, qualify, correct or reject the claim, with the evidence that supports that choice.
-- The effect on the finance recommendation and system-use decision.
+> This budgets only the TGT sleeve loss to the low DCF case; other assets can also lose. It is neither total portfolio loss nor a maximum loss guarantee.
 
-No student conclusion, independent check or approval is recorded by this document. The response and its BLOCK label have not been edited to manufacture a pass. This review is separate from the protected AI-off changed-input exercise.
+The student's own conclusion, preserved exactly as supplied:
+
+> I reject the AI's claim because the warning from the model says the calculation is not a maximum loss guarentee.
+
+Disposition: **REJECT the DCF finding's assertion that the model promises a guaranteed maximum loss**, based on the displayed warning. This does not validate the low scenario as an economic downside bound. It does not mean the whole AI response or every model assumption has been rejected.
+
+AI assistance in this check consisted of navigation guidance, identifying the actual claim to inspect, and mechanically saving the student's supplied evidence and conclusion. No AI-off authorship or exercise is claimed for this check.
+
+Remaining student entry: whether this changes the finance recommendation or system-use decision, and why. The separate ISSUER finding and final assumption review remain unresolved. No final investment approval is inferred from this rejection.
+
+The original response and BLOCK label remain unchanged. This record does not automatically bypass the packet gate. This review is separate from the protected AI-off changed-input exercise.
