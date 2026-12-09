@@ -8,7 +8,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from capstone_engine import run_case, position_from_valuation, validate_contract, standard_stresses, verify_reuse
-from ai_review import evidence_bundle, validate_review, committee_gate, review_receipt, build_prompt
+from ai_review import evidence_bundle, validate_review, committee_gate, review_receipt, build_prompt, load_saved_receipt
 from reused.corporate.valuation_engine import fcff_from_operating, equity_from_enterprise
 
 def synthetic_review(case):
@@ -140,6 +140,17 @@ class AIGuardTests(unittest.TestCase):
 
     def response(self):
         return synthetic_review(self.case)
+
+    def test_saved_actual_review_passes_guard_but_block_withholds(self):
+        path=Path(__file__).resolve().parents[1]/'outputs/ai-review/first-review.json'
+        receipt=load_saved_receipt(path,self.case)
+        self.assertTrue(receipt['guard']['valid'])
+        self.assertFalse(committee_gate(self.case,receipt,True)['ready'])
+
+    def test_saved_actual_review_cannot_follow_changed_controls(self):
+        path=Path(__file__).resolve().parents[1]/'outputs/ai-review/first-review.json'
+        with self.assertRaises(ValueError):
+            load_saved_receipt(path,run_case(price=95.))
 
     def test_synthetic_schema_pass_is_not_real_model_evidence(self):
         result = validate_review(json.dumps(self.response()),self.case)

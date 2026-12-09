@@ -1,0 +1,11 @@
+{
+  "checked_at_utc": "2026-12-09T03:45:58.185918+00:00",
+  "actual_receipt": "outputs/ai-review/first-review.json",
+  "model_reported": "gpt-oss:120b",
+  "guard_rechecked_valid": true,
+  "packet_gate": "WITHHOLD",
+  "test_command": "python -m unittest discover -s tests -v",
+  "tests_run": 34,
+  "test_result": "OK; no skips",
+  "student_disposition": "PENDING; no student acceptance or independent conclusion claimed"
+}

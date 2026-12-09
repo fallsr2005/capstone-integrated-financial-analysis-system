@@ -14,8 +14,8 @@ Preserve the real access/failure note; do not invent a failed call. Download the
 
 ## Challenge and failure tests
 
-Unit tests use explicitly synthetic fixtures to corrupt copied numbers, quote attribution, verdict, snapshot identity and JSON structure. A separate negative test intentionally supplies semantically false prose that passes the syntactic guard: this exposes the need for independent human challenge. Do not describe that fixture as a real AI mistake. The rubric also requires an actual challenged/corrected in-system generative output; that evidence is still pending.
+Unit tests use explicitly synthetic fixtures to corrupt copied numbers, quote attribution, verdict, snapshot identity and JSON structure. A separate negative test intentionally supplies semantically false prose that passes the syntactic guard: this exposes the need for independent human challenge. Do not describe that fixture as a real AI mistake. The rubric also requires an actual challenged/corrected in-system generative output; the actual response is now preserved, while the independent student challenge/disposition remains pending.
 
 ## Status
 
-No Purdue API key/model is configured in the current execution environment. No successful Purdue call, manual response, student acceptance or actual model-output challenge is claimed. This requirement remains incomplete until actual evidence is supplied and checked.
+The student successfully called Purdue `gpt-oss:120b` from their local PowerShell environment. The actual receipt is preserved in `outputs/ai-review/first-review.json`, captured at 2026-12-09T03:41:25.269436+00:00. The guard passed; the model returned REVIEW with a BLOCK finding. Its semantic claims still require independent challenge. See `ai-output-check.md`. No API key, student acceptance or completed human challenge is claimed.

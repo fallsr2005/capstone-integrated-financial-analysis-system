@@ -8,7 +8,8 @@ Working checklist derived from the [capstone assignment](https://github.com/Cind
 - [x] Explicit two-part recommendation draft, action range, limitations and reversal triggers.
 - [x] Known-answer and cross-component/failure tests, actual developer output, evidence graph, interface audit and three-priority failure budget.
 - [x] Implement actual Purdue API route, output guard and decision gate; synthetic tests explicitly distinguished from real generation.
-- [ ] Execute a real Purdue generation or documented permitted manual protocol; independently challenge a consequential response, preserve disposition and decision effect.
+- [x] Preserve the actual Purdue `gpt-oss:120b` generation, exact prompt, original response and valid guard result; its BLOCK finding continues to withhold the packet.
+- [ ] Independently challenge a consequential model claim and preserve the student disposition and decision effect; see `ai-output-check.md`.
 - [ ] Student reviews and owns the proposed 20% price discount, 5% issuer cap, 0.5%-NAV scenario budget, horizon and final recommendation.
 - [ ] Student independently writes and commits/pushes a new AI-off prediction before the run, performs the AI-closed experiment, supplies their reconciliation/actual decision effect and restoration evidence.
 - [ ] Independent reviewer performs a README-only cold run and records actual first failure/response; developer isolation/UI tests do not substitute for this claim.

@@ -4,7 +4,7 @@ from pathlib import Path
 import streamlit as st
 
 from capstone_engine import run_case, standard_stresses, POLICY
-from ai_review import build_prompt, run_genai_review, review_receipt, committee_gate, validate_review
+from ai_review import build_prompt, run_genai_review, review_receipt, committee_gate, validate_review, load_saved_receipt
 
 st.set_page_config(page_title='Capstone | Target and Portfolio Decision', layout='wide')
 st.title('Capstone — Target and Portfolio Decision')
@@ -35,6 +35,13 @@ except (ValueError, OSError, KeyError) as error:
     st.stop()
 
 receipt = st.session_state.get('ai_receipts', {}).get(case['snapshot_id'])
+saved_receipt = Path(__file__).resolve().parent/'outputs/ai-review/first-review.json'
+saved_review_note = None
+if receipt is None and saved_receipt.is_file():
+    try:
+        receipt = load_saved_receipt(saved_receipt, case)
+    except (ValueError, KeyError):
+        saved_review_note = 'The preserved review does not match these controls or failed its receipt check. It is not applied to this scenario.'
 st.subheader('Two decisions')
 left, right = st.columns(2)
 with left:
@@ -84,6 +91,10 @@ with st.expander('Valuation bridge, assumptions and actual failure checks'):
     st.dataframe(corp['sensitivity'], hide_index=True)
 
 st.subheader('Generative-AI evidence challenge')
+if saved_review_note:
+    st.caption(saved_review_note)
+elif receipt and saved_receipt.is_file():
+    st.caption('Preserved actual review: '+receipt.get('model_reported','model not recorded')+' · '+receipt.get('captured_at_utc','time not recorded')+'. Original response retained; student disposition remains separate.')
 st.write('The model challenges whether the committee prose overclaims what valuation and allocation establish. Code checks the copied metrics, snapshot and evidence quotes. A missing, invalid, blocking or unreviewed response withholds the decision packet. A guard pass cannot certify sound reasoning.')
 st.download_button('Download exact prompt for this input snapshot', build_prompt(case), file_name='capstone-ai-prompt.txt')
 if st.button('Run actual Purdue GenAI review'):

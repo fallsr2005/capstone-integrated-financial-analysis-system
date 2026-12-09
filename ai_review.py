@@ -165,6 +165,18 @@ def review_receipt(case, prompt, raw, *, route, model, failure_note=None):
             'snapshot_id': case['snapshot_id'], 'guard': validate_review(raw, case),
             'student_disposition': 'PENDING: read and independently challenge the actual response before acceptance.'}
 
+def load_saved_receipt(path, case):
+    """Load preserved generation without re-calling the provider or trusting old guard results."""
+    receipt = json.loads(Path(path).read_text(encoding='utf-8-sig'))
+    if receipt.get('snapshot_id') != case['snapshot_id'] or receipt.get('prompt') != build_prompt(case):
+        raise ValueError('Saved AI review does not match the current input snapshot and prompt.')
+    for field in ('prompt', 'raw_response'):
+        text = receipt.get(field)
+        if not isinstance(text, str) or hashlib.sha256(text.encode()).hexdigest() != receipt.get(field.replace('raw_response','response')+'_sha256'):
+            raise ValueError('Saved AI receipt content/hash mismatch.')
+    receipt['guard'] = validate_review(receipt['raw_response'], case)
+    return receipt
+
 def committee_gate(case, receipt=None, human_reviewed=False):
     """The AI review is load-bearing: missing/invalid/unchallenged reviews block release."""
     if case['financial_action'] == 'STOP':

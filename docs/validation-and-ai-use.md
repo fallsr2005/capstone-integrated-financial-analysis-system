@@ -6,7 +6,7 @@ Education only — not investment advice.
 
 ## Status and decision boundary
 
-Working record, not a complete submission. Numeric engines and the guarded AI route are implemented. Actual Purdue generation/challenge, student AI-off prediction/run/reconciliation, independent cold review, student approval of the proposed recommendation, three recordings/transcripts, instructor repository access and Brightspace receipt remain incomplete. The proposed two-part recommendation is defer Target at the frozen price and defer production decision use. Developer tests do not establish student ownership or sound economic assumptions.
+Working record, not a complete submission. Numeric engines and the guarded AI route are implemented. The actual Purdue generation is preserved; independent student challenge, student AI-off prediction/run/reconciliation, independent cold review, student approval of the proposed recommendation, three recordings/transcripts, instructor repository access and Brightspace receipt remain incomplete. The proposed two-part recommendation is defer Target at the frozen price and defer production decision use. Developer tests do not establish student ownership or sound economic assumptions.
 
 ## Research/reuse boundary
 
@@ -21,7 +21,7 @@ The capstone joins existing Project 1 Target engines and Project 2 investment co
 | Margin deterioration can invalidate allocation | Future merchandise-cost share → FCFF → DCF → contract → investment | −1pp margin at hypothetical 95 reduces base value and triggers financing/accounting failures | Actual developer end-to-end test produces STOP; Target funded weight zero | Student; do not finance a sleeve on failed corporate outputs |
 | Reference ETF core is reproducible, not an expanded-portfolio forecast | Project 2 saved September-ending price series; 59 returns | Annual arithmetic mean and sample covariance; constrained 70/30; estimated 6.02% net and 4.56% volatility | Prior output known answers, cost and window sensitivities passed | Student; infeasible mandate or failed source check stops allocation |
 | Component agreement is not independent confirmation | Shared assumptions and dates in the interface | Corporate model date differs from ETF history and November monitoring capture; no historical backtest claim | Entity/date/currency/unit/price-basis/version contradiction tests passed | Student; mismatches block use rather than silently convert |
-| AI review is attributable and cannot approve a trade | `ai_review.py`, exact per-snapshot prompt and actual response required | Copied metrics and exact quote guard; missing/unreviewed/invalid output withholds release | Synthetic adversarial fixtures passed; actual model run pending | Student independently challenges meaning; BLOCK finding requires resolution |
+| AI review is attributable and cannot approve a trade | `ai_review.py`, exact per-snapshot prompt and actual response required | Copied metrics and exact quote guard; missing/unreviewed/invalid output withholds release | Synthetic adversarial fixtures passed; actual Purdue response preserved with a BLOCK finding; student challenge pending | Student independently challenges meaning; BLOCK finding requires resolution |
 
 ## Interface audit
 
@@ -49,7 +49,7 @@ Actual final developer checks: 32 tests passed with no skips in the isolated env
 
 The required generative component performs qualitative cross-component reasoning; arithmetic remains deterministic. A missing, malformed, stale-snapshot, altered-metric or blocking review cannot release the packet. A synthetic negative test deliberately shows false semantic prose passing a syntactic guard, so independent human review remains required. No synthetic fixture is described as actual generated content. See `docs/ai-component.md` for the actual Purdue route, evidence receipt and permitted manual fallback.
 
-Pending actual evidence: exact prompt, model actually exposed, date, raw response, guard outcome, one consequential independently checked finding, student disposition (accept/qualify/correct/reject), correction/retest if needed and decision effect. Code implementation and ChatGPT preparation alone do not satisfy the actual in-system call requirement.
+Actual receipt: `outputs/ai-review/first-review.json`, Purdue `gpt-oss:120b`, captured 2026-12-09T03:41:25.269436+00:00. Exact prompt, raw response, content hashes and guard outcome are preserved. The guard passed, but the response includes a BLOCK claim. The app reloads this evidence only for its matching snapshot and keeps the packet withheld. Pending: one consequential independently checked finding, student disposition (accept/qualify/correct/reject), correction/retest if needed and decision effect; see `ai-output-check.md`. Code implementation and ChatGPT preparation alone do not satisfy the actual in-system call requirement.
 
 ## Locked Changed-Input Record — incomplete
 
@@ -76,7 +76,7 @@ Memo, launch draft and recording guide use the same frozen values and defer/cond
 | December 7, ChatGPT/Codex, underlying model/version not exposed | Inspected current assignment and earlier code; chose reuse and proposed an integrated Target position screen | User chose Target/Project 2 approach; final policy and recommendation approval still pending |
 | December 7, same tools | Proposed per-share interface and bounded sleeve; rejected attributing ETF-only performance to the TGT-inclusive portfolio | Independently checked reused universe and absent TGT returns/covariances; combined metrics withheld |
 | December 7, same tools | Implemented guarded Purdue route, synthetic adversarial checks, financial tests and document drafts | Actual run results recorded by verification tool; no Purdue output or student acceptance invented |
-| Pending, Purdue GenAI Studio model not yet supplied | Actual semantic evidence challenge and independent disposition | Required before final freeze; do not fill from a canned example |
+| December 8 Eastern / December 9 UTC, Purdue GenAI API `gpt-oss:120b` | Student executed actual semantic evidence challenge; guard passed, model returned REVIEW with a BLOCK finding | Original prompt/response and hashes preserved; student independent disposition remains pending |
 
 ## Limitations that change the action
 
