@@ -27,6 +27,14 @@ The student's decision-effect explanation, preserved exactly as supplied:
 
 > The specific evidence that Codex and I gathered supporting defferal remains unchanged despite the AI's innacruate description
 
+The student's additional hypothetical illustration, preserved exactly as supplied:
+
+> A hypothetical 4 percent position could lose 4% of portfolio value if Target became worthless.
+
+Illustration boundary: this is a hypothetical arithmetic example, not an observed app run or the base allocation. It assumes an unlevered position and measures loss against starting portfolio value, ignoring changes in other assets. It illustrates that loss of the entire position can exceed the loss calculated to a conditional low DCF value; it does not establish the probability of either outcome.
+
+Assistance disclosure for the illustration: the student requested evidence guidance; Codex explained the complete-loss calculation and corrected an earlier inconsistent 6%/5% example. The student then supplied the 4%/4% wording above and requested its inclusion. This is AI-assisted discussion, not an AI-off prediction or independently executed scenario.
+
 Recorded effect: the student's stated evidence supporting deferral is unchanged by rejecting the AI description. This does not establish blanket confidence in the model or resolve its economic assumptions. The separate ISSUER finding and final system/policy review remain unresolved. No final investment approval is inferred from this rejection.
 
 The original response and BLOCK label remain unchanged. This record does not automatically bypass the packet gate. This review is separate from the protected AI-off changed-input exercise.
