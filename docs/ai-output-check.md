@@ -21,8 +21,12 @@ The student's own conclusion, preserved exactly as supplied:
 
 Disposition: **REJECT the DCF finding's assertion that the model promises a guaranteed maximum loss**, based on the displayed warning. This does not validate the low scenario as an economic downside bound. It does not mean the whole AI response or every model assumption has been rejected.
 
-AI assistance in this check consisted of navigation guidance, identifying the actual claim to inspect, and mechanically saving the student's supplied evidence and conclusion. No AI-off authorship or exercise is claimed for this check.
+AI assistance in this check consisted of navigation guidance, identifying the actual claim to inspect, explaining the distinction between a narrative correction and the financial evidence, and mechanically saving the student's supplied evidence and conclusions. No AI-off authorship or exercise is claimed for this check.
 
-Remaining student entry: whether this changes the finance recommendation or system-use decision, and why. The separate ISSUER finding and final assumption review remain unresolved. No final investment approval is inferred from this rejection.
+The student's decision-effect explanation, preserved exactly as supplied:
+
+> The specific evidence that Codex and I gathered supporting defferal remains unchanged despite the AI's innacruate description
+
+Recorded effect: the student's stated evidence supporting deferral is unchanged by rejecting the AI description. This does not establish blanket confidence in the model or resolve its economic assumptions. The separate ISSUER finding and final system/policy review remain unresolved. No final investment approval is inferred from this rejection.
 
 The original response and BLOCK label remain unchanged. This record does not automatically bypass the packet gate. This review is separate from the protected AI-off changed-input exercise.
