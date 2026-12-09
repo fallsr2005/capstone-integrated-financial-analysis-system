@@ -11,6 +11,7 @@ Working checklist derived from the [capstone assignment](https://github.com/Cind
 - [x] Preserve the actual Purdue `gpt-oss:120b` generation, exact prompt, original response and valid guard result; its BLOCK finding continues to withhold the packet.
 - [x] Preserve the student's actual check and rejection of the DCF maximum-loss-guarantee claim against the app warning; original response unchanged. See `ai-output-check.md`.
 - [x] Preserve the student's own decision-effect explanation: evidence supporting deferral remains unchanged by the AI's inaccurate description.
+- [x] Preserve the student's agreement that competition discussion alone does not establish margin improvement; distinguish this from the AI's unestablished model-attribution claim.
 - [ ] Resolve or bound remaining findings and complete the final system/policy review before freeze.
 - [ ] Student reviews and owns the proposed 20% price discount, 5% issuer cap, 0.5%-NAV scenario budget, horizon and final recommendation.
 - [ ] Student independently writes and commits/pushes a new AI-off prediction before the run, performs the AI-closed experiment, supplies their reconciliation/actual decision effect and restoration evidence.

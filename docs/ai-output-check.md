@@ -38,3 +38,15 @@ Assistance disclosure for the illustration: the student requested evidence guida
 Recorded effect: the student's stated evidence supporting deferral is unchanged by rejecting the AI description. This does not establish blanket confidence in the model or resolve its economic assumptions. The separate ISSUER finding and final system/policy review remain unresolved. No final investment approval is inferred from this rejection.
 
 The original response and BLOCK label remain unchanged. This record does not automatically bypass the packet gate. This review is separate from the protected AI-off changed-input exercise.
+
+## Student record — competition and margin-evidence concern
+
+After viewing the base controls and the app's statement that passing arithmetic/funding checks does not validate economic assumptions, the student supplied this conclusion, preserved exactly:
+
+> Ok I agree with the AI's concern that Target's discussion of competition does not, by itself, prove future margin improvement because simply acknowledging market rivals is not a substitute for concrete, quantified operational strategies, such as cost reductions or pricing power, that actually drive profitability.
+
+Disposition: **ACCEPT the concern that the competition passage alone does not establish future margin improvement.** This is not blanket acceptance of the AI's additional assertion that the model derives a margin lift from differentiation. The quoted filing passage and labeled driver assumptions must not be confused with evidence of achieved cost reductions or pricing power. No new operating evidence or revised valuation is claimed by this review.
+
+Assistance disclosure: Codex explained the difference between correct calculations and economic evidence, and suggested examples of the types of operating evidence that could support an expectation. The student supplied the conclusion above. This is an AI-assisted output review, not the AI-off changed-input record.
+
+The student's explicit decision-effect statement for this concern and final system/policy review remain to be completed. No controls, numerical assumptions or original AI-response text were changed by recording this conclusion.
