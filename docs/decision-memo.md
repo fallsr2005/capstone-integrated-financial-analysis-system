@@ -4,7 +4,7 @@ Education only — not investment advice.
 
 # Target and portfolio: committee decision draft
 
-**Proposed financial action: defer Target at the frozen $153.29 reference price. Proposed system decision: DEFER for actual investment use; permit only a bounded classroom evaluation after independent review.** Student review and adoption of this recommendation are pending. Intended user: a classroom investment committee with no existing TGT holding; proposed holding horizon 12–24 months and quarterly operating review. This is a replay of dated coursework, not current market advice.
+**Financial action: defer Target at the frozen $153.29 reference price. System decision: DEFER for actual investment use while continuing classroom testing.** The student stated that the margin-evidence concern supports keeping deferral and explicitly adopted this system-use decision; their wording and the AI assistance are recorded in [the actual AI review](ai-output-check.md). Proposed allocation-policy settings, holding horizon and review schedule still require student review. Intended user: a classroom investment committee with no existing TGT holding; proposed holding horizon 12–24 months and quarterly operating review. This is a replay of dated coursework, not current market advice.
 
 ## Evidence and action range
 

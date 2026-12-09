@@ -6,7 +6,7 @@ Education only — not investment advice.
 
 ## Status and decision boundary
 
-Working record, not a complete submission. Numeric engines and the guarded AI route are implemented. The actual Purdue generation and one student-checked rejection/decision effect are preserved; remaining AI findings, student AI-off prediction/run/reconciliation, independent cold review, student approval of the proposed recommendation, three recordings/transcripts, instructor repository access and Brightspace receipt remain incomplete. The proposed two-part recommendation is defer Target at the frozen price and defer production decision use. Developer tests do not establish student ownership or sound economic assumptions.
+Working record, not a complete submission. Numeric engines and the guarded AI route are implemented. The actual Purdue generation and one student-checked rejection/decision effect are preserved; remaining AI findings, student AI-off prediction/run/reconciliation, independent cold review, allocation-policy/horizon review, three recordings/transcripts, instructor repository access and Brightspace receipt remain incomplete. The student supports continued deferral of Target and explicitly recommends deferring actual investment system use while continuing classroom testing. Developer tests do not establish student ownership or sound economic assumptions.
 
 ## Research/reuse boundary
 
@@ -51,7 +51,7 @@ The required generative component performs qualitative cross-component reasoning
 
 Actual receipt: `outputs/ai-review/first-review.json`, Purdue `gpt-oss:120b`, captured 2026-12-09T03:41:25.269436+00:00. Exact prompt, raw response, content hashes and guard outcome are preserved. The guard passed, but the response includes a BLOCK claim. The app reloads this evidence only for its matching snapshot and keeps the packet withheld. The student inspected the actual app warning, rejected the DCF guarantee claim, and stated that evidence supporting deferral remains unchanged. The original response and automatic BLOCK gate remain intact; other findings and final policy/system review remain open. See `ai-output-check.md`. Code implementation and ChatGPT preparation alone do not satisfy the actual in-system call requirement.
 
-Additional actual student AI review: the student agrees that the competition passage does not by itself prove future margin improvement, explaining that quantified operating strategies/evidence are needed. Their exact wording and assistance disclosure are in `ai-output-check.md`. This does not claim achieved cost reductions, validate the assumed margin path, or adopt the AI's additional unsupported attribution to differentiation. The student's decision effect for this concern remains pending.
+Additional actual student AI review: the student agrees that the competition passage does not by itself prove future margin improvement, explaining that quantified operating strategies/evidence are needed. Their exact wording and assistance disclosure are in `ai-output-check.md`. This does not claim achieved cost reductions, validate the assumed margin path, or adopt the AI's additional unsupported attribution to differentiation. The student stated that this concern supports keeping the financial defer recommendation and separately adopted deferral of actual system use while continuing classroom testing; exact wording is preserved in the review record.
 
 ## Locked Changed-Input Record — incomplete
 
@@ -75,11 +75,11 @@ Memo, launch draft and recording guide use the same frozen values and defer/cond
 
 | Interaction | Work and disposition | Evidence / limitation |
 |---|---|---|
-| December 7, ChatGPT/Codex, underlying model/version not exposed | Inspected current assignment and earlier code; chose reuse and proposed an integrated Target position screen | User chose Target/Project 2 approach; final policy and recommendation approval still pending |
+| December 7, ChatGPT/Codex, underlying model/version not exposed | Inspected current assignment and earlier code; chose reuse and proposed an integrated Target position screen | User chose Target/Project 2 approach; financial/system deferral stated later by the student; policy/horizon review remains pending |
 | December 7, same tools | Proposed per-share interface and bounded sleeve; rejected attributing ETF-only performance to the TGT-inclusive portfolio | Independently checked reused universe and absent TGT returns/covariances; combined metrics withheld |
 | December 7, same tools | Implemented guarded Purdue route, synthetic adversarial checks, financial tests and document drafts | Actual run results recorded by verification tool; no Purdue output or student acceptance invented |
 | December 8 Eastern / December 9 UTC, Purdue GenAI API `gpt-oss:120b` | Student executed actual semantic evidence challenge; guard passed, model returned REVIEW with a BLOCK finding | Original prompt/response and hashes preserved; student DCF rejection and unchanged-deferral evidence explanation recorded; other findings remain open |
 
 ## Limitations that change the action
 
-The low scenario is not a guaranteed floor; historical ETF estimates are not forecasts; adjusted prices can be revised; no combined Target risk estimate exists. Data rights and original price timing remain unresolved. Debt cost, weights, cutoff cash/debt, dilution and terminal ROIC remain conditional. Production use is deferred rather than treating tests or disclosure as cures. Later real use requires refreshed admissible sources, approved assumptions, independently challenged AI evidence and a committee decision. This draft is not student approval or a grade guarantee.
+The low scenario is not a guaranteed floor; historical ETF estimates are not forecasts; adjusted prices can be revised; no combined Target risk estimate exists. Data rights and original price timing remain unresolved. Debt cost, weights, cutoff cash/debt, dilution and terminal ROIC remain conditional. Production use is deferred rather than treating tests or disclosure as cures. Later real use requires refreshed admissible sources, approved assumptions, independently challenged AI evidence and a committee decision. The recorded deferral decisions do not approve the system for investment use, validate all assumptions, or guarantee a grade.

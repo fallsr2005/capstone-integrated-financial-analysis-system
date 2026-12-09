@@ -49,4 +49,18 @@ Disposition: **ACCEPT the concern that the competition passage alone does not es
 
 Assistance disclosure: Codex explained the difference between correct calculations and economic evidence, and suggested examples of the types of operating evidence that could support an expectation. The student supplied the conclusion above. This is an AI-assisted output review, not the AI-off changed-input record.
 
-The student's explicit decision-effect statement for this concern and final system/policy review remain to be completed. No controls, numerical assumptions or original AI-response text were changed by recording this conclusion.
+The student's financial decision-effect statement, preserved exactly as supplied in the discussion:
+
+> Ok i believe that based on what the AI has said, i think this concern supports keeping the defer reccomendation. The AI has identified that the competitino passage doesn't substantiate the assumed improvement.
+
+Recorded effect: keep the financial defer recommendation; the competition passage does not substantiate the assumed improvement. This does not assert that margins must worsen or remove the need to review the underlying assumptions.
+
+## Student system-use recommendation
+
+The student supplied this recommendation, preserved exactly:
+
+> ok, I recommend deferring the system for actual investment decisions while continuing classroom testing
+
+Recorded system-use decision: **DEFER actual investment decision use; continue classroom testing.** Codex had explained the approve/revise/defer/reject distinction and recommended this course with reasons; the student then supplied the decision above. This is disclosed AI-assisted recommendation review, not an AI-off statement.
+
+The proposed allocation limits, horizon and remaining submission evidence still need review/completion. No controls, numerical assumptions, original AI-response text or automatic BLOCK gate were changed by recording these decisions.

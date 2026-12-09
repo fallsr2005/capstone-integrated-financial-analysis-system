@@ -13,7 +13,8 @@ Working checklist derived from the [capstone assignment](https://github.com/Cind
 - [x] Preserve the student's own decision-effect explanation: evidence supporting deferral remains unchanged by the AI's inaccurate description.
 - [x] Preserve the student's agreement that competition discussion alone does not establish margin improvement; distinguish this from the AI's unestablished model-attribution claim.
 - [ ] Resolve or bound remaining findings and complete the final system/policy review before freeze.
-- [ ] Student reviews and owns the proposed 20% price discount, 5% issuer cap, 0.5%-NAV scenario budget, horizon and final recommendation.
+- [x] Record the student's continued financial deferral and explicit system-use recommendation: defer actual investment decisions while continuing classroom testing.
+- [ ] Student reviews the proposed 20% price discount, 5% issuer cap, 0.5%-NAV scenario budget, horizon and monitoring schedule; final artifact reconciliation remains required.
 - [ ] Student independently writes and commits/pushes a new AI-off prediction before the run, performs the AI-closed experiment, supplies their reconciliation/actual decision effect and restoration evidence.
 - [ ] Independent reviewer performs a README-only cold run and records actual first failure/response; developer isolation/UI tests do not substitute for this claim.
 - [x] Prepare Markdown memo, validation record and approximately 800-word launch-post draft. Draft publishing optional.
