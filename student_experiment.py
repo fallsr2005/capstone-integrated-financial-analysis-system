@@ -15,6 +15,10 @@ ROOT = Path(__file__).resolve().parent
 def git(*args):
     return subprocess.check_output(['git',*args],cwd=ROOT,text=True).strip()
 
+def prediction_matches_commit(working_bytes, committed_bytes):
+    """Allow only Windows/Git line-ending representation differences, not edits."""
+    return working_bytes.replace(b'\r\n',b'\n') == committed_bytes.replace(b'\r\n',b'\n')
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--control',required=True,choices=['price','operating_margin_shift_pp','annual_cost','minimum_sgov'])
@@ -26,8 +30,11 @@ def main():
         raise SystemExit('A student-authored prediction file inside the repository is required.')
     relative=prediction.relative_to(ROOT).as_posix()
     raw=prediction.read_bytes()
-    committed=subprocess.check_output(['git','show','HEAD:'+relative],cwd=ROOT)
-    if raw!=committed:
+    try:
+        committed=subprocess.check_output(['git','show','HEAD:'+relative],cwd=ROOT,stderr=subprocess.DEVNULL)
+    except subprocess.CalledProcessError:
+        raise SystemExit('Prediction is not committed. Commit, push and verify it on GitHub before running.') from None
+    if not prediction_matches_commit(raw,committed):
         raise SystemExit('Prediction differs from the commit. Do not run until your original prediction is committed and pushed.')
     precommit=git('log','-1','--format=%H','--',relative)
     if subprocess.run(['git','merge-base','--is-ancestor',precommit,'origin/main'],cwd=ROOT,capture_output=True).returncode:
@@ -42,6 +49,8 @@ def main():
     restored=run_case()
     record={'run_at_utc':datetime.now(timezone.utc).isoformat(),'code_commit':git('rev-parse','HEAD'),
             'prediction_path':relative,'prediction_commit':precommit,'prediction_sha256':hashlib.sha256(raw).hexdigest(),
+            'committed_prediction_sha256':hashlib.sha256(committed).hexdigest(),
+            'prediction_comparison':'Exact content equality after CRLF-to-LF normalization only; no wording/spacing edits allowed.',
             'control':args.control,'old_value':old,'new_value':args.value,
             'units':{'price':'USD per share','operating_margin_shift_pp':'percentage points','annual_cost':'annual decimal','minimum_sgov':'fraction of NAV'}[args.control],
             'before':before,'after':after,'restored':restored,

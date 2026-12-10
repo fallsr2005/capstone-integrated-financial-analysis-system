@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-10T20:51:44.865074+00:00",
+  "kind": "Synthetic mechanical recorder checks only; no prediction authored or student experiment executed",
+  "tests_run": 3,
+  "result": "OK",
+  "checks": [
+    "Equivalent CRLF/LF prediction text matches",
+    "Changed wording rejected",
+    "Changed internal spacing rejected"
+  ],
+  "boundary": "The actual prediction file does not yet exist; no pre-run authorship, protected execution or student outcome is claimed."
+}
