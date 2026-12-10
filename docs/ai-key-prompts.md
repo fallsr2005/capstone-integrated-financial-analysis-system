@@ -38,4 +38,4 @@ I still need to provide my own project-specific reflection covering:
 - Where it struggled or overstated a conclusion, with the preserved response or defect.
 - What I checked independently and how that changed or confirmed my decision.
 
-The recorded warning check supplies evidence for the last two questions, but this prompt index does not invent a completed personal reflection. The two-independent-system output comparison also remains to be completed.
+The recorded warning check supplies evidence for the last two questions, but this prompt index does not invent a completed personal reflection. Two actual separate model outputs and their identical prompts are now preserved; `ai-system-comparison.md` records the factual comparison. My interpretation and reflection remain to complete.
