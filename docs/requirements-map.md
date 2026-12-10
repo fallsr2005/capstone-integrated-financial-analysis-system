@@ -4,15 +4,15 @@ The Brightspace rubric totals 400: problem/decision 60, data 60, financial judgm
 
 | Requirement / rubric evidence | Implemented location | Remaining evidence |
 |---|---|---|
-| Runnable Python web app and understandable data flow | README, app.py, capstone_engine.py, requirements.txt; isolated setup and UI tests | Independent README-only reviewer and final instructor access |
+| Runnable Python web app and understandable data flow | README, app.py, capstone_engine.py, requirements.txt; isolated setup and UI tests; cold-run error/recovery log | Human base/change/reset success reported after setup assistance; fully unaided final-README use not established. Final instructor access remains |
 | Corporate and investment integration with material input | Reused operating/DCF model exports typed per-share scenarios to position sizing; financing/source/reserve failures stop allocation | Policy, horizon and deferral confirmed; final package reconciliation remains |
 | Reuse rather than a new unrelated third system | data/reuse-provenance.json and source/repair audit | Earlier local Project 1 distribution has no available source commit; hashes recorded honestly |
 | Load-bearing generative-AI component, guard and real challenge | ai_review.py:run_genai_review / validate_review / committee_gate; genuine issuer passage and decision challenge | Both actual model receipts and supplied dispositions preserved; automatic BLOCK/invalid-output withholding remains, consistent with DEFER |
-| New locked AI-off prediction, run and reconciliation | Prediction commit `1e6567e`; `docs/changed-input-results.md`; `outputs/student-experiment/20261210T215841019815Z.json` | Reported AI-off authorship and manual run; follow-up recorder restoration true; initial mistaken diagnosis and adopted post-run AI-assisted correction distinguished. Final Git preservation of results remains |
+| New locked AI-off prediction, run and reconciliation | Prediction commit `1e6567e`; `docs/changed-input-results.md`; `outputs/student-experiment/20261210T215841019815Z.json`; results/screenshots pushed in `47aac1c` | Reported AI-off authorship and manual run; follow-up recorder restoration true; initial mistaken diagnosis and adopted post-run AI-assisted correction distinguished |
 | Cross-component/shared-input failure test | Corporate-margin end-to-end STOP; wrong issuer/date/unit/currency/price-basis/version checks | Developer evidence implemented; student must understand and explain it |
 | Two-part recommendation and reversal triggers | Memo, app, validation; supplied policy, horizon and deferral statements | Financial/system deferral confirmed; reconcile final recordings and documents |
 | Traceable sources and finance conventions | Copied filing HTML/ledger, source audit, SHA checks, explicit WACC/terminal/bridge units | Original retrieval/rights, current freshness and economic assumptions remain limitations; no false resolution |
-| Evidence graph, interface audit, three-risk failure budget | Validation record | Independent cold-review log remains to complete |
+| Evidence graph, interface audit, three-risk failure budget | Validation record and `cold-run-review.md` | Setup failure/recovery and assistance recorded; final recording/package reconciliation remains |
 | Named AI disclosure and education statement in required surfaces | README, memo, launch draft and opening recording cues | Actual spoken openings must be checked after recording |
 | Three distinct videos and corrected transcripts | Short preparation guide | Actual six/ten/eight-minute-or-shorter recordings, URLs and actual transcripts |
 | Launch-post draft about 800 words | docs/launch-post.md | My review; publishing optional |
