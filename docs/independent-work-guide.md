@@ -20,6 +20,14 @@ git push
 
 Do not continue to execution if the push fails. On GitHub open `docs/changed-input-prediction.md` and confirm your text and commit appear before the run. Keep the original file unchanged afterward. The provided `changed-input-prediction-template.md` is a blank format aid; copy it to the required filename and fill every section with AI closed. The template by itself is not a completed prediction.
 
+Alternatively, after writing the prediction with AI closed, this prewritten local helper performs only the ordinary Git add/commit/push operations:
+
+```powershell
+.\.venv\Scripts\python.exe freeze_prediction.py
+```
+
+It checks the repository/branch, avoids committing unrelated staged files, and asks for `FREEZE` only after I have filled the form and before I run the changed case. It does not read, generate, critique or correct my prediction. Verify the printed GitHub commit link before execution. Disclose use of this mechanical helper; it does not prove authorship. Do not paste my uncommitted prediction into AI chat for a pre-run review.
+
 Mechanical command conventions for the recorder:
 
 | CLI control name | Baseline value | Units / allowed engine range |
