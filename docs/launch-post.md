@@ -1,4 +1,4 @@
-AI used: ChatGPT/Codex helped with code, tests, source review and this launch-post draft. Any actual Purdue GenAI output will be separately attributed. I am responsible for reviewing the analysis and owning the decision.
+AI used: ChatGPT/Codex helped with code, tests, source review and this launch-post draft. Any actual Purdue GenAI output will be separately attributed. The analysis and the decision are mine.
 
 Education only — not investment advice.
 
@@ -10,7 +10,7 @@ The prototype reuses my earlier Target corporate-finance work and investment-man
 
 The saved corporate case is dated October 19, 2026. Its conditional low, base and high values are approximately $86.04, $120.79 and $153.12 per share, compared with a saved provider daily close of $153.29. These are scenario outputs, not a confidence interval. The proposed price screen requires a twenty-percent discount to base value, about $96.63. The financial recommendation at the saved reference price is therefore to defer Target, even before considering the system's remaining evidence limitations.
 
-A proposed position rule allows zero to five percent of portfolio value, on a half-percentage-point grid. It also budgets the issuer's loss contribution to the low valuation scenario at half a percent of portfolio value. These limits are classroom policy proposals awaiting my review, not rules discovered to be optimal. A low DCF scenario cannot guarantee a maximum loss. If the issuer became worthless, the entire position could be lost; other portfolio assets could lose value at the same time.
+A proposed position rule allows zero to five percent of portfolio value, on a half-percentage-point grid. It also budgets the issuer's loss contribution to the low valuation scenario at half a percent of portfolio value. I accepted these classroom policy limits for their stated purposes, not because they were proven optimal. A low DCF scenario cannot guarantee a maximum loss. If the issuer became worthless, the entire position could be lost; other portfolio assets could lose value at the same time.
 
 That distinction changes how the interface communicates results. At a hypothetical comparison price of $95, the unchanged corporate assumptions permit a five-percent candidate sleeve. This is labeled hypothetical and conditional, not a fresh market observation or a purchase instruction. In a developer test, reducing the future operating-margin assumption by one percentage point changes cash flows and valuation, triggers corporate funding or accounting failures, and stops the allocation. A corporate assumption has a real investment consequence inside the same pipeline.
 

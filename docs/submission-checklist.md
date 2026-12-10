@@ -2,6 +2,8 @@
 
 Working checklist derived from the [capstone assignment](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/capstone-integrated-financial-analysis-system.md), current student checklist and supplied 400-point rubric. Not an instructor-issued approval. Final due date must be read from the Brightspace assignment header.
 
+I must also clear the specific [feedback-driven checks](feedback-repair-checklist.md): first-person ownership and exact disclosure, cross-platform setup, key prompts and my reflection, two independent AI outputs, financial costs/error exposure, source rights, fresh final-package cold run, actual runtimes and access confirmations, and corrected transcripts. A known limitation cannot be marked resolved solely because it is disclosed.
+
 - [x] Separate private repository and connected local folder.
 - [x] Reuse and identify corporate-finance and investment components; originals preserved.
 - [x] Build Python web app and material valuation-to-allocation interface.
@@ -9,13 +11,13 @@ Working checklist derived from the [capstone assignment](https://github.com/Cind
 - [x] Known-answer and cross-component/failure tests, actual developer output, evidence graph, interface audit and three-priority failure budget.
 - [x] Implement actual Purdue API route, output guard and decision gate; synthetic tests explicitly distinguished from real generation.
 - [x] Preserve the actual Purdue `gpt-oss:120b` generation, exact prompt, original response and valid guard result; its BLOCK finding continues to withhold the packet.
-- [x] Preserve the student's actual check and rejection of the DCF maximum-loss-guarantee claim against the app warning; original response unchanged. See `ai-output-check.md`.
-- [x] Preserve the student's own decision-effect explanation: evidence supporting deferral remains unchanged by the AI's inaccurate description.
-- [x] Preserve the student's agreement that competition discussion alone does not establish margin improvement; distinguish this from the AI's unestablished model-attribution claim.
+- [x] Preserve my actual check and rejection of the DCF maximum-loss-guarantee claim against the app warning; original response unchanged. See `ai-output-check.md`.
+- [x] Preserve my own decision-effect explanation: evidence supporting deferral remains unchanged by the AI's inaccurate description.
+- [x] Preserve my agreement that competition discussion alone does not establish margin improvement; distinguish this from the AI's unestablished model-attribution claim.
 - [ ] Resolve or bound remaining findings and complete the final system/policy review before freeze.
-- [x] Record the student's continued financial deferral and explicit system-use recommendation: defer actual investment decisions while continuing classroom testing.
+- [x] Record my continued financial deferral and explicit system-use recommendation: defer actual investment decisions while continuing classroom testing.
 - [x] Record student agreement with the 20% valuation discount, 5% Target cap, 0.5%-NAV scenario-loss budget and 10% SGOV floor for classroom testing; purposes and AI assistance disclosed in the validation record.
-- [ ] Student reviews the proposed horizon and monitoring schedule; final artifact reconciliation remains required.
+- [ ] My reviews the proposed horizon and monitoring schedule; final artifact reconciliation remains required.
 - [ ] Student independently writes and commits/pushes a new AI-off prediction before the run, performs the AI-closed experiment, supplies their reconciliation/actual decision effect and restoration evidence.
 - [ ] Independent reviewer performs a README-only cold run and records actual first failure/response; developer isolation/UI tests do not substitute for this claim.
 - [x] Prepare Markdown memo, validation record and approximately 800-word launch-post draft. Draft publishing optional.

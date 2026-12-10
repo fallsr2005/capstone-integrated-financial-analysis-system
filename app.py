@@ -8,7 +8,7 @@ from ai_review import build_prompt, run_genai_review, review_receipt, committee_
 
 st.set_page_config(page_title='Capstone | Target and Portfolio Decision', layout='wide')
 st.title('Capstone — Target and Portfolio Decision')
-st.caption('AI used: ChatGPT/Codex assisted with code, tests, evidence review and presentation drafts. Purdue GenAI review is separately attributed when actually run. I am responsible for reviewing the analysis and owning the decision.')
+st.caption('AI used: ChatGPT/Codex assisted with code, tests, evidence review and presentation drafts. Purdue GenAI review is separately attributed when actually run. The analysis and the decision are mine.')
 st.info('Education only — not investment advice. Frozen coursework replay, not current market analysis.')
 
 BASE_CONTROLS = {'price':153.29, 'margin':0., 'cost':0, 'recent':False, 'reserve':10}
@@ -64,7 +64,7 @@ cols = st.columns(4)
 for column, label, key in zip(cols, ['Low case','Base case','High case','Price screen'], ['low_value','base_value','high_value',None]):
     column.metric(label, f"${c[key] if key else case['investment']['review_price']:,.2f}")
 st.caption('Valuation values are USD per share at the October 19, 2026 cutoff. Low/high are conditional operating scenarios, not a confidence interval or guaranteed floor.')
-st.write('The position rule requires price at least 20% below base value, caps Target at 5% of NAV, and limits its loss contribution to the low DCF scenario to 0.5% of NAV on a 0.5-percentage-point weight grid. These are proposed classroom policy assumptions for student review, not sourced market facts.')
+st.write('The position rule requires price at least 20% below base value, caps Target at 5% of NAV, and limits its loss contribution to the low DCF scenario to 0.5% of NAV on a 0.5-percentage-point weight grid. I accepted the four classroom policy limits and their purposes. They are policy assumptions, not sourced market facts or proven optimal settings.')
 st.dataframe([{'Rule': rule, 'Pass': passed} for rule, passed in case['investment']['checks'].items()], hide_index=True, width='stretch')
 st.write(f"Candidate Target weight: {case['investment']['candidate_weight']:.1%}; loss to the low DCF case: {case['investment']['scenario_loss_fraction']:.2%}; contribution to NAV loss: {case['investment']['scenario_loss_contribution']:.2%}.")
 st.warning(case['investment']['loss_boundary'])
@@ -150,4 +150,4 @@ with st.expander('Sources, boundaries and committee ask', expanded=True):
     st.write('Proposed committee ask: defer a real Target investment and defer production use. Permit only a classroom evaluation after independent review. Reassess when price/valuation crosses the margin screen, losses breach the stated scenario budget, sources fail, accounting fails, the core becomes infeasible, or AI evidence is invalid or unresolved.')
 
 st.download_button('Download this actual numeric case', json.dumps(case, indent=2, allow_nan=False), file_name='capstone-case.json')
-st.caption('Snapshot '+case['snapshot_id'][:16]+' · Pending student AI-off record and final recommendation are tracked in docs/submission-checklist.md.')
+st.caption('Snapshot '+case['snapshot_id'][:16]+' · My independent AI-off record and final submission status are tracked in docs/submission-checklist.md.')

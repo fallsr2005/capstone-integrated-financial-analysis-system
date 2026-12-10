@@ -1,6 +1,6 @@
 # Reuse, source boundaries and repairs
 
-The original projects remain unchanged. `data/reuse-provenance.json` identifies twelve copied files, original and capstone hashes, available Project 2 commit, and the one package-import edit. Project 1 is an existing local distribution without an available Git commit; the audit does not invent one. Student attestations in legacy files refer to earlier work, not approval of this capstone.
+The original projects remain unchanged. `data/reuse-provenance.json` identifies twelve copied files, original and capstone hashes, available Project 2 commit, and the one package-import edit. Project 1 is an existing local distribution without an available Git commit; the audit does not invent one. My attestations in legacy files refer to earlier work, not approval of this capstone.
 
 ## Material sources and conventions
 

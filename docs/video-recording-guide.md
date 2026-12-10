@@ -18,7 +18,7 @@ Type the printed Local URL directly into Chrome. Keep its terminal open. Use **R
 
 Target 3–4 minutes, maximum 6. Show the app, reuse provenance, one actual AI receipt and your own frozen experiment record. Do not repeat the detailed code tour.
 
-1. **Opening, app visible:** “I used ChatGPT and Codex to help with code, tests, evidence review and presentation drafts. [Name the actual Purdue model and task after it has run.] I am responsible for the analysis and decision. This is education only, not investment advice.”
+1. **Opening, app visible:** “I used ChatGPT and Codex to help with code, tests, evidence review and presentation drafts. [Name the actual Purdue model and task after it has run.] The analysis and the decision are mine. This is education only, not investment advice.”
 2. **Show provenance:** “I reused the Target operating and valuation engines and my investment project's portfolio engine. Their original files remain unchanged. The new interface passes dated, per-share corporate values into an investment position rule. The point is one decision, not two dashboards.”
 3. **Show the corrected design boundary:** “An important design check was that adding Target does not make the core ETF performance a valid estimate for the expanded portfolio. Target returns and covariances were missing, so the system withholds those combined metrics. This qualified what I could claim.”
 4. **Show actual model evidence:** Explain one actual Purdue finding, its source quote, how you checked it, whether you accepted/qualified/corrected/rejected it, and the decision effect. Use the real receipt and your own reasoning. This required segment is not yet supplied.

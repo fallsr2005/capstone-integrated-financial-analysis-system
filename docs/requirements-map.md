@@ -15,7 +15,7 @@ The Brightspace rubric totals 400: problem/decision 60, data 60, financial judgm
 | Evidence graph, interface audit, three-risk failure budget | Validation record | Independent cold-review log remains to complete |
 | Named AI disclosure and education statement in required surfaces | README, memo, launch draft and opening recording cues | Actual spoken openings must be checked after recording |
 | Three distinct videos and corrected transcripts | Short preparation guide | Actual six/ten/eight-minute-or-shorter recordings, URLs and actual transcripts |
-| Launch-post draft about 800 words | docs/launch-post.md | Student review; publishing optional |
+| Launch-post draft about 800 words | docs/launch-post.md | My review; publishing optional |
 | Manifest and coherent frozen package | manifest.csv, submission checklist | Fill actual links/durations/indices/access, reconcile and freeze after student work |
 
 Source: [capstone assignment](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/capstone-integrated-financial-analysis-system.md), [student checklist](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/major-project-student-checklist.md), [Week 15 handout](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/lessons/week-15/student-handout.md). The current project-specific Markdown/no-editions instructions govern over generic earlier-project PDF/Edition examples.
