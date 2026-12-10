@@ -4,7 +4,7 @@ Working checklist derived from the [capstone assignment](https://github.com/Cind
 
 I must also clear the specific [feedback-driven checks](feedback-repair-checklist.md): first-person ownership and exact disclosure, cross-platform setup, key prompts and my reflection, two independent AI outputs, financial costs/error exposure, source rights, fresh final-package cold run, actual runtimes and access confirmations, and corrected transcripts. A known limitation cannot be marked resolved solely because it is disclosed.
 
-- [x] Separate private repository and connected local folder.
+- [x] Separate repository and connected local folder; changed from private to public at my request. Unauthenticated GitHub repository metadata access verified in `outputs/repository-access-verification.json`.
 - [x] Reuse and identify corporate-finance and investment components; originals preserved.
 - [x] Build Python web app and material valuation-to-allocation interface.
 - [x] Explicit two-part recommendation draft, action range, limitations and reversal triggers.
@@ -27,7 +27,7 @@ I must also clear the specific [feedback-driven checks](feedback-repair-checklis
 - [ ] Record Video 1 ≤6:00, Video 2 ≤10:00, Video 3 ≤8:00. Each opens with required disclosures; Video 3 opens live. Face on camera unless approved accommodation.
 - [ ] Correct captions against final audio; save actual `docs/transcript-video-1.txt`, `-2.txt`, `-3.txt`. Preparation scripts are not transcripts.
 - [ ] Populate all three video URLs, actual durations/timestamp indices, access confirmations and actual transcript locations in manifest.
-- [ ] Give instructional team access to the private repository; verify every submitted link without owner credentials as applicable.
+- [ ] Public repository metadata access verified; verify every final submitted file/video link without owner credentials and reconcile manifest access fields. Repository visibility alone is not a full link audit.
 - [ ] Reconcile and freeze final files and commit after student evidence and videos exist; retain immutable original prediction.
 - [ ] Attach the same memo/validation/launch `.md` files and required manifest/transcripts or repository transcript links in Brightspace; include repository and YouTube links; save actual receipt.
 

@@ -14,7 +14,7 @@ Python 3.12 or 3.13 must be installed. The reviewer used Python 3.13.14 on Windo
 
 ### Windows: extract, open PowerShell, install and launch
 
-1. Download the repository ZIP from GitHub's **Code → Download ZIP**, or use a clean Git checkout. The private repository requires authorized access.
+1. Download the repository ZIP from GitHub's **Code → Download ZIP**, or use a clean Git checkout. The repository is public; no collaborator invitation is required to read it.
 2. In Windows File Explorer, right-click the downloaded ZIP and select **Extract All**. Opening a ZIP in Chrome is not extraction.
 3. Open the extracted inner folder containing **app.py**, **README.md** and **requirements.txt**.
 4. Click File Explorer's address bar, type `powershell`, and press Enter. The PowerShell prompt must show that project folder, not `C:\Windows\system32`.
@@ -94,7 +94,7 @@ The ETF core retains its own 6% estimated-net-return hurdle and five-point grid.
 | `docs/launch-post.md` | Approximately 800-word draft; publishing optional |
 | `docs/video-recording-guide.md` | Short scripts and distinct recording actions; not transcripts |
 | `docs/submission-checklist.md` | Actual completion status and remaining student work |
-| `manifest.csv` | Fourteen-row location/evidence index; private access and videos still incomplete |
+| `manifest.csv` | Fourteen-row location/evidence index; final file/video links and access fields still need reconciliation |
 
 ## Sources and boundaries
 
