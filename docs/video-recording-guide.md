@@ -16,6 +16,8 @@ Type the printed Local URL directly into Chrome. Keep its terminal open. Use **R
 
 ## Video 1 — How I built the integrated system with AI
 
+Use the [detailed Video 1 recording guide](video-1-recording-guide.md) for the prepared tab links, exact clicks and short narration based on completed evidence. It supersedes the abbreviated cues below where more specific.
+
 Target 3–4 minutes, maximum 6. Show the app, reuse provenance, one actual AI receipt and your own frozen experiment record. Do not repeat the detailed code tour.
 
 1. **Opening, app visible:** “I used ChatGPT and Codex to help with code, tests, evidence review and presentation drafts. I also used GPT-OSS and Gemma through Purdue GenAI Studio to challenge the financial reasoning. The analysis and the decision are mine. This is education only, not investment advice.”
