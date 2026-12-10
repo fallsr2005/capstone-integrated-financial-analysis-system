@@ -1,6 +1,6 @@
 # Two actual AI-model outputs: factual comparison and review
 
-I ran two separate Purdue GenAI requests using different model families. The full original receipts are [GPT-OSS](../outputs/ai-review/first-review.json) and [Gemma](../outputs/ai-review/second-review.json). The [machine comparison](../outputs/ai-review/two-model-comparison.json) checks the prompts, input snapshot, copied metrics and output guards. Codex prepared the factual comparison below; my personal interpretation/reflection is still to be recorded.
+I ran two separate Purdue GenAI requests using different model families. The full original receipts are [GPT-OSS](../outputs/ai-review/first-review.json) and [Gemma](../outputs/ai-review/second-review.json). The [machine comparison](../outputs/ai-review/two-model-comparison.json) checks the prompts, input snapshot, copied metrics and output guards. Codex prepared the factual comparison below; my supplied interpretation and its assistance disclosure follow it.
 
 | Item | `gpt-oss:120b` | `gemma4:26b-a4b` |
 |---|---|---|

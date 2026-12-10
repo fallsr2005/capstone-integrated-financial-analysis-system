@@ -44,13 +44,13 @@ These are the platform-equivalent commands; I have not yet recorded a successful
 
 The second command writes a new timestamped developer run, not an AI-off student record. Original projects are not modified. Every imported source/code file is hash-checked against `data/reuse-provenance.json`; do not silently overwrite imports to clear a failure.
 
-Actual verification: **32 tests passed with no skips** in the new isolated environment and again in a Git-exported copy. `outputs/developer-verification.json` records the environment and local run; `outputs/export-verification.json` identifies the tested exported commit. UI checks use Streamlit's in-process runner; they are not an independent human visual/access review. The local server also returned a successful health response. Dependency checks reported no broken requirements.
+Current developer verification: **38 tests passed**; `outputs/current-test-verification.json` records the time, code commit, Python version and actual log. Earlier isolated and Git-exported checks each passed 32 tests; their historical records remain in `outputs/developer-verification.json` and `outputs/export-verification.json`. The current suite includes subsequent reset and recorder-integrity tests. UI checks use Streamlit's in-process runner; they are not an independent human visual/access review. Earlier server-health and dependency checks are historical evidence, not newly executed checks of a future final package.
 
 ## Actual AI component
 
 `ai_review.py:run_genai_review` calls Purdue GenAI Studio. It interprets qualitative evidence and challenges the link between valuation and investment claims; code does not substitute a canned paragraph for that work. `validate_review` checks metrics, snapshot identity and exact evidence quotations. `committee_gate` withholds missing, invalid, blocking or unreviewed output. A valid response is not necessarily true: an explicit adversarial test demonstrates that limit.
 
-Set `GENAI_API_KEY` and `GENAI_MODEL` locally. The app never requests or displays a secret. `.env.example` is a naming guide; the app does not automatically load `.env`. Obtain the actual available model ID from Purdue's `/api/models`; do not assume a display name works. See [AI setup and actual evidence](docs/ai-component.md). The documented manual route requires a real API/access failure, exact prompt, actual pasted output, attribution and independent validation. **An actual Purdue `gpt-oss:120b` response is preserved in `outputs/ai-review/first-review.json`; its guard passed but it contains a BLOCK finding. I rejected the DCF guarantee claim against the displayed warning and stated that the evidence supporting deferral remains unchanged. I also accepted the concern that competition language alone does not establish margin improvement. Final source/financial validation, two-system comparison, final package reconciliation and submission evidence remain open.**
+Set `GENAI_API_KEY` and `GENAI_MODEL` locally. The app never requests or displays a secret. `.env.example` is a naming guide; the app does not automatically load `.env`. Obtain the actual available model ID from Purdue's `/api/models`; do not assume a display name works. See [AI setup and actual evidence](docs/ai-component.md). The documented manual route requires a real API/access failure, exact prompt, actual pasted output, attribution and independent validation. **An actual Purdue `gpt-oss:120b` response is preserved in `outputs/ai-review/first-review.json`; its guard passed but it contains a BLOCK finding. I rejected the DCF guarantee claim against the displayed warning and stated that the evidence supporting deferral remains unchanged. I also accepted the concern that competition language alone does not establish margin improvement. A second actual Gemma output, its original format failure and my comparison interpretation are preserved in `docs/ai-system-comparison.md`. Source/financial limitations, final package reconciliation and submission evidence remain open.**
 
 ## Integration and controls
 
@@ -72,7 +72,7 @@ The ETF core retains its own 6% estimated-net-return hurdle and five-point grid.
 | `outputs/reproduced-results.json` | Actual developer base/scenario outputs, inputs, dates and action |
 | `tests/` | Known-answer, cross-component, failure and AI guard tests |
 | `docs/decision-memo.md` | Two-part committee recommendation draft |
-| `docs/validation-and-ai-use.md` | Tests, evidence graph, interface audit, failure budget and incomplete student record |
+| `docs/validation-and-ai-use.md` | Tests, evidence graph, interface audit, failure budget and linked changed-input record |
 | `docs/launch-post.md` | Approximately 800-word draft; publishing optional |
 | `docs/video-recording-guide.md` | Short scripts and distinct recording actions; not transcripts |
 | `docs/submission-checklist.md` | Actual completion status and remaining student work |
