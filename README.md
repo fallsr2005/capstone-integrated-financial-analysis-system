@@ -10,15 +10,31 @@ For a classroom investment committee with no current Target holding, this system
 
 ## Start from a clean checkout
 
-Python 3.12 or 3.13. In PowerShell, from this repository:
+Python 3.12 or 3.13 must be installed. The reviewer used Python 3.13.14 on Windows.
+
+### Windows: extract, open PowerShell, install and launch
+
+1. Download the repository ZIP from GitHub's **Code → Download ZIP**, or use a clean Git checkout. The private repository requires authorized access.
+2. In Windows File Explorer, right-click the downloaded ZIP and select **Extract All**. Opening a ZIP in Chrome is not extraction.
+3. Open the extracted inner folder containing **app.py**, **README.md** and **requirements.txt**.
+4. Click File Explorer's address bar, type `powershell`, and press Enter. The PowerShell prompt must show that project folder, not `C:\Windows\system32`.
+5. Run each line below separately. Wait for each command to finish before entering the next. **If installation reports an error, stop and resolve it before launching.**
+
+The environment uses a shorter temporary path because an actual reviewer encountered Windows' path-length limit when installing inside a deeply nested ZIP folder:
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m streamlit run app.py
+$reviewVenv = Join-Path $env:TEMP "fin439-review-1210"
+python -m venv $reviewVenv
+& "$reviewVenv\Scripts\python.exe" -m pip install -r requirements.txt
+& "$reviewVenv\Scripts\python.exe" -m streamlit run app.py
 ```
 
-Type the printed Local URL into Chrome. No market-data download or AI key is needed to open the numeric app. Without a real AI review the committee packet is withheld; an offline numeric run does not complete the generative-AI requirement.
+6. Wait for **Successfully installed** before running the final launch line. Streamlit prints a **Local URL** and may open the browser automatically. If it does not, type the printed URL into Chrome. Use the printed port; another running app can occupy port 8501.
+7. Leave the server's PowerShell window open while using the app. Press **Ctrl+C** there to stop it and return to the prompt.
+
+Use an unused short environment name if `fin439-review-1210` already exists and you need a fresh-install check. A temporary environment can be removed by Windows cleanup; recreate it if that happens. In a new PowerShell window, first return to the project folder and set `$reviewVenv` to the same successful environment path before using its Python executable. The reported reviewer retry installed successfully and reproduced the base, changed and reset states; setup assistance and the original failure are preserved in [the review log](docs/cold-run-review.md). No registry change was required.
+
+No market-data download or AI key is needed to open the numeric app. Without a real AI review the committee packet is withheld; an offline numeric run does not complete the generative-AI requirement.
 
 On macOS or Linux, run these commands from the repository instead:
 
@@ -37,9 +53,11 @@ For tests and numeric reproduction on macOS/Linux:
 
 These are the platform-equivalent commands; I have not yet recorded a successful macOS/Linux run. Actual execution evidence identifies its operating environment.
 
+For Windows tests and numeric reproduction, use the successful environment in the same PowerShell session:
+
 ```powershell
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe capstone_engine.py --output outputs/reproduced-results.json
+& "$reviewVenv\Scripts\python.exe" -m unittest discover -s tests -v
+& "$reviewVenv\Scripts\python.exe" capstone_engine.py --output outputs/reproduced-results.json
 ```
 
 The second command writes a new timestamped developer run, not an AI-off student record. Original projects are not modified. Every imported source/code file is hash-checked against `data/reuse-provenance.json`; do not silently overwrite imports to clear a failure.
