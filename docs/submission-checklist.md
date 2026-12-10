@@ -20,7 +20,7 @@ I must also clear the specific [feedback-driven checks](feedback-repair-checklis
 - [ ] Resolve or bound remaining findings and complete the final system/policy review before freeze.
 - [x] Record my continued financial deferral and explicit system-use recommendation: defer actual investment decisions while continuing classroom testing.
 - [x] Record student agreement with the 20% valuation discount, 5% Target cap, 0.5%-NAV scenario-loss budget and 10% SGOV floor for classroom testing; purposes and AI assistance disclosed in the validation record.
-- [ ] Review the proposed horizon and monitoring schedule; final artifact reconciliation remains required.
+- [x] Preserve my approval and rationale for the 12–24-month horizon, quarterly earnings review and event-driven stop/reassessment triggers. This is a proposed future policy, not an executed source refresh or an investment approval.
 - [ ] Student independently writes and commits/pushes a new AI-off prediction before the run, performs the AI-closed experiment, supplies their reconciliation/actual decision effect and restoration evidence.
 - [ ] Independent reviewer performs a README-only cold run and records actual first failure/response; developer isolation/UI tests do not substitute for this claim.
 - [x] Prepare Markdown memo, validation record and approximately 800-word launch-post draft. Draft publishing optional.

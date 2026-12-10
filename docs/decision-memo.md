@@ -4,7 +4,7 @@ Education only — not investment advice.
 
 # Target and portfolio: committee decision draft
 
-**I recommend deferring Target at the frozen $153.29 reference price and deferring the system for actual investment use while continuing classroom testing.** The unsupported margin-improvement inference reinforces my deferral. I accepted the four allocation limits for classroom testing; the proposed holding horizon and monitoring schedule remain subject to my review. Intended user: a classroom investment committee with no existing TGT holding; proposed holding horizon 12–24 months and quarterly operating review. This is a replay of dated coursework, not current market advice.
+**I recommend deferring Target at the frozen $153.29 reference price and deferring the system for actual investment use while continuing classroom testing.** The unsupported margin-improvement inference reinforces my deferral. I accepted the four allocation limits for classroom testing, a prospective 12–24-month horizon, quarterly earnings review and earlier stop/reassessment triggers. Intended user: a classroom investment committee with no existing TGT holding; investment horizon 12–24 months and quarterly operating review. This is a replay of dated coursework, not current market advice.
 
 ## Evidence and action range
 

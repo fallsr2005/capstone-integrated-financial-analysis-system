@@ -6,7 +6,7 @@ Education only — not investment advice.
 
 ## Status and decision boundary
 
-Working record, not a complete submission. Numeric engines and the guarded AI route are implemented. The actual Purdue generation, my DCF rejection and margin-evidence acceptance/decision effects are preserved; my AI-off prediction/run/reconciliation, independent cold review, horizon/monitoring review, three recordings/transcripts, instructor repository access and Brightspace receipt remain incomplete. I support continued deferral of Target and explicitly recommend deferring actual investment system use while continuing classroom testing. Developer tests do not establish student ownership or sound economic assumptions.
+Working record, not a complete submission. Numeric engines and the guarded AI route are implemented. The actual Purdue generation, my DCF rejection and margin-evidence acceptance/decision effects are preserved; my AI-off prediction/run/reconciliation, independent cold review, final artifact reconciliation, three recordings/transcripts, instructor repository access and Brightspace receipt remain incomplete. I support continued deferral of Target and explicitly recommend deferring actual investment system use while continuing classroom testing. Developer tests do not establish student ownership or sound economic assumptions.
 
 ## My policy review
 
@@ -14,7 +14,17 @@ I supplied and approved this wording after the AI-assisted explanation of each l
 
 > I agree with the proposed limits (20% valuation discount, 5% Target cap, 0.5% scenario-loss budget, and 10% minimum SGOV) because it covers the price cushion, company concentration, modeled downside, and reserve.
 
-Recorded approval is for classroom testing under my system-use deferral. The purposes are a valuation cushion, issuer concentration control, sizing against a conditional downside scenario, and a Treasury-bill ETF reserve. These exact percentages are policy choices, not empirically established optimal settings, a maximum-loss guarantee, or approval of an actual investment. Codex explained the concepts and suggested the purpose categories; I then supplied the agreement above. This is AI-assisted policy review, not the protected AI-off exercise. The proposed 12–24-month horizon and monitoring schedule remain for review.
+Recorded approval is for classroom testing under my system-use deferral. The purposes are a valuation cushion, issuer concentration control, sizing against a conditional downside scenario, and a Treasury-bill ETF reserve. These exact percentages are policy choices, not empirically established optimal settings, a maximum-loss guarantee, or approval of an actual investment. Codex explained the concepts and suggested the purpose categories; I then supplied the agreement above. This is AI-assisted policy review, not the protected AI-off exercise. My horizon and monitoring-plan agreement is recorded below.
+
+## My horizon and monitoring-plan review
+
+I supplied this agreement, preserved exactly:
+
+> Yes, I agree with the proposed 12-24 month horizon and review plan because pairing quarterly earnings updates with event driven stop/reassesment triggers keeps decisions grounded in fresh evidence while preventing stale data or price moves from forcing premature trades. Keeping the reccomendation at classroom testing rather than actual investment use is the best choice until the model and controls are fully validated.
+
+I accept a prospective 12–24-month investment horizon, quarterly review using updated earnings evidence, and earlier reassessment/stop conditions for a changed price/valuation screen, a breached risk/reserve limit or failed source/accounting/funding/AI checks. These are a future review policy, not a claim that quarterly updates or source refreshes have already occurred. Crossing a screen is not an automatic trade. My recommendation remains to defer actual investment use and continue classroom testing. Validation must support a specified decision use; it cannot eliminate all uncertainty or guarantee future results.
+
+Codex explained the proposed plan and its triggers; I supplied the agreement above. This is disclosed AI-assisted review, not the protected AI-off prediction. My wording is unchanged, including its spelling.
 
 ## Research/reuse boundary
 
@@ -59,7 +69,7 @@ I executed a second actual Purdue request with `gemma4:26b-a4b`, captured at `20
 
 The required generative component performs qualitative cross-component reasoning; arithmetic remains deterministic. A missing, malformed, stale-snapshot, altered-metric or blocking review cannot release the packet. A synthetic negative test deliberately shows false semantic prose passing a syntactic guard, so independent human review remains required. No synthetic fixture is described as actual generated content. See `docs/ai-component.md` for the actual Purdue route, evidence receipt and permitted manual fallback.
 
-Actual receipt: `outputs/ai-review/first-review.json`, Purdue `gpt-oss:120b`, captured 2026-12-09T03:41:25.269436+00:00. Exact prompt, raw response, content hashes and guard outcome are preserved. The guard passed, but the response includes a BLOCK claim. The app reloads this evidence only for its matching snapshot and keeps the packet withheld. I inspected the actual app warning, rejected the DCF guarantee claim, and stated that evidence supporting deferral remains unchanged. The original response and automatic BLOCK gate remain intact; source/financial validation and horizon/monitoring review remain open. See `ai-output-check.md`. Code implementation and ChatGPT preparation alone do not satisfy the actual in-system call requirement.
+Actual receipt: `outputs/ai-review/first-review.json`, Purdue `gpt-oss:120b`, captured 2026-12-09T03:41:25.269436+00:00. Exact prompt, raw response, content hashes and guard outcome are preserved. The guard passed, but the response includes a BLOCK claim. The app reloads this evidence only for its matching snapshot and keeps the packet withheld. I inspected the actual app warning, rejected the DCF guarantee claim, and stated that evidence supporting deferral remains unchanged. The original response and automatic BLOCK gate remain intact; source/financial validation and final artifact reconciliation remain open. See `ai-output-check.md`. Code implementation and ChatGPT preparation alone do not satisfy the actual in-system call requirement.
 
 Additional actual student AI review: I agree that the competition passage does not by itself prove future margin improvement, explaining that quantified operating strategies/evidence are needed. Their exact wording and assistance disclosure are in `ai-output-check.md`. This does not claim achieved cost reductions, validate the assumed margin path, or adopt the AI's additional unsupported attribution to differentiation. I stated that this concern supports keeping the financial defer recommendation and separately adopted deferral of actual system use while continuing classroom testing; exact wording is preserved in the review record.
 
@@ -87,7 +97,7 @@ Memo, launch draft and recording guide use the same frozen values and defer/cond
 
 | Interaction | Work and disposition | Evidence / limitation |
 |---|---|---|
-| December 7, ChatGPT/Codex, underlying model/version not exposed | Inspected current assignment and earlier code; chose reuse and proposed an integrated Target position screen | User chose Target/Project 2 approach; financial/system deferral stated later by me; four classroom limits accepted later; horizon/monitoring review remains pending |
+| December 7, ChatGPT/Codex, underlying model/version not exposed | Inspected current assignment and earlier code; chose reuse and proposed an integrated Target position screen | User chose Target/Project 2 approach; financial/system deferral stated later by me; four classroom limits accepted later; horizon/monitoring plan accepted later; final reconciliation remains pending |
 | December 7, same tools | Proposed per-share interface and bounded sleeve; rejected attributing ETF-only performance to the TGT-inclusive portfolio | Independently checked reused universe and absent TGT returns/covariances; combined metrics withheld |
 | December 7, same tools | Implemented guarded Purdue route, synthetic adversarial checks, financial tests and document drafts | Actual run results recorded by verification tool; no Purdue output or student acceptance invented |
 | December 8 Eastern / December 9 UTC, Purdue GenAI API `gpt-oss:120b` | I executed the actual model request; guard passed, model returned REVIEW with a BLOCK finding | Original prompt/response and hashes preserved; student DCF rejection and unchanged-deferral evidence explanation recorded; other findings remain open |

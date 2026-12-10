@@ -63,4 +63,4 @@ I supplied this recommendation, preserved exactly:
 
 Recorded system-use decision: **DEFER actual investment decision use; continue classroom testing.** Codex had explained the approve/revise/defer/reject distinction and recommended this course with reasons; I then supplied the decision above. This is disclosed AI-assisted recommendation review, not an AI-off statement.
 
-I accepted the four classroom allocation limits and their purposes in `validation-and-ai-use.md`. The proposed horizon/monitoring schedule, independent exercise, final cold review, two-system comparison and recording/submission evidence remain to complete. No controls, numerical assumptions, original AI-response text or automatic BLOCK gate were changed by recording these decisions.
+I accepted the four classroom allocation limits and their purposes in `validation-and-ai-use.md`. I accepted the prospective horizon and monitoring plan in alidation-and-ai-use.md; my independent exercise, final cold review and recording/submission evidence remain to complete. No controls, numerical assumptions, original AI-response text or automatic BLOCK gate were changed by recording these decisions.
