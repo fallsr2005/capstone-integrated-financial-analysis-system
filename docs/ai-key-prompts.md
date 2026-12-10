@@ -30,12 +30,12 @@ Actual conclusion:
 
 The app warning, my additional explanation and the assistance boundaries are preserved in `ai-output-check.md`. This is not represented as the protected AI-off changed-input exercise.
 
-## Reflection to complete before submission
+## My reflection on what AI did well
 
-I still need to provide my own project-specific reflection covering:
+> AI did well in my capstone by gathering all of my thoughts, research, and previous graded feedback and created an app that connects to the capstone assignment. Codex specifically was the main AI that I used and it helped me to build automated tests and checks for my app and it allowed me to understand certain financial concepts. Within the app, I noticed that the reset-button did not work to essentially change the app's sliders back to its default settings. After I figured that out, I told AI to fix it and it acted accordingly making my app user friendly.
 
-- What the AI did well, with an example from the actual app or workflow.
-- Where it struggled or overstated a conclusion, with the preserved response or defect.
-- What I checked independently and how that changed or confirmed my decision.
+Editing disclosure: I supplied this paragraph and authorized replacing “real time tests within my app” with “automated tests and checks for my app,” correcting “financual” to “financial,” and correcting “accodringly” to “accordingly.” Codex applied those three changes and normalized spacing. Codex had prompted the reflection topics and suggested possible examples. This is AI-assisted reflection, not the AI-off exercise.
 
-The recorded warning check and my supplied comparison paragraph address the checked model error and unchanged decision. Two actual separate model outputs and their identical prompts are preserved; `ai-system-comparison.md` records the factual comparison and my interpretation with editing assistance disclosed. My statement about what AI did well and review of the format-handling lesson remain to complete; this prompt index does not invent those reflections.
+The automated test execution is recorded as Codex/developer work; I do not claim to have independently authored or executed all those tests. I reported the reset problem and subsequently confirmed the restored base controls in the app.
+
+My earlier comparison paragraph and warning check cover where the model reasoning struggled, what I checked, and the unchanged defer decision. Two actual model outputs, their identical prompts, the format failure, and my comparison interpretation are preserved in `ai-system-comparison.md`. The technical format diagnostic is attributed to Codex, not presented as a discovery I independently made. The final recordings and independent changed-input/cold-run evidence remain separate requirements.

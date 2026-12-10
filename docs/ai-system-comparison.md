@@ -32,6 +32,6 @@ These are different model families and separate generated outputs on the same ta
 
 Editing disclosure: I supplied the original paragraph, explicitly requested the two precision changes about the no-guarantee warning and future margin improvement, and authorized spelling corrections. Codex applied those changes and the grammar needed to incorporate them. Codex had previously explained the comparison and offered a sample draft; I then supplied my own paragraph. This is an AI-assisted comparison and reflection, not an AI-off prediction or execution record. The original model outputs are unchanged.
 
-## Remaining reflection
+## Related reflection
 
-My paragraph records the model agreement, the claim I rejected, the narrower concern I accepted, my warning check and the unchanged defer recommendation. I still need to state what AI did well in this project and review the format-handling lesson; the broader personal reflection is not marked complete by this paragraph alone. My prior DCF and competition checks remain in `ai-output-check.md`.
+My paragraph records the model agreement, the claim I rejected, the narrower concern I accepted, my warning check and the unchanged defer recommendation. My supplied reflection about useful AI assistance and the reset defect is in `ai-key-prompts.md`, with my requested edits disclosed. The formatting diagnosis is developer evidence, not a claim that I performed it independently. My prior DCF and competition checks remain in `ai-output-check.md`.
