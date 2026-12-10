@@ -22,6 +22,8 @@ Both outputs also go beyond the supplied evidence in describing the model's assu
 
 ## Independence boundary
 
+Operational check: Codex reran all 35 capstone tests successfully and checked the running app's health. It also verified the original pass/fail results, that the inner Gemma JSON passes the guard when only its outer wrapper is removed for diagnosis, and that a changed financial metric is still rejected. Neither original receipt changed, neither guard was relaxed, and both packet gates still withhold release. The actual check is preserved in `outputs/ai-review/operational-verification.json`. This is developer verification, not my independent final-package cold review or a guarantee of grading credit.
+
 These are different model families and separate generated outputs on the same task, not two uses of ChatGPT/Codex. They share Purdue's API host, the same supplied sources, prompt and case. The second call did not receive the first output. The comparison therefore demonstrates differences and shared model errors; it does not turn the common underlying data into independently verified facts or establish that errors are statistically independent.
 
 ## My interpretation and reflection — pending

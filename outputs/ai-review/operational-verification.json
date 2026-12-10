@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-12-10T20:09:49.171897+00:00",
+  "kind": "Actual developer operational check; not the independent final cold review",
+  "full_suite_tests_run": 35,
+  "full_suite_result": "OK; no skips",
+  "first_original_guard_valid": true,
+  "second_original_guard_valid": false,
+  "second_failure": "Markdown code-fence wrapper violates raw JSON contract",
+  "format_only_in_memory_diagnostic_passes": true,
+  "altered_numeric_metric_rejected_after_format_inspection": true,
+  "both_packet_gates_withhold": true,
+  "original_receipt_hashes_unchanged": true,
+  "receipt_sha256": {
+    "first-review.json": "07c6b4f69aec6a985dfc40f24c25802aebabb343c6a5eb83a56656468a751467",
+    "second-review.json": "e70525a26055e8142453ce6092f0b02ee1d579975ea8c7086006d3adaa41bfc0"
+  },
+  "local_server_health": "ok",
+  "boundary": "No new API calls; no original output edited; no guard relaxed; model agreement does not prove semantic truth."
+}
