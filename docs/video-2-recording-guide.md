@@ -1,5 +1,7 @@
 # Video 2 — technical overview: recording actions and script
 
+Recording status: The author supplied [the recorded Video 2](https://youtu.be/081IeHPHwg8) and reported successful Incognito playback. Actual displayed runtime has not yet been supplied. YouTube captions were still generating when this link was provided; no actual Video 2 transcript is claimed yet. The preparation script below is not the recording transcript.
+
 This is an AI-assisted preparation script, not the actual video transcript. Say only statements you understand and agree with. Preserve the final recording's actual captions separately.
 
 Target 5–7 minutes, maximum **10:00**. Rehearse with a timer and include navigation/typing time. You do not need to explain every line or read entire files. Read only the **Say** paragraphs; the **Do** instructions are actions, not narration.
