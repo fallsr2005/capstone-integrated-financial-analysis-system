@@ -1,0 +1,170 @@
+1
+00:00:00,720 --> 00:00:05,120
+I used Chat GPT and Codex to help with code, 
+tests, source checks and this presentation  
+
+2
+00:00:05,120 --> 00:00:11,280
+draft. I also use GPT-OSS and Gemma through 
+Purdue GenAI Studio to challenge the financial  
+
+3
+00:00:11,280 --> 00:00:17,920
+reasoning. The analysis and decision are mine. 
+This is education only, not investment advice.  
+
+4
+00:00:17,920 --> 00:00:23,840
+I joined my Target corporate-finance model with 
+my investment management portfolio engine. Codex  
+
+5
+00:00:23,840 --> 00:00:28,960
+help build the interface and app while preserving 
+the original projects and recording copied-file  
+
+6
+00:00:28,960 --> 00:00:34,480
+hashes and the import adjustment. Corporate 
+values now feed the Target position screen,  
+
+7
+00:00:34,480 --> 00:00:42,080
+and funding failures can block an allocation. 
+One design check prevented an unsupported claim:  
+
+8
+00:00:42,080 --> 00:00:47,520
+the ETF's core performance cannot represent 
+a portfolio containing Target without target  
+
+9
+00:00:47,520 --> 00:00:53,520
+return and covariance data. The app therefore 
+withholds combined performance estimates.  
+
+10
+00:00:53,520 --> 00:01:00,640
+These are two actual model responses to the 
+same prompt and snapshot. GPT-OSS passed the  
+
+11
+00:01:00,640 --> 00:01:06,480
+format guard. Gemma returned JSON inside 
+markdown fences and failed it. I preserved  
+
+12
+00:01:06,480 --> 00:01:11,520
+that failure instead of weakening the guard. A 
+format pass does not prove correct reasoning,  
+
+13
+00:01:11,520 --> 00:01:17,360
+and two agreeing models are not 
+independent confirmations of the facts.
+
+14
+00:01:19,440 --> 00:01:24,800
+I rejected their description of the low DCF 
+case as a guaranteed loss floor because the app  
+
+15
+00:01:24,800 --> 00:01:31,600
+explicitly warns that this is not a maximum-loss 
+guarantee. I accepted the narrower concern that  
+
+16
+00:01:31,600 --> 00:01:36,160
+competition language alone does not prove 
+future margin improvement. That supported  
+
+17
+00:01:36,160 --> 00:01:42,800
+keeping my defer recommendation. I supplied my 
+AI-off prediction and had Codex mechanically  
+
+18
+00:01:42,800 --> 00:01:47,520
+save and push it before the experiment. I 
+reduced future operating margin by 1 percentage  
+
+19
+00:01:47,520 --> 00:01:58,160
+point. Base valuation fell from $120.79 to $93.96. 
+Weights stayed unchanged, but the numerical screen  
+
+20
+00:01:58,160 --> 00:02:06,080
+unexpectedly said STOP. My original diagnosis 
+gave the wrong cause. After I saved it, Codex  
+
+21
+00:02:06,080 --> 00:02:11,040
+checked the output and code. I then corrected 
+my explanation: the low scenario failed its  
+
+22
+00:02:11,040 --> 00:02:17,920
+funding and minimum cash check cash check. The 
+review assistance is disclosed separately. The  
+
+23
+00:02:17,920 --> 00:02:24,400
+price screen also slightly exceeded my predicted 
+range. I kept the original prediction, recorded  
+
+24
+00:02:24,400 --> 00:02:31,120
+the misses, and verified restoration. Codex helped 
+organize the research and build automated tests.  
+
+25
+00:02:31,120 --> 00:02:37,040
+I noticed the reset button did not restore the 
+controls. I reported it and the repair was tested.  
+
+26
+00:02:37,040 --> 00:02:44,080
+The current developer suite passed 38 tests. A 
+reviewer then tried a fresh copy on my computer.  
+
+27
+00:02:44,080 --> 00:02:48,880
+Setup needed clarification and installation 
+failed because of a long Windows path. A  
+
+28
+00:02:48,880 --> 00:02:56,160
+shorter environment path worked, and the reviewer 
+reproduced the base, changed and reset states.  
+
+29
+00:02:56,160 --> 00:03:02,880
+I documented the assistance and improved the 
+README instead of calling it an unaided success.
+
+30
+00:03:04,720 --> 00:03:08,720
+I recommend deferring Target at the 
+save reference price and deferring the  
+
+31
+00:03:08,720 --> 00:03:14,480
+system for actual investment decisions while 
+continuing classroom testing. Frozen sources,  
+
+32
+00:03:14,480 --> 00:03:18,960
+uncertain financial assumptions and 
+unresolved data rights question limit  
+
+33
+00:03:18,960 --> 00:03:24,880
+and its use. AI help build and challenge 
+the system, but passing tests or producing  
+
+34
+00:03:24,880 --> 00:03:29,360
+plausible explanations does not 
+establish investment suitability.
+
