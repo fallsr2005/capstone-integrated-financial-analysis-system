@@ -1,8 +1,9 @@
 Video 1 — transcript from supplied captions
 
 Video URL: https://youtu.be/riFTVCVTAkg
-Access: The author reports successful playback in an Incognito window. Caption playback, final caption corrections, screen/audio/face checks and the actual displayed video runtime still require confirmation; no independent playback check is claimed here.
-Source: captions-video-1.srt, preserved unchanged. Caption wording and timestamps are retained below. Audio matching and noted recognition issues still require confirmation; this is not the prepared script. The final caption ends at 03:29.360, which is not confirmation of the actual displayed video runtime.
+Access: The author reports successful playback in an Incognito window. Caption playback, final caption corrections and screen/audio/face checks still require confirmation; no independent playback check is claimed here.
+Runtime: The author reports YouTube Studio displays 3:32 and the YouTube player displays 3:31. Use 3:32 conservatively for the 6:00 limit; both displayed durations are recorded rather than inferred from captions. The author reports a few seconds of silence while ending the recording.
+Source: captions-video-1.srt, preserved unchanged. Caption wording and timestamps are retained below. Audio matching and noted recognition issues still require confirmation; this is not the prepared script. The final caption ends at 03:29.360; captions ending before silent trailing video is expected and is not a runtime measurement.
 
 00:00:00,720 --> 00:00:05,120
 I used Chat GPT and Codex to help with code,  tests, source checks and this presentation
