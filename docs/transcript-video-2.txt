@@ -2,8 +2,8 @@ Video 2 — transcript from supplied captions
 
 Video URL: https://youtu.be/081IeHPHwg8
 Access: The author reports successful Incognito playback. Displayed runtime reported as 5:56 (five minutes, fifty-six seconds), within the capstone Video 2 maximum of 10:00.
-Source: captions-video-2.srt, copied unchanged at the author's request. Caption wording and timing below are retained as supplied, not certified against audio. Last caption endpoint 05:55.360 is not an actual video-runtime measurement.
-Review note: At 03:02.560–03:13.200 the supplied captions say human challenge remains unnecessary, reversing the prepared statement that it remains necessary. The author should check the audio; no silent correction has been made.
+Source: captions-video-2.srt remains the unchanged original. captions-video-2-corrected.srt contains only the narrowly authorized wording corrections, with original cue times retained. The readable text below incorporates those corrections; it is not an independently audio-verified verbatim transcript.
+Authorized editorial correction: at 03:02.560–03:13.200, unnecessary was changed to necessary to express the intended claim. Original caption wording remains in the original SRT; if the original word was actually spoken, this is a correction to that statement, not proof it was spoken differently.
 
 00:00:00,720 --> 00:00:06,800
 I use Chat GPT and Codex for code, tests,  evidence review and this presentation draft and,
@@ -90,7 +90,7 @@ the app warning and accepted the narrow  margin evidence concern. A response ca
 pass structural checks and still reason  incorrectly, so human challenge remains
 
 00:03:02,560 --> 00:03:13,200
-unnecessary. The original BLOCK and  Gemma format failure remain intact.
+necessary. The original BLOCK and  Gemma format failure remain intact.
 
 00:03:13,200 --> 00:03:20,480
 The existing developer test uses a hypothetical  $95 price and lowers future operating margin

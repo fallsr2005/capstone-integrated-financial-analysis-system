@@ -2,11 +2,11 @@ Video 3 — transcript from supplied captions
 
 Video URL: https://youtu.be/jL21GtEr190
 Access: The author reports successful Incognito playback and a displayed runtime of 4:08, within the capstone Video 3 maximum of 8:00. No independent audio/visual verification is claimed here.
-Source: captions-video-3.srt, preserved unchanged. Caption text and timings below are retained as supplied, not silently corrected against a preparation script. The final caption ends at 04:05.920, which is not a measurement of the displayed video runtime.
-Review notes for audio confirmation: The opening captions spell the model name GBT OSS instead of GPT-OSS. The margin-change caption at 02:11.520 says 1% percentage point; the implemented scenario is a one-percentage-point decrease. Correct recognition errors only after checking the actual audio; retain or transparently annotate actual spoken mistakes.
+Source: captions-video-3.srt remains the unchanged original. captions-video-3-corrected.srt contains only the narrowly authorized wording corrections, with original cue times retained. The readable text below incorporates those corrections; it is not an independently audio-verified verbatim transcript.
+Authorized editorial corrections: GBT OSS to GPT-OSS, and 1% percentage point to one percentage point. Original caption wording remains in the original SRT. No other wording was revised, and audio matching is not independently certified.
 
 00:00:01,040 --> 00:00:08,080
-I use Chat GPT and Codex for code test evidence  review and this presentation draft and GBT OSS
+I use Chat GPT and Codex for code test evidence  review and this presentation draft and GPT-OSS
 
 00:00:08,080 --> 00:00:13,600
 and Gemma through Purdue GenAI Studio for  evidence challenges. The analysis and the
@@ -51,7 +51,7 @@ SGOV after funding target. The low scenario  is not a maximum loss guarantee. L
 entire target position could cost 5 percentage  5% of the portfolio value before other losses.
 
 00:02:11,520 --> 00:02:17,920
-Reducing future operating margin by 1% percentage  point triggers stop because the low scenario fails
+Reducing future operating margin by one percentage  point triggers stop because the low scenario fails
 
 00:02:17,920 --> 00:02:23,680
 its funding and minimum cash check. A cheaper  entry price does not repair that future funding
