@@ -1,0 +1,157 @@
+Video 2 — transcript from supplied captions
+
+Video URL: https://youtu.be/081IeHPHwg8
+Access: The author reports successful Incognito playback. Actual displayed runtime has not yet been supplied.
+Source: captions-video-2.srt, copied unchanged at the author's request. Caption wording and timing below are retained as supplied, not certified against audio. Last caption endpoint 05:55.360 is not an actual video-runtime measurement.
+Review note: At 03:02.560–03:13.200 the supplied captions say human challenge remains unnecessary, reversing the prepared statement that it remains necessary. The author should check the audio; no silent correction has been made.
+
+00:00:00,720 --> 00:00:06,800
+I use Chat GPT and Codex for code, tests,  evidence review and this presentation draft and,
+
+00:00:06,800 --> 00:00:13,200
+GPT-OSS and Gemma through Purdue GenAI Studio  for evidence challenges. The analysis and the
+
+00:00:13,200 --> 00:00:18,560
+decision are mine. This is education only not  investment advice. This technical overview
+
+00:00:18,560 --> 00:00:25,280
+follows the data from corporate cash flows into  Target position sizing, the ETF funding rule and
+
+00:00:25,280 --> 00:00:39,600
+the AI review gate. The app is the interface;  the financial engines perform the calculations.
+
+00:00:39,600 --> 00:00:45,120
+Free cash flow after-tax operating plus  depreciation, less capital expenditure
+
+00:00:45,120 --> 00:00:53,120
+and increase work working capital. The model  discounts future cash flows and terminal value.
+
+00:00:53,120 --> 00:00:57,520
+The equity bridge adds excess cash,  subtracts debt and other claims,
+
+00:00:57,520 --> 00:01:02,560
+and divides by diluted shares. Upstream  amounts and shares are in millions,
+
+00:01:02,560 --> 00:01:07,920
+producing dollars per share. These calculations  depend on conditional operating and discount-rate
+
+00:01:07,920 --> 00:01:14,480
+assumptions; arithmetic consistency  does not validate the assumptions.
+
+00:01:14,480 --> 00:01:20,960
+This contract checks Target's identity, currency,  date, per-share units, price convention, and model
+
+00:01:20,960 --> 00:01:28,240
+version. It also checks the order of the low,  base and high values. Position sizing requires
+
+00:01:28,240 --> 00:01:35,280
+a 20% discount to base value, caps target at 5%  and limits its contribution to the conditional
+
+00:01:35,280 --> 00:01:41,920
+low-case loss to half a percent of portfolio  value. It rounds down a half-percentage-point
+
+00:01:41,920 --> 00:01:48,240
+grid. These are classroom policy limits. The  low DCF case is not a guaranteed loss floor.
+
+00:01:49,200 --> 00:01:55,680
+A margin shift changes future merchandise-cost  shares and reruns corporate valuation. The ETF
+
+00:01:55,680 --> 00:02:01,520
+engine separately searches its 5-percentage-point  allocate allocation grid. A target sleeve is
+
+00:02:01,520 --> 00:02:07,840
+funded proportionally from that core and  the total SGOV reserve is checked again.
+
+00:02:07,840 --> 00:02:14,240
+Corporate check failures and infeasible core or  failed signal evidence triggers stop and zero
+
+00:02:14,240 --> 00:02:20,960
+executable target weight. The core's return and  volatility are not presented as the performance
+
+00:02:20,960 --> 00:02:27,600
+of a portfolio containing Target. The Purdue API  call interprets filing evidence and challenges
+
+00:02:27,600 --> 00:02:33,760
+financial reasoning; it does not calculate the  valuation. The guard requires structured JSON,
+
+00:02:33,760 --> 00:02:39,280
+the correct snapshot, unchanged metrics and  matching evidence quotations. The packet
+
+00:02:39,280 --> 00:02:45,040
+gate withholds missing, invalid,  blocking or unreviewed responses.
+
+00:02:47,040 --> 00:02:53,120
+Both actual model receipts are preserved. I  rejected the guarantee description against
+
+00:02:53,120 --> 00:02:57,920
+the app warning and accepted the narrow  margin evidence concern. A response can
+
+00:02:57,920 --> 00:03:02,560
+pass structural checks and still reason  incorrectly, so human challenge remains
+
+00:03:02,560 --> 00:03:13,200
+unnecessary. The original BLOCK and  Gemma format failure remain intact.
+
+00:03:13,200 --> 00:03:20,480
+The existing developer test uses a hypothetical  $95 price and lowers future operating margin
+
+00:03:20,480 --> 00:03:25,920
+by one percentage point. It checks that  valuation falls, corporate checks fail,
+
+00:03:25,920 --> 00:03:30,640
+the financial action becomes stop  and executable target weight becomes
+
+00:03:30,640 --> 00:03:39,200
+zero. This tests a consequential  failure across the two components.
+
+00:03:48,240 --> 00:03:54,000
+The one selected test passed. That confirms  its specific assertations, not the model's
+
+00:03:54,000 --> 00:04:04,720
+economic accuracy or the results of an unrun  test suite. Now moving on to my live app.
+
+00:04:09,600 --> 00:04:15,280
+With unchanged operating assumptions,  the hypothetical $95 price permits a 5%
+
+00:04:15,280 --> 00:04:22,880
+candidate target sleeve. That is conditional  sizing, not authorization to trade. Now,
+
+00:04:22,880 --> 00:04:30,240
+we're going to change future operating  margin shift to negative one.
+
+00:04:35,440 --> 00:04:40,400
+Under the margin stress, the low scenario  fails its funding and minimum cash check.
+
+00:04:40,400 --> 00:04:45,040
+STOP blocks the target allocation  even at the lower comparison price.
+
+00:04:45,040 --> 00:04:52,960
+Diagnostic valuations remain visible,  but they do not establish feasibility.
+
+00:04:56,720 --> 00:05:02,320
+Now that I restored all base controls,  Reset returns the original controls and
+
+00:05:02,320 --> 00:05:07,200
+results. This is a demonstration of the  existing developer test case separate from
+
+00:05:07,200 --> 00:05:19,040
+my preserve independent experiment. As you  can see, all the results are back to base.
+
+00:05:19,040 --> 00:05:25,040
+The README explains extraction, opening PowerShell  in the project folder, using a short environment
+
+00:05:25,040 --> 00:05:30,080
+path and launching the app. A reviewer,  my roommate, encountered the Windows path
+
+00:05:30,080 --> 00:05:35,520
+length problem; assisted recovery worked and the  instructions were repaired. No key is needed for
+
+00:05:35,520 --> 00:05:41,920
+the numeric replay, while a new Purdue request  needs locally configured access. Frozen data,
+
+00:05:41,920 --> 00:05:46,320
+uncertain financial assumptions, and  missing combined covariance limit the
+
+00:05:46,320 --> 00:05:55,360
+result. My recommendation remains to defer actual  investment use while continuing classroom testing.
+
