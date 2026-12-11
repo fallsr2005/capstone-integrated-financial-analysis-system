@@ -1,0 +1,51 @@
+{
+  "checked_at_utc": "2026-12-11T05:06:16.568222+00:00",
+  "scope": "Unauthenticated public file availability before final documentation push; not a video review or proof of permission. Attachment hashes are local source bytes.",
+  "files": {
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/fallsr2005/capstone-integrated-financial-analysis-system/main/README.md",
+      "http_status": 200,
+      "bytes_received": 10656
+    },
+    "outputs/reproduced-results.json": {
+      "url": "https://raw.githubusercontent.com/fallsr2005/capstone-integrated-financial-analysis-system/main/outputs/reproduced-results.json",
+      "http_status": 200,
+      "bytes_received": 110754
+    },
+    "docs/decision-memo.md": {
+      "url": "https://raw.githubusercontent.com/fallsr2005/capstone-integrated-financial-analysis-system/main/docs/decision-memo.md",
+      "http_status": 200,
+      "bytes_received": 5104
+    },
+    "docs/validation-and-ai-use.md": {
+      "url": "https://raw.githubusercontent.com/fallsr2005/capstone-integrated-financial-analysis-system/main/docs/validation-and-ai-use.md",
+      "http_status": 200,
+      "bytes_received": 19683
+    },
+    "docs/transcript-video-1.txt": {
+      "url": "https://raw.githubusercontent.com/fallsr2005/capstone-integrated-financial-analysis-system/main/docs/transcript-video-1.txt",
+      "http_status": 200,
+      "bytes_received": 5604
+    },
+    "docs/transcript-video-2.txt": {
+      "url": "https://raw.githubusercontent.com/fallsr2005/capstone-integrated-financial-analysis-system/main/docs/transcript-video-2.txt",
+      "http_status": 200,
+      "bytes_received": 6802
+    },
+    "docs/transcript-video-3.txt": {
+      "url": "https://raw.githubusercontent.com/fallsr2005/capstone-integrated-financial-analysis-system/main/docs/transcript-video-3.txt",
+      "http_status": 200,
+      "bytes_received": 4256
+    },
+    "docs/launch-post.md": {
+      "url": "https://raw.githubusercontent.com/fallsr2005/capstone-integrated-financial-analysis-system/main/docs/launch-post.md",
+      "http_status": 200,
+      "bytes_received": 6117
+    },
+    "ai_review.py": {
+      "url": "https://raw.githubusercontent.com/fallsr2005/capstone-integrated-financial-analysis-system/main/ai_review.py",
+      "http_status": 200,
+      "bytes_received": 13989
+    }
+  }
+}

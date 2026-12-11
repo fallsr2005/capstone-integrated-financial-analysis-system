@@ -1,6 +1,6 @@
 # Current requirements audit — December 10, 2026
 
-Codex prepared this status audit from the current capstone assignment, supplied 400-point rubric, recorded prior-project feedback checks and current local evidence. Updated after the human cold-run attempt and assisted recovery. This is not instructor approval or a predicted grade. Final recordings and package consistency checks remain.
+Codex prepared this status audit from the current capstone assignment, supplied 400-point rubric, recorded prior-project feedback checks and current local evidence. Updated for the prepared upload bundle: three actual video links/transcripts and reported durations/access are now recorded, with three authorized caption corrections disclosed. The seven-file attachment set and manifest are prepared; actual Brightspace submission/receipt and unobserved video checks are not claimed. This is not instructor approval or a predicted grade.
 
 | Rubric category | Evidence now present | Remaining limits or work |
 |---|---|---|
@@ -9,7 +9,7 @@ Codex prepared this status audit from the current capstone assignment, supplied 
 | Financial soundness and judgment, 80 | EV/equity bridge, return/cost distinctions, conditional low case, bounded sleeve, reserve and corporate-failure gates; no fabricated combined risk/return | Assumed WACC inputs, terminal economics and historical ETF means are not validated forecasts. Zero-cost reference core is not an implementable recommendation. DEFER bounds use but does not prove optimal finance or remove grading risk |
 | Technical execution and usability, 60 | Runnable Streamlit system, setup instructions, repaired reset, 38 passing developer tests, human cold-run failure/recovery and reported successful base/change/reset checks | Setup required assistance and a shorter-path environment; README repaired afterward. Wholly unaided use of the final rewritten README and non-Windows execution are not established |
 | Validation, sensitivity and reproducibility, 100 | Known answers, interface/failure tests, actual two-model review and challenge, locked prediction, screenshots, follow-up recorder/restoration, initial reconciliation and adopted correction; cold-run observations logged | Reported AI-off authorship is not independently proven. Initial STOP diagnosis was wrong and corrected with disclosed AI review. Human review was on the same computer with setup assistance, not a separate-machine unaided run |
-| Professional communication, 40 | Markdown memo/validation/launch drafts, first-person ownership/disclosures, key prompts/reflection and evidence index | Three actual capstone videos, corrected actual transcripts, exact runtimes/timestamps, access confirmations and final manifest are not yet complete |
+| Professional communication, 40 | Markdown memo/validation/launch draft, ownership/disclosures, key prompts/reflection, three supplied recordings/transcripts, reported runtimes and manifest | Caption edits are disclosed rather than falsely certified as different speech; actual face/live-opening/complete audio quality not independently verified. Source and method limitations remain |
 
 ## Prior-feedback repairs checked
 
@@ -21,8 +21,8 @@ Codex prepared this status audit from the current capstone assignment, supplied 
 
 1. Completed results, numeric output, six screenshots and disclosed correction were pushed in `47aac1c`; the cold-run log and repaired README were pushed in `38080ee`. Reconcile final memo/launch/video guide with the actual funding-failure diagnosis.
 2. Cold-run observations, first failure and assisted recovery are recorded. Retain their limits; do not rename this a wholly unaided review. Application code has not changed since the compared revision.
-3. Record the three distinct capstone videos within 6/10/8 minutes, with face visible and opening disclosures; Video 3 opens with the live system. Correct transcripts against the final audio.
-4. Populate actual links, runtimes, timestamp indices, transcript locations and access checks in the manifest. The repository is now public by request and anonymous metadata access is verified; final individual file/video links still require checks.
-5. Reconcile and freeze the final package, then attach the required matching Markdown files and provide repository/video links in Brightspace. Preserve the actual submission receipt.
+3. Three links and caption-derived transcripts are supplied; reported 3:32 / 5:56 / 4:08 durations are within caps. Personally confirm face visibility, Video 3's live opening and caption/audio alignment; those are not independently verified by Codex.
+4. Manifest contains links, durations, caption-based indices, hashes and reported video access. Public repository-file availability is checked separately without owner credentials.
+5. Attach the prepared matching Markdown/TXT files and manifest, provide repository/video links in Brightspace, and preserve the actual receipt. No submission or on-time status is claimed.
 
 Source: [current capstone assignment](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/capstone-integrated-financial-analysis-system.md). Supporting evidence: [validation record](validation-and-ai-use.md), [changed-input results and correction](changed-input-results.md), [post-run review](changed-input-review.md), [feedback checks](feedback-repair-checklist.md), and [current developer test receipt](../outputs/current-test-verification.json).

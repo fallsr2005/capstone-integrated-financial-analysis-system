@@ -94,7 +94,7 @@ The ETF core retains its own 6% estimated-net-return hurdle and five-point grid.
 | `docs/launch-post.md` | Approximately 800-word draft; publishing optional |
 | `docs/video-recording-guide.md` | Short scripts and distinct recording actions; not transcripts |
 | `docs/submission-checklist.md` | Actual completion status and remaining student work |
-| `manifest.csv` | Fourteen-row location/evidence index; final file/video links and access fields still need reconciliation |
+| `manifest.csv` | Fourteen-row submission index with actual video links, reported durations/playback, caption-based indices and attachment hashes |
 
 ## Sources and boundaries
 

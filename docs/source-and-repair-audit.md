@@ -26,8 +26,8 @@ SEC filing links: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/27419/00
 | Core peers weak | Do not use Walmart/Costco comparisons as independent confirmation or average them into value | A peer-multiple cross-check is not part of this capstone's decision evidence. No new peer-validation claim. |
 | Slider bounds unvalidated | Restrict controls to labeled scenario probes; finite/unit checks and adverse funding failures stop reliance | Bounds are not economic confidence intervals or validated maximum downside. |
 | Prediction/diagnosis/restoration missing | New prediction committed before the reported manual run; original output and restoration preserved | Original mistaken diagnosis and later AI-assisted correction remain separately visible in `changed-input-results.md`; AI-off authorship is reported, not independently proven. Old Project 1/2 records do not substitute. |
-| Scripts used as transcripts | Preparation guide kept distinct; actual transcripts only after recordings | All three capstone recordings and corrected transcripts pending. |
-| Stale pending statements and unreviewed assistant text | Readiness checklist and manifest explicitly track incomplete work | Cannot freeze a complete submission before student evidence and videos exist. |
+| Scripts used as transcripts | Preparation guides kept distinct from transcripts made from supplied recorded captions | Three actual links and caption-derived transcripts preserved; original SRTs retained, with three authorized editorial corrections explicitly labeled rather than described as verified different speech. |
+| Stale pending statements and unreviewed assistant text | Readiness checklist and manifest distinguish artifacts present from verification limits | Recordings/evidence now present; Brightspace submission and receipt are not claimed. |
 | AI dispositions vague | Actual prompt/output receipt and per-output independent challenge required | Synthetic guard fixtures are labeled tests, not actual model responses or student acceptance. |
 
 ## Interface correction demonstrated during development
