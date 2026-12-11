@@ -29,6 +29,8 @@ Target 3–4 minutes, maximum 6. Show the app, reuse provenance, one actual AI r
 
 ## Video 2 — Technical overview and cross-component validation
 
+Use the [detailed Video 2 recording guide](video-2-recording-guide.md) for the prepared code links, separate test-window setup, exact clicks, approximately 600-word narration and live demonstration/reset. It supersedes these abbreviated cues where more specific.
+
 Target 5–6 minutes, maximum 10. Open tabs in advance: README, `capstone_engine.py`, reused valuation engine, `ai_review.py`, tests, app. You may switch between prepared tabs; do not spend time locating every line.
 
 1. **Opening disclosures**, then show repository: “The app displays the engines. The corporate engine produces cash flows and the enterprise-to-equity bridge. The capstone contract exports TGT, the cutoff, USD per share and the low/base/high values.”
