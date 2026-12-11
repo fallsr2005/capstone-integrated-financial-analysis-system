@@ -1,6 +1,6 @@
 # Video 3 — committee presentation: recording actions and script
 
-Recording status: The author supplied [the recorded Video 3](https://youtu.be/jL21GtEr190) and reported successful Incognito playback. Actual displayed runtime and the final caption file have not yet been supplied. The preparation script below is not the actual recording transcript.
+Recording status: The author supplied [the recorded Video 3](https://youtu.be/jL21GtEr190) and reported successful Incognito playback. Supplied captions are preserved unchanged in `captions-video-3.srt` and readable text in `transcript-video-3.txt`. Model-name and margin-unit wording require audio confirmation. Actual displayed runtime has not yet been supplied. The preparation script below is not the actual recording transcript.
 
 This is an AI-assisted preparation script, not an actual transcript. Say only wording you understand and agree with. Save corrected captions from the finished recording as its actual transcript.
 
