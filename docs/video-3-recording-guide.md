@@ -1,5 +1,7 @@
 # Video 3 — committee presentation: recording actions and script
 
+Recording status: The author supplied [the recorded Video 3](https://youtu.be/jL21GtEr190) and reported successful Incognito playback. Actual displayed runtime and the final caption file have not yet been supplied. The preparation script below is not the actual recording transcript.
+
 This is an AI-assisted preparation script, not an actual transcript. Say only wording you understand and agree with. Save corrected captions from the finished recording as its actual transcript.
 
 Target about **4 minutes**, allowing up to 5 for clear navigation; maximum **8:00**. Rehearse once with a timer. Begin with the app **actually running live**, not a screenshot or title slide. This is the committee decision presentation: no code tour, PowerShell test or repeat of the AI development story.
