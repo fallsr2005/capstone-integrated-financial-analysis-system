@@ -1,7 +1,7 @@
 Video 2 — transcript from supplied captions
 
 Video URL: https://youtu.be/081IeHPHwg8
-Access: The author reports successful Incognito playback. Actual displayed runtime has not yet been supplied.
+Access: The author reports successful Incognito playback. Displayed runtime reported as 5:56 (five minutes, fifty-six seconds), within the capstone Video 2 maximum of 10:00.
 Source: captions-video-2.srt, copied unchanged at the author's request. Caption wording and timing below are retained as supplied, not certified against audio. Last caption endpoint 05:55.360 is not an actual video-runtime measurement.
 Review note: At 03:02.560–03:13.200 the supplied captions say human challenge remains unnecessary, reversing the prepared statement that it remains necessary. The author should check the audio; no silent correction has been made.
 

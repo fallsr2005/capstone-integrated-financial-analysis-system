@@ -1,6 +1,6 @@
 # Video 2 — technical overview: recording actions and script
 
-Recording status: The author supplied [the recorded Video 2](https://youtu.be/081IeHPHwg8) and reported successful Incognito playback. Actual displayed runtime has not yet been supplied. The supplied captions are preserved unchanged in `captions-video-2.srt` and as readable text in `transcript-video-2.txt`, at the author's request. A material necessary/unnecessary wording question is noted for audio confirmation. The preparation script below is not the recording transcript.
+Recording status: The author supplied [the recorded Video 2](https://youtu.be/081IeHPHwg8), reported successful Incognito playback and a displayed runtime of 5:56. The supplied captions are preserved unchanged in `captions-video-2.srt` and as readable text in `transcript-video-2.txt`, at the author's request. A material necessary/unnecessary wording question is noted for audio confirmation. The preparation script below is not the recording transcript.
 
 This is an AI-assisted preparation script, not the actual video transcript. Say only statements you understand and agree with. Preserve the final recording's actual captions separately.
 

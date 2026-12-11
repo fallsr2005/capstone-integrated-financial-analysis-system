@@ -1,7 +1,7 @@
 Video 3 — transcript from supplied captions
 
 Video URL: https://youtu.be/jL21GtEr190
-Access: The author reports successful Incognito playback. Actual displayed runtime and independent audio/visual verification are not recorded here.
+Access: The author reports successful Incognito playback and a displayed runtime of 4:08, within the capstone Video 3 maximum of 8:00. No independent audio/visual verification is claimed here.
 Source: captions-video-3.srt, preserved unchanged. Caption text and timings below are retained as supplied, not silently corrected against a preparation script. The final caption ends at 04:05.920, which is not a measurement of the displayed video runtime.
 Review notes for audio confirmation: The opening captions spell the model name GBT OSS instead of GPT-OSS. The margin-change caption at 02:11.520 says 1% percentage point; the implemented scenario is a one-percentage-point decrease. Correct recognition errors only after checking the actual audio; retain or transparently annotate actual spoken mistakes.
 
