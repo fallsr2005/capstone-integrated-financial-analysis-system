@@ -51,6 +51,8 @@ Say only after the output appears: “This test changes the operating assumption
 
 ## Video 3 — Committee recommendation
 
+Use the [detailed Video 3 recording guide](video-3-recording-guide.md) for the live opening, short prepared narration, exact price/margin changes, funding failure, restoration and closing ask. It supersedes these abbreviated cues where more specific.
+
 Target 3–4 minutes, maximum 8. **Begin with the app actually running live.** No source-code tour.
 
 1. Give the opening AI/ownership and education disclosures.
